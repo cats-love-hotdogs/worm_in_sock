@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "title": "ĐỀ THI CUỐI KÌ MÔN GIẢI TÍCH 1 - Học kì 2024.3 - ĐỀ 1",
+    "date": "2026-10-23-09-51",
+    "subject": "Calculus 1"
+  },
+  "body": [
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_function_concepts"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tìm tập xác định và tập giá trị của hàm số",
+        "display_math_01_01": "y = \\ln(\\sqrt{1 - x^2})."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_function_limits",
+        "c1_infinitesimals_infinities"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính giới hạn",
+        "inline_math_01_01": "\\lim_{x \\to 0} \\frac{\\arcsin(2x) + x^2}{\\arctan(x)}",
+        "line_01_02": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c3_multivariable_limits"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính giới hạn",
+        "inline_math_01_01": "\\lim_{(x,y) \\to (0,0)} \\frac{x^3 + y^3}{x^2 + y^2}",
+        "line_01_02": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c2_indefinite_integrals"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính tích phân",
+        "inline_math_01_01": "\\int \\frac{1 - 2x}{\\sqrt{2x - x^2}} dx",
+        "line_01_02": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_derivatives_differentials",
+        "c1_taylor_maclaurin"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính",
+        "inline_math_01_01": "f^{(100)}(0)",
+        "line_01_02": "với",
+        "inline_math_01_02": "f(x) = x^2(\\sin 2x + e^{x^2})",
+        "line_01_03": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_curve_sketching"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tìm tiệm cận của đồ thị hàm số",
+        "inline_math_01_01": "y = \\sqrt{x^2 + 1}",
+        "line_01_02": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c2_improper_infinite_intervals"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính tích phân suy rộng",
+        "display_math_01_01": "\\int_0^{+\\infty} x e^{-x^2} dx."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c2_definite_integrals"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính giới hạn",
+        "display_math_01_01": "\\lim_{n \\to \\infty} \\sum_{k=1}^n \\frac{1}{\\sqrt{4n^2 - k^2}}."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c3_unconstrained_extrema"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tìm cực trị của hàm số",
+        "display_math_01_01": "f(x,y) = x^4 + y^4 - x^2 - 2xy - y^2."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c2_app_plane_area"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính diện tích phần hình phẳng giới hạn bởi đường cong",
+        "inline_math_01_01": "x^3 + y^3 = 6xy",
+        "line_01_02": ",",
+        "inline_math_01_02": "x, y \\ge 0",
+        "line_01_03": "."
+      },
+      "solution": null
+    }
+  ]
+}

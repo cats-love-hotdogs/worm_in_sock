@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "title": "ĐỀ THI CUỐI KỲ MÔN GIẢI TÍCH 1 - Học kỳ 2025.1",
+    "date": "2026-10-22-21-33",
+    "subject": "Calculus 1"
+  },
+  "body": [
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_derivatives_differentials"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính",
+        "inline_math_01_01": "f'_+(0)",
+        "line_01_02": "biết",
+        "inline_math_01_02": "f(x) = \\begin{cases} x^2 \\sin x & \\text{nếu } x > 0, \\\\ 1 - \\cos x & \\text{nếu } x \\le 0. \\end{cases}"
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c2_indefinite_integrals",
+        "c2_definite_integrals"
+      ],
+      "point": "2",
+      "main": {
+        "line_01_01": "Tính các tích phân sau:"
+      },
+      "part": {
+        "a_display_math_01_01": "\\int \\frac{dx}{x\\sqrt{x^2 + 1}}",
+        "b_display_math_01_01": "\\int_0^{\\sqrt{3}} x \\arctan xdx"
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c2_improper_unbounded_functions",
+        "c2_improper_convergence_tests"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Xét sự hội tụ của tích phân suy rộng",
+        "display_math_01_01": "\\int_0^1 \\frac{\\ln(x + 1)}{(1 - \\cos x)\\sqrt{x + 1}}dx."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_curve_sketching"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tìm tiệm cận của đồ thị hàm số",
+        "display_math_01_01": "\\begin{cases} x(t) = \\frac{2t}{1 - t^3}, \\\\ y(t) = \\frac{t^2}{1 - t}. \\end{cases}"
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c3_multivariable_limits"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tìm tập xác định của",
+        "inline_math_01_01": "f(x, y) = \\frac{\\ln(2 - x^2 - y^2)}{\\sqrt{x^2 + y^2 - 1}}",
+        "line_01_02": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c3_partial_derivatives"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính",
+        "inline_math_01_01": "f'_y(1, 0)",
+        "line_01_02": "biết rằng",
+        "inline_math_01_02": "f(x, y) = x^2 \\ln(x + y)",
+        "line_01_03": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c3_multivariable_limits"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính giới hạn",
+        "display_math_01_01": "\\lim_{(x,y) \\to (0,0)} \\frac{x^3 - y^4 + x\\sqrt[3]{y}}{\\sqrt{2x^2 + 3y^2}}."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c3_global_extrema"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tìm giá trị lớn nhất và giá trị nhỏ nhất của hàm",
+        "inline_math_01_01": "f(x, y) = x^2 + y^2 - xy - 2x - 2y",
+        "line_01_02": "trong miền",
+        "inline_math_01_02": "D : x^2 + y^2 \\le 8",
+        "line_01_03": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c2_app_solid_volume"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Với",
+        "inline_math_01_01": "c \\in \\mathbb{R}",
+        "line_01_02": ", gọi",
+        "inline_math_01_02": "V(c)",
+        "line_01_03": "là thể tích của vật thể tròn xoay sinh ra khi quay miền giới hạn bởi các đường",
+        "inline_math_01_03": "y = x^3",
+        "line_01_04": ",",
+        "inline_math_01_04": "x = 1",
+        "line_01_05": "và trục",
+        "inline_math_01_05": "Ox",
+        "line_01_06": ", quanh đường thẳng",
+        "inline_math_01_06": "y = c",
+        "line_01_07": "một vòng. Tìm công thức tường minh để tính",
+        "inline_math_01_07": "V(c)",
+        "line_01_08": "."
+      },
+      "solution": null
+    }
+  ]
+}

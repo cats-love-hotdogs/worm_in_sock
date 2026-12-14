@@ -1,0 +1,16 @@
+[
+  {
+    "question_code": "2026-10-23-11-02-1",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_complex_numbers_algebraic",
+      "c1_complex_numbers_trigonometric"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Giải phương trình sau trong trường số phức:",
+      "display_math_01_01": "(z + 1)^{2025} - 1 = 0."
+    },
+    "solution": null
+  }
+]

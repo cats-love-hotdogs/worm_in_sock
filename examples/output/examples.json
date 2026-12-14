@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "title": null,
+    "date": "2026-10-20-15-07",
+    "subject": "Calculus 1"
+  },
+  "body": [
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_taylor_maclaurin"
+      ],
+      "point": null,
+      "question": {
+        "line_01_01": "Cho hàm số",
+        "inline_math_01_01": "f(x) = (x-1)(x^2-2)(x^2-3)",
+        "line_01_02": ". Phương trình",
+        "inline_math_01_02": "f'(x) = 0",
+        "line_01_03": "có bao nhiêu nghiệm thực? Giải thích."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c1_taylor_maclaurin"
+      ],
+      "point": null,
+      "main": {
+        "line_01_01": "Cho ba số thực",
+        "inline_math_01_01": "a, b, c",
+        "line_01_02": "thỏa mãn",
+        "inline_math_01_02": "a + b + c = 0",
+        "line_01_03": ". Chứng minh rằng"
+      },
+      "part": {
+        "a_line_01_01": "phương trình",
+        "a_inline_math_01_01": "3ax^2 + 4bx + 5c = 0",
+        "a_line_01_02": "có ít nhất một nghiệm thuộc khoảng",
+        "a_inline_math_01_02": "(1, +\\\\infty)",
+        "a_line_01_03": ".",
+        "b_line_01_01": "phương trình",
+        "b_inline_math_01_01": "2ax^2 + 3bx + 4c = 0",
+        "b_line_01_02": "có ít nhất một nghiệm thuộc khoảng",
+        "b_inline_math_01_02": "(1, +\\\\infty)",
+        "b_line_01_03": "."
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c3_unconstrained_extrema"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tìm cực trị của hàm số",
+        "display_math_01_01": "f(x, y) = x^4 + y^4 - x^2 - 2xy - y^2."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_derivatives_differentials",
+        "c1_taylor_maclaurin"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Tính",
+        "inline_math_01_01": "f^{(100)}(0)",
+        "line_01_02": "với",
+        "inline_math_01_02": "f(x) = x^2(\\\\sin 2x + e^{x^2})",
+        "line_01_03": "."
+      },
+      "solution": null
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+\documentclass[14pt, a4paper]{extarticle}
+\usepackage[utf8]{vietnam}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{mathptmx}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{indentfirst}
+\usepackage{fancyhdr}
+\usepackage{thoth}
+
+\geometry{
+    left=2cm,
+    right=2cm,
+    top=1.5cm,
+    bottom=2cm
+}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\Header{101}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{0.5pt}
+
+\Heading{\CalOne}{\CalOneCode}
+
+\textbf{Câu 1 (2đ).} Tính các tích phân sau:
+\begin{enumerate}[label=\alph*)]
+    \item \[\int \frac{dx}{x\sqrt{x^2 + 1}}\]
+    \item \[\int_0^{\sqrt{3}} x \arctan xdx\]
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{2} Cho phân tích phân thức \[\frac{1}{x^n(x - 2)} = \frac{A_{n-1}}{x} + \frac{A_{n-2}}{x^2} + \dots + \frac{A_1}{x^{n-1}} + \frac{A_0}{x^n} + \frac{B}{x - 2},\ x \neq 0, x \neq 2.\]
+\begin{enumerate}[label=\alph*)]
+    \item Chứng minh rằng $B = \frac{1}{2^n}$ . (Gợi ý: Nhân cả hai vế với $x - 2$ ).
+    \item Chứng minh rằng với giá trị nguyên $0 \leq k \leq n - 1$ , \[A_k = \frac{1}{k!} \left.\frac{d^k}{dx^k}\left(\frac{1}{x - 2}\right)\right|_{x=0}.\]
+(Gợi ý: Nhân cả hai vế với $x^n$ rồi lấy đạo hàm cấp $k$ hai vế).
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{3} Cho $f$ là hàm số khả vi đến cấp hai trên $\mathbb{R}$ . Chứng minh rằng hàm số $\omega(x, t) = f(x - 3t)$ thỏa mãn phương trình truyền sóng \[\frac{\partial^2 \omega}{\partial t^2} = 9\frac{\partial^2 \omega}{\partial x^2}.\]
+
+\vspace{0.3cm}
+\OnePointQues{4} Xét sự hội tụ của tích phân suy rộng \[\int_0^1 \frac{\ln(x + 1)}{(1 - \cos x)\sqrt{x + 1}}dx.\]
+
+\vspace{0.3cm}
+\OnePointQues{5}
+\begin{enumerate}[label=\alph*)]
+    \item Chứng minh rằng với mọi $\alpha, \beta > 0$ thì $\lim_{x \to +\infty} \frac{e^{\alpha x}}{x^\beta} = +\infty$ và $\lim_{x \to +\infty} \frac{(\ln x)^\alpha}{x^\beta} = 0$ .
+    \item Tìm điều kiện của $\beta \in \mathbb{R}$ để hàm số $y = \ln(x)|\sin x|^\beta$ là một vô cùng lớn khi $x \to +\infty$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{6} Phương trình $z^2 + \frac{2}{x} = \sqrt{y^2 - z^2}$ , xác định hàm ẩn $z = z(x, y)$ . Chứng minh rằng \[x^2 z'_x + \frac{1}{y} z'_y = \frac{1}{z}.\]
+
+\vspace{0.3cm}
+\OnePointQues{7} Tính giới hạn $\lim_{(x,y) \to (0,0)} \frac{x^3 + y^3}{x^2 + y^2}$ .
+
+\vspace{0.5cm}
+\OnePointQues{8} Tìm giá trị lớn nhất và giá trị nhỏ nhất của hàm $f(x, y) = x^2 + y^2 - xy - 2x - 2y$ trong miền $D : x^2 + y^2 \le 8$ .
+
+\vspace{0.5cm}
+\OnePointQues{9} Tính thể tích vật thể giới hạn bởi mặt cong $z = 4 - y^2$ , các mặt phẳng tọa độ $x = 0, z = 0$ và mặt phẳng $x = a\ (a \neq 0)$ .
+
+\vspace{0.5cm}
+
+\Ending%
+
+\end{document}

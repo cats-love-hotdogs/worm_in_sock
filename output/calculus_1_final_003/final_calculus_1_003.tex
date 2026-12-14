@@ -1,0 +1,110 @@
+\documentclass[14pt, a4paper]{extarticle}
+\usepackage[utf8]{vietnam}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{mathptmx}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{indentfirst}
+\usepackage{fancyhdr}
+\usepackage{thoth}
+
+\geometry{
+    left=2cm,
+    right=2cm,
+    top=1.5cm,
+    bottom=2cm
+}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\Header{003}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{0.5pt}
+
+\Heading{\CalOne}{\CalOneCode}
+
+\OnePointQues{1} Xét sự hội tụ của các tích phân suy rộng sau:
+\begin{enumerate}[label=\alph*)]
+    \item $\int_1^{+\infty} \frac{\ln(1 + x)dx}{x^2}$
+    \item $\int_1^{+\infty} \frac{dx}{\sqrt{x + x^3}}$
+    \item $\int_2^{+\infty} \frac{x dx}{\ln^3 x}$
+    \item $\int_0^1 \frac{dx}{\tan x - x}$
+    \item $\int_0^\pi \frac{dx}{\sqrt[3]{\sin x}}$
+    \item $\int_0^{+\infty} \frac{\ln(1 + 3x)}{x\sqrt{x}} dx$
+    \item $\int_0^{+\infty} \cos(\alpha x) e^{-sx} dx,\ s > 0$
+    \item $\int_0^{+\infty} e^{-sx} \ln x dx,\ s > 0$
+    \item $\int_0^{+\infty} \frac{x - \sin x}{\sqrt{x^7}} dx$
+    \item $\int_0^{+\infty} \frac{\arctan x dx}{\sqrt{x^3}}$
+    \item $\int_0^{+\infty} \frac{\sin 2x}{x} dx$
+    \item $\int_0^{+\infty} \frac{\cos x - \cos 2x}{\sqrt{x}(1 + x^2)} dx$
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{2} Tính các giới hạn sau:
+\begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 1} \left(\frac{x}{x - 1} - \frac{1}{\ln x}\right)$
+    \item $\lim_{x \to +\infty} \frac{e^{\frac{1}{x}} - \cos\frac{1}{x}}{1 - \sqrt{1 - \frac{1}{x^2}}}$
+    \item $\lim_{x \to 0} \frac{e^x \sin x - x(1 + x)}{x^3}$
+    \item $\lim_{x \to 0} \frac{\sin(\sin x) - x + \frac{x^3}{3}}{x^5}$
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{3} Xét hàm số
+\begin{enumerate}[label=\alph*)]
+    \item Chứng minh rằng $f(x, y)$ có đạo hàm riêng tại $(0, 0)$ và $f'_x(x, y), f'_y(x, y)$ liên tục tại $(0, 0)$ .
+    \item Chứng minh rằng các đạo hàm riêng cấp hai $f''_{xy}$ và $f''_{yx}$ của $f(x, y)$ không liên tục tại $(0, 0)$ (Gợi ý: Tính $f''_{xy}(0, 0), f''_{yx}(0, 0)$ ).
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{4} Cho $u = \frac{x + z}{y + z}$ , tính $u'_x, u'_y$ biết rằng $z$ là hàm số ẩn của $x, y$ xác định bởi phương trình $z e^z = x e^x + y e^y$ .
+
+\vspace{0.5cm}
+\OnePointQues{5} Chứng minh rằng hàm số $f(x) = \int_0^x \arctan t dt$ là một vô cùng lớn khi $x \to +\infty$ . So sánh bậc của $f(x)$ với $\beta(x) = \ln x$ .
+
+\vspace{0.5cm}
+\OnePointQues{6} Cho hàm số
+(với $n \in \mathbb{Z}$ ).
+\begin{enumerate}[label=\alph*)]
+    \item Tìm $n$ để hàm số liên tục tại $x = 0$ .
+    \item Tìm $n$ để hàm số khả vi tại $x = 0$ .
+    \item Tìm $n$ để $\lim_{x \to 0^+} f'(x)$ và $\lim_{x \to 0^-} f'(x)$ không tồn tại nhưng hàm số $f(x)$ vẫn khả vi tại $x = 0$ .
+    \item Tìm $n$ để hàm số để $f'(x)$ liên tục tại $x = 0$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{7} Tính giá trị lớn nhất và bé nhất của các hàm số sau:
+\begin{enumerate}[label=\alph*)]
+    \item $z = x^2 + y^2 + xy - 7x - 8y$ trong hình tam giác giới hạn bởi các đường thẳng $x = 0, y = 0$ , và $x + y = 6$
+    \item $z = 4x^2 - 9y^2$ trong miền giới hạn bởi đường elip $\frac{x^2}{9} + \frac{y^2}{4} = 1$
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{8} Cho $z = f(x, y)$ là hàm số ẩn xác định bởi phương trình $z - ye^{\frac{z}{x}} = 0$ . Ứng dụng vi phân, tính gần đúng $f(0{,}99; 0{,}02)$ .
+
+\vspace{0.5cm}
+\OnePointQues{9} Tính các giới hạn sau:
+\begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 0} \lim_{y \to 0} \frac{x^2}{x^2 + y^2}$
+    \item $\lim_{y \to 0} \lim_{x \to 0} \frac{x^2}{x^2 + y^2}$
+    \item $\lim_{(x, y) \to (0, 0)} \frac{x^2}{x^2 + y^2}$
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{10} Tính diện tích mặt tròn xoay tạo nên khi quay các đường sau:
+\begin{enumerate}[label=\alph*)]
+    \item $y = \sin x,\ 0 \leq x \leq \frac{\pi}{2}$ quay quanh trục Ox
+    \item $y = \frac{1}{3}(1 - x)^3,\ 0 \leq x \leq 1$ quay quanh trục Ox
+\end{enumerate}
+
+\vspace{0.3cm}
+
+\Ending%
+
+\end{document}

@@ -1,0 +1,2467 @@
+[
+  {
+    "question_code": "2026-10-20-17-29-1",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_curve_sketching"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Trong hệ tọa độ cực, đường tròn",
+      "inline_math_01_01": "x^2 + y^2 = 5x + 7y",
+      "line_01_02": "có phương trình"
+    },
+    "choices": {
+      "a_inline_math_01_01": "r = 5\\sin \\varphi + 7\\cos \\varphi",
+      "b_inline_math_01_01": "\\varphi = 7\\cos r + 5\\sin r",
+      "c_inline_math_01_01": "\\varphi = 5\\cos r + 7\\sin r",
+      "d_inline_math_01_01": "r = 5\\cos \\varphi + 7\\sin \\varphi"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-2",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_function_concepts",
+      "c1_elementary_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tập xác định của hàm số",
+      "inline_math_01_01": "f(x) = \\arcsin(2x - 1)",
+      "line_01_02": "là"
+    },
+    "choices": {
+      "a_inline_math_01_01": "(0, 1)",
+      "b_inline_math_01_01": "[0, 1]",
+      "c_inline_math_01_01": "[0, 1)",
+      "d_inline_math_01_01": "(0, 1]"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-3",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Giả sử",
+      "inline_math_01_01": "f : (1, +\\infty) \\to (4, +\\infty)",
+      "line_01_02": "là một song ánh liên tục và",
+      "inline_math_01_02": "g = f^{-1} : (4, +\\infty) \\to (1, +\\infty)",
+      "line_01_03": "là hàm số ngược của nó. Cho",
+      "inline_math_01_03": "f(2) = 5",
+      "line_01_04": ",",
+      "inline_math_01_04": "f'(2) = 1",
+      "line_01_05": "và",
+      "inline_math_01_05": "G(x) = 7^{g(x)}",
+      "line_01_06": ". Khi đó, đạo hàm",
+      "inline_math_01_06": "G'(5)",
+      "line_01_07": "bằng"
+    },
+    "choices": {
+      "a_inline_math_01_01": "2",
+      "b_inline_math_01_01": "5",
+      "c_inline_math_01_01": "49",
+      "d_inline_math_01_01": "49 \\ln 7"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-4",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_curve_sketching"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Giả sử",
+      "inline_math_01_01": "y = ax + b",
+      "line_01_02": "là tiệm cận xiên của đồ thị hàm số",
+      "inline_math_01_02": "f(x) = \\frac{3x^3 + 1}{x^2 + 1}",
+      "line_01_03": ". Khi đó, hệ số",
+      "inline_math_01_03": "a",
+      "line_01_04": "bằng"
+    },
+    "choices": {
+      "a_inline_math_01_01": "-3",
+      "b_inline_math_01_01": "1",
+      "c_inline_math_01_01": "-1",
+      "d_inline_math_01_01": "3"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-5",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Điểm gián đoạn bỏ được của hàm số",
+      "inline_math_01_01": "f(x) = \\frac{\\sin(x - 2)}{x - 2} + \\frac{x}{|x|}",
+      "line_01_02": "là"
+    },
+    "choices": {
+      "a_line_01_01": "Không tồn tại",
+      "b_inline_math_01_01": "2",
+      "c_inline_math_01_01": "0",
+      "d_inline_math_01_01": "-2"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-6",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hàm số",
+      "inline_math_01_01": "f(x) = \\sin\\left((x - 2)\\sqrt{x^2 - 4x + 4}\\right)",
+      "line_01_02": ". Khi đó, đạo hàm",
+      "inline_math_01_02": "f'(2)",
+      "line_01_03": "là"
+    },
+    "choices": {
+      "a_inline_math_01_01": "0",
+      "b_line_01_01": "Không tồn tại",
+      "c_inline_math_01_01": "2",
+      "d_inline_math_01_01": "-2"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-7",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_single_variable_extrema"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Điểm cực trị của hàm số",
+      "inline_math_01_01": "f(x) = e^{(x - 2)^2}",
+      "line_01_02": "là"
+    },
+    "choices": {
+      "a_inline_math_01_01": "x_0 = 2",
+      "b_line_01_01": "Không tồn tại",
+      "c_inline_math_01_01": "x_0 = -2",
+      "d_inline_math_01_01": "x_0 = 0"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-8",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_function_limits"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Giả sử",
+      "inline_math_01_01": "\\lim_{x \\to 0} (f(x) + g(x)) = \\lim_{x \\to 0} \\frac{\\sin(4x)}{x}",
+      "line_01_02": "và",
+      "inline_math_01_02": "\\lim_{x \\to 0} f(5x)g(5x) = \\lim_{x \\to 0} \\frac{\\ln(1 + 3x)}{x}",
+      "line_01_03": ".",
+      "line_02_01": "Khi đó, giới hạn",
+      "inline_math_02_01": "\\lim_{x \\to 0} (f(x)^2 + g(x)^2)",
+      "line_02_02": "bằng"
+    },
+    "choices": {
+      "a_inline_math_01_01": "7",
+      "b_inline_math_01_01": "4",
+      "c_inline_math_01_01": "3",
+      "d_inline_math_01_01": "10"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-9",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Theo công thức Leibniz, đạo hàm cấp cao",
+      "inline_math_01_01": "(u.v)^{(m)}",
+      "line_01_02": "bằng"
+    },
+    "choices": {
+      "a_display_math_01_01": "\\sum_{k=0}^m C_m^k u^{(k)} v^{(m-k)}",
+      "b_display_math_01_01": "\\sum_{k=0}^m C_k^m u^{(k)}",
+      "c_display_math_01_01": "\\sum_{k=0}^m u^{(k)} v^{(m-k)}",
+      "d_display_math_01_01": "\\sum_{k=0}^m C_k^m u^{(k)} v^{(m-k)}"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-10",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hai hàm số",
+      "inline_math_01_01": "f(x), g(x)",
+      "line_01_02": "có khai triển Maclaurin là",
+      "inline_math_01_02": "f(x) = 1 + 3x + o(x)",
+      "line_01_03": "và",
+      "inline_math_01_03": "g(x) = 3 + x + o(x)",
+      "line_01_04": ".",
+      "line_02_01": "Khi đó, tích",
+      "inline_math_02_01": "f(x)g(x)",
+      "line_02_02": "bằng"
+    },
+    "choices": {
+      "a_inline_math_01_01": "-3 + 10x + 3x^2 + o(x)",
+      "b_inline_math_01_01": "10 + 3x + o(x)",
+      "c_inline_math_01_01": "3 + 10x + o(x)",
+      "d_inline_math_01_01": "3 + o(x)"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-11",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "\\alpha(x)",
+      "line_01_02": "là vô cùng lớn khi",
+      "inline_math_01_02": "x \\to +\\infty",
+      "line_01_03": "thỏa mãn",
+      "inline_math_01_03": "\\alpha(x) \\sim 3x",
+      "line_01_04": "khi",
+      "inline_math_01_04": "x \\to +\\infty",
+      "line_01_05": ". Trong các vô cùng lớn sau, vô cùng lớn nào tương đương với",
+      "inline_math_01_05": "\\alpha(x)",
+      "line_01_06": "khi",
+      "inline_math_01_06": "x \\to +\\infty",
+      "line_01_07": "?"
+    },
+    "choices": {
+      "a_inline_math_01_01": "\\frac{x^5 + 4}{2x^4}",
+      "b_inline_math_01_01": "\\frac{6x^5 + 1}{2x^4}",
+      "c_inline_math_01_01": "\\sin x",
+      "d_inline_math_01_01": "102x + 3",
+      "e_inline_math_01_01": "3x + 102"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-12",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Áp dụng quy tắc ngắt bỏ vô cùng bé bậc cao cho giới hạn",
+      "inline_math_01_01": "\\lim_{x \\to 0} \\frac{2x^4 + \\tan x^4 + x^2(5^{x^3} - 1)}{3\\sin x^4 + x^2 \\ln(1 + x^4) + \\arctan(x^3 \\sin x^2)}",
+      "line_01_02": "ta sẽ loại đi các vô cùng bé nào trong danh sách sau?"
+    },
+    "choices": {
+      "a_inline_math_01_01": "3\\sin x^4",
+      "b_inline_math_01_01": "x^2 \\ln(1 + x^4)",
+      "c_inline_math_01_01": "2x^4",
+      "d_inline_math_01_01": "\\tan x^4",
+      "e_inline_math_01_01": "x^2(5^{x^3} - 1)",
+      "f_inline_math_01_01": "\\arctan(x^3 \\sin x^2)"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-13",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_taylor_maclaurin",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "a, b, c, d \\in \\mathbb{R}",
+      "line_01_02": "thỏa mãn",
+      "inline_math_01_02": "\\lim_{x \\to 0} \\frac{(1+x)\\sqrt{1+6x} - a - bx - cx^2}{x^3} = d",
+      "line_01_03": ". Tìm các khẳng định đúng."
+    },
+    "choices": {
+      "a_inline_math_01_01": "c = 3",
+      "b_inline_math_01_01": "b = \\frac{3}{2}",
+      "c_inline_math_01_01": "a = 1",
+      "d_inline_math_01_01": "d = 9",
+      "e_inline_math_01_01": "b = 4",
+      "f_inline_math_01_01": "c = 5"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-14",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Trong các hàm số sau, những hàm số nào là vô cùng bé khi",
+      "inline_math_01_01": "x \\to 102",
+      "line_01_02": "?"
+    },
+    "choices": {
+      "a_inline_math_01_01": "e^x - 1",
+      "b_inline_math_01_01": "\\sin(x - 102)",
+      "c_inline_math_01_01": "\\sin x",
+      "d_inline_math_01_01": "\\sin x - \\sin(102)"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-20-17-29-15",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_derivatives_differentials",
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hàm số",
+      "inline_math_01_01": "f(x) = x^3(x^2 - 1)^4(x - 2)^5",
+      "line_01_02": ". Đặt",
+      "inline_math_01_02": "g(x) = \\ln |f(x)|",
+      "line_01_03": "với",
+      "inline_math_01_03": "x \\in \\mathbb{R} \\setminus \\{0; \\pm 1; 2\\}",
+      "line_01_04": ". Tìm các khẳng định đúng."
+    },
+    "choices": {
+      "a_inline_math_01_01": "g'(x) = \\frac{f'(x)}{f(x)}",
+      "a_line_01_01": ",",
+      "a_inline_math_01_02": "\\forall x \\in \\mathbb{R} \\setminus \\{0; \\pm 1; 2\\}",
+      "b_line_01_01": "Phương trình",
+      "b_inline_math_01_01": "f'(x) = 2025f(x)",
+      "b_line_01_02": "có đúng 4 nghiệm thực.",
+      "c_line_01_01": "Phương trình",
+      "c_inline_math_01_01": "f'(x) = 2025f(x)",
+      "c_line_01_02": "có nghiệm duy nhất.",
+      "d_line_01_01": "Phương trình",
+      "d_inline_math_01_01": "f'(x) = 2025f(x)",
+      "d_line_01_02": "có đúng 3 nghiệm thực.",
+      "e_inline_math_01_01": "g''(x) < 0",
+      "e_line_01_01": ",",
+      "e_inline_math_01_02": "\\forall x \\in \\mathbb{R} \\setminus \\{0; \\pm 1; 2\\}",
+      "f_line_01_01": "Phương trình",
+      "f_inline_math_01_01": "f'(x) = 2025f(x)",
+      "f_line_01_02": "có đúng 2 nghiệm thực."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-1",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_curve_sketching"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Trong hệ tọa độ cực, đường tròn",
+      "inline_math_01_01": "x^2 + y^2 = 5x + 7y",
+      "line_01_02": "có phương trình"
+    },
+    "choices": {
+      "a_inline_math_01_01": "r = 5 \\sin \\varphi + 7 \\cos \\varphi",
+      "b_inline_math_01_01": "\\varphi = 7 \\cos r + 5 \\sin r",
+      "c_inline_math_01_01": "\\varphi = 5 \\cos r + 7 \\sin r",
+      "d_inline_math_01_01": "r = 5 \\cos \\varphi + 7 \\sin \\varphi"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-2",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_function_concepts",
+      "c1_elementary_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tập xác định của hàm số",
+      "inline_math_01_01": "f(x) = \\arcsin(2x - 1)",
+      "line_01_02": "là"
+    },
+    "choices": {
+      "a_inline_math_01_01": "(0, 1)",
+      "b_inline_math_01_01": "[0, 1]",
+      "c_inline_math_01_01": "[0, 1)",
+      "d_inline_math_01_01": "(0, 1]"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-3",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Giả sử",
+      "inline_math_01_01": "f : (1, +\\infty) \\to (4, +\\infty)",
+      "line_01_02": "là một song ánh liên tục và",
+      "inline_math_01_03": "g = f^{-1} : (4, +\\infty) \\to (1, +\\infty)",
+      "line_01_04": "là hàm số ngược của nó. Cho",
+      "inline_math_01_05": "f(2) = 5",
+      "line_01_06": ",",
+      "inline_math_01_07": "f'(2) = 1",
+      "line_01_08": "và",
+      "inline_math_01_09": "G(x) = 7^{g(x)}",
+      "line_01_10": ". Khi đó, đạo hàm",
+      "inline_math_01_11": "G'(5)",
+      "line_01_12": "bằng"
+    },
+    "choices": {
+      "a_line_01_01": "2",
+      "b_line_01_01": "5",
+      "c_line_01_01": "49",
+      "d_inline_math_01_01": "49 \\ln 7"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-4",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_curve_sketching"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Giả sử",
+      "inline_math_01_01": "y = ax + b",
+      "line_01_02": "là tiệm cận xiên của đồ thị hàm số",
+      "inline_math_01_03": "f(x) = \\frac{3x^3 + 1}{x^2 + 1}",
+      "line_01_04": ". Khi đó, hệ số",
+      "inline_math_01_05": "a",
+      "line_01_06": "bằng"
+    },
+    "choices": {
+      "a_inline_math_01_01": "-3",
+      "b_line_01_01": "1",
+      "c_inline_math_01_01": "-1",
+      "d_line_01_01": "3"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-5",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Điểm gián đoạn bỏ được của hàm số",
+      "inline_math_01_01": "f(x) = \\frac{\\sin(x - 2)}{x - 2} + \\frac{x}{|x|}",
+      "line_01_02": "là"
+    },
+    "choices": {
+      "a_line_01_01": "Không tồn tại",
+      "b_line_01_01": "2",
+      "c_line_01_01": "0",
+      "d_inline_math_01_01": "-2"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-6",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hàm số",
+      "inline_math_01_01": "f(x) = \\sin \\left( (x - 2)\\sqrt{x^2 - 4x + 4} \\right)",
+      "line_01_02": ". Khi đó, đạo hàm",
+      "inline_math_01_03": "f'(2)",
+      "line_01_04": "là"
+    },
+    "choices": {
+      "a_line_01_01": "0",
+      "b_line_01_01": "Không tồn tại",
+      "c_line_01_01": "2",
+      "d_inline_math_01_01": "-2"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-7",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_single_variable_extrema"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Điểm cực trị của hàm số",
+      "inline_math_01_01": "f(x) = e^{(x-2)^2}",
+      "line_01_02": "là"
+    },
+    "choices": {
+      "a_inline_math_01_01": "x_0 = 2",
+      "b_line_01_01": "Không tồn tại",
+      "c_inline_math_01_01": "x_0 = -2",
+      "d_inline_math_01_01": "x_0 = 0"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-8",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_function_limits",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Giả sử",
+      "inline_math_01_01": "\\lim_{x \\to 0} (f(x) + g(x)) = \\lim_{x \\to 0} \\frac{\\sin(4x)}{x}",
+      "line_01_02": "và",
+      "inline_math_01_03": "\\lim_{x \\to 0} f(5x)g(5x) = \\lim_{x \\to 0} \\frac{\\ln(1 + 3x)}{x}",
+      "line_01_04": ".",
+      "line_02_01": "Khi đó, giới hạn",
+      "inline_math_02_01": "\\lim_{x \\to 0} (f(x)^2 + g(x)^2)",
+      "line_02_02": "bằng"
+    },
+    "choices": {
+      "a_line_01_01": "7",
+      "b_line_01_01": "4",
+      "c_line_01_01": "3",
+      "d_line_01_01": "10"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-9",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Theo công thức Leibniz, đạo hàm cấp cao",
+      "inline_math_01_01": "(u.v)^{(m)}",
+      "line_01_02": "bằng"
+    },
+    "choices": {
+      "a_inline_math_01_01": "\\sum_{k=0}^m C_m^k u^{(k)} v^{(m-k)}",
+      "b_inline_math_01_01": "\\sum_{k=0}^m C_k^m u^{(k)}",
+      "c_inline_math_01_01": "\\sum_{k=0}^m u^{(k)} v^{(m-k)}",
+      "d_inline_math_01_01": "\\sum_{k=0}^m C_k^m u^{(k)} v^{(m-k)}"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-10",
+    "question_type": "MCQ_SA",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hai hàm số",
+      "inline_math_01_01": "f(x), g(x)",
+      "line_01_02": "có khai triển Maclaurin là",
+      "inline_math_01_03": "f(x) = 1 + 3x + o(x)",
+      "line_01_04": "và",
+      "inline_math_01_05": "g(x) = 3 + x + o(x)",
+      "line_01_06": ".",
+      "line_02_01": "Khi đó, tích",
+      "inline_math_02_01": "f(x)g(x)",
+      "line_02_02": "bằng"
+    },
+    "choices": {
+      "a_inline_math_01_01": "-3 + 10x + 3x^2 + o(x)",
+      "b_inline_math_01_01": "10 + 3x + o(x)",
+      "c_inline_math_01_01": "3 + 10x + o(x)",
+      "d_inline_math_01_01": "3 + o(x)"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-11",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "\\alpha(x)",
+      "line_01_02": "là vô cùng lớn khi",
+      "inline_math_01_03": "x \\to +\\infty",
+      "line_01_04": "thỏa mãn",
+      "inline_math_01_05": "\\alpha(x) \\sim 3x",
+      "line_01_06": "khi",
+      "inline_math_01_07": "x \\to +\\infty",
+      "line_01_08": ". Trong các vô cùng lớn sau, vô cùng lớn nào tương đương với",
+      "inline_math_01_09": "\\alpha(x)",
+      "line_01_10": "khi",
+      "inline_math_01_11": "x \\to +\\infty",
+      "line_01_12": "?"
+    },
+    "choices": {
+      "a_inline_math_01_01": "\\frac{x^5 + 4}{2x^4}",
+      "b_inline_math_01_01": "\\frac{6x^5 + 1}{2x^4}",
+      "c_inline_math_01_01": "\\sin x",
+      "d_inline_math_01_01": "102x + 3",
+      "e_inline_math_01_01": "3x + 102"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-12",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Áp dụng quy tắc ngắt bỏ vô cùng bé bậc cao cho giới hạn",
+      "inline_math_01_01": "\\lim_{x \\to 0} \\frac{2x^4 + \\tan x^4 + x^2(5x^3 - 1)}{3 \\sin x^4 + x^2 \\ln(1 + x^4) + \\arctan(x^3 \\sin x^2)}",
+      "line_01_02": "ta sẽ loại đi các vô cùng bé nào trong danh sách sau?"
+    },
+    "choices": {
+      "a_inline_math_01_01": "3 \\sin x^4",
+      "b_inline_math_01_01": "x^2 \\ln(1 + x^4)",
+      "c_inline_math_01_01": "2x^4",
+      "d_inline_math_01_01": "\\tan x^4",
+      "e_inline_math_01_01": "x^2(5x^3 - 1)",
+      "f_inline_math_01_01": "\\arctan(x^3 \\sin x^2)"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-13",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_taylor_maclaurin",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "a, b, c, d \\in \\mathbb{R}",
+      "line_01_02": "thỏa mãn",
+      "inline_math_01_03": "\\lim_{x \\to 0} \\frac{(1+x)\\sqrt{1+6x} - a - bx - cx^2}{x^3} = d",
+      "line_01_04": ". Tìm các khẳng định đúng."
+    },
+    "choices": {
+      "a_inline_math_01_01": "c = 3",
+      "b_inline_math_01_01": "b = \\frac{3}{2}",
+      "c_inline_math_01_01": "a = 1",
+      "d_inline_math_01_01": "d = 9",
+      "e_inline_math_01_01": "b = 4",
+      "f_inline_math_01_01": "c = 5"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-14",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Trong các hàm số sau, những hàm số nào là vô cùng bé khi",
+      "inline_math_01_01": "x \\to 102",
+      "line_01_02": "?"
+    },
+    "choices": {
+      "a_inline_math_01_01": "e^x - 1",
+      "b_inline_math_01_01": "\\sin(x - 102)",
+      "c_inline_math_01_01": "\\sin x",
+      "d_inline_math_01_01": "\\sin x - \\sin(102)"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-20-15",
+    "question_type": "MCQ_MA",
+    "section_tags": [
+      "c1_derivatives_differentials",
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hàm số",
+      "inline_math_01_01": "f(x) = x^3(x^2 - 1)^4(x - 2)^5",
+      "line_01_02": ". Đặt",
+      "inline_math_01_03": "g(x) = \\ln |f(x)|",
+      "line_01_04": "với",
+      "inline_math_01_05": "x \\in \\mathbb{R} \\setminus \\{0; \\pm 1; 2\\}",
+      "line_01_06": ". Tìm các khẳng định đúng."
+    },
+    "choices": {
+      "a_inline_math_01_01": "g'(x) = \\frac{f'(x)}{f(x)}",
+      "a_line_01_01": ",",
+      "a_inline_math_01_02": "\\forall x \\in \\mathbb{R} \\setminus \\{0; \\pm 1; 2\\}",
+      "b_line_01_01": "Phương trình",
+      "b_inline_math_01_01": "f'(x) = 2025f(x)",
+      "b_line_01_02": "có đúng 4 nghiệm thực.",
+      "c_line_01_01": "Phương trình",
+      "c_inline_math_01_01": "f'(x) = 2025f(x)",
+      "c_line_01_02": "có nghiệm duy nhất.",
+      "d_line_01_01": "Phương trình",
+      "d_inline_math_01_01": "f'(x) = 2025f(x)",
+      "d_line_01_02": "có đúng 3 nghiệm thực.",
+      "e_inline_math_01_01": "g''(x) < 0",
+      "e_line_01_01": ",",
+      "e_inline_math_01_02": "\\forall x \\in \\mathbb{R} \\setminus \\{0; \\pm 1; 2\\}",
+      "f_line_01_01": "Phương trình",
+      "f_inline_math_01_01": "f'(x) = 2025f(x)",
+      "f_line_01_02": "có đúng 2 nghiệm thực."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-33-1",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tính",
+      "inline_math_01_01": "f'_+(0)",
+      "line_01_02": "biết",
+      "inline_math_01_02": "f(x) = \\begin{cases} x^2 \\sin x & \\text{nếu } x > 0, \\\\ 1 - \\cos x & \\text{nếu } x \\le 0. \\end{cases}"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-33-2",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_curve_sketching"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tìm tiệm cận của đồ thị hàm số",
+      "display_math_01_01": "\\begin{cases} x(t) = \\frac{2t}{1 - t^3}, \\\\ y(t) = \\frac{t^2}{1 - t}. \\end{cases}"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-1",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tìm tập xác định và tập giá trị của hàm số",
+      "display_math_01_01": "y = \\ln(\\sqrt{1 - x^2})."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-2",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_function_limits",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tính giới hạn",
+      "inline_math_01_01": "\\lim_{x \\to 0} \\frac{\\arcsin(2x) + x^2}{\\arctan(x)}",
+      "line_01_02": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-3",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_derivatives_differentials",
+      "c1_taylor_maclaurin"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tính",
+      "inline_math_01_01": "f^{(100)}(0)",
+      "line_01_02": "với",
+      "inline_math_01_02": "f(x) = x^2(\\sin 2x + e^{x^2})",
+      "line_01_03": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-4",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_curve_sketching"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tìm tiệm cận của đồ thị hàm số",
+      "inline_math_01_01": "y = \\sqrt{x^2 + 1}",
+      "line_01_02": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-1",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm tập xác định của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\sqrt[4]{\\frac{2x - 1}{1 + 3x}}",
+      "b_inline_math_01_01": "y = \\ln(\\tan x)",
+      "c_inline_math_01_01": "y = \\sqrt{2\\operatorname{arccot} x - \\pi}",
+      "d_inline_math_01_01": "y = \\arcsin \\frac{2x}{1 + x}",
+      "e_inline_math_01_01": "y = \\sqrt[3]{\\frac{x}{1 - \\sinh^2 x}}",
+      "f_inline_math_01_01": "y = \\arccos(\\cosh(x) - 1)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-2",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_elementary_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Chứng minh các đẳng thức sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\sinh(-x) = -\\sinh x",
+      "b_inline_math_01_01": "\\sinh(x + y) = \\sinh x \\cosh y + \\cosh x \\sinh y",
+      "c_inline_math_01_01": "\\cosh(x + y) = \\cosh x \\cosh y + \\sinh x \\sinh y",
+      "d_inline_math_01_01": "\\sinh 2x = 2\\sinh x \\cosh x",
+      "e_inline_math_01_01": "\\cosh^2 x - \\sinh^2 x = 1",
+      "f_inline_math_01_01": "\\cosh 2x = \\cosh^2 x + \\sinh^2 x"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-3",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm miền giá trị của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\cosh(x)",
+      "b_inline_math_01_01": "y = \\sinh(\\sin x)",
+      "c_inline_math_01_01": "y = \\log(1 - 2\\cos x)",
+      "d_inline_math_01_01": "y = \\arcsin(\\ln x)",
+      "e_inline_math_01_01": "y = \\operatorname{arccot}(\\sin x)",
+      "f_inline_math_01_01": "y = \\arctan(e^x)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-4",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Từ ngày 10/5/2025, Tập đoàn Điện lực Việt Nam áp dụng biểu giá bán lẻ điện sinh hoạt theo 6 bậc như bảng dưới đây:",
+      "line_02_01": "Bảng 1.1: Bảng giá điện sinh hoạt theo bậc thang (Bậc 1: 0 - 50 kWh, 1.984 đồng/kWh; Bậc 2: 51 - 100 kWh, 2.050 đồng/kWh; Bậc 3: 101 - 200 kWh, 2.380 đồng/kWh; Bậc 4: 201 - 300 kWh, 2.998 đồng/kWh; Bậc 5: 301 - 400 kWh, 3.350 đồng/kWh; Bậc 6: 401 trở lên, 3.460 đồng/kWh)."
+    },
+    "part": {
+      "a_line_01_01": "Một hộ gia đình tiêu thụ 355 số điện trong một tháng thì số tiền điện phải trả là bao nhiêu?",
+      "b_line_01_01": "Với",
+      "b_inline_math_01_01": "x",
+      "b_line_01_02": "là mức tiêu thụ điện của hộ gia đình (kWh), hãy viết hàm số",
+      "b_inline_math_01_02": "f(x)",
+      "b_line_01_03": "biểu diễn giá tiền điện phải trả của hộ gia đình đó (đơn vị đồng)."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-5",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Xét tính chẵn lẻ của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "f(x) = a^x + a^{-x},\\ (a > 0)",
+      "b_inline_math_01_01": "f(x) = \\ln(x + \\sqrt{1 + x^2})",
+      "c_inline_math_01_01": "f(x) = \\sin x + \\cos x",
+      "d_inline_math_01_01": "f(x) = \\arcsin(\\tan x)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-6",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Cho hàm số",
+      "inline_math_01_01": "f(x) = \\frac{x + 1}{x - 1}",
+      "line_01_02": "và hàm số",
+      "inline_math_01_02": "g(x) = \\frac{2x}{x + 2}",
+      "line_01_03": "."
+    },
+    "part": {
+      "a_line_01_01": "Tính",
+      "a_inline_math_01_01": "f(f(x)), g(g(x))",
+      "a_line_01_02": "và",
+      "a_inline_math_01_02": "f(g(x))",
+      "a_line_01_03": ".",
+      "b_line_01_01": "Tìm hàm số",
+      "b_inline_math_01_01": "h(x)",
+      "b_line_01_02": "sao cho",
+      "b_inline_math_01_02": "f(h(x)) = g(x)",
+      "b_line_01_03": "."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-7",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm hàm ngược của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "f : [\\pi, 2\\pi] \\to [-1, 1],\\ f(x) = \\cos x",
+      "b_inline_math_01_01": "y = 2\\arcsin x",
+      "c_inline_math_01_01": "y = \\frac{1 - x}{1 + x}",
+      "d_inline_math_01_01": "y = \\sinh x"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-8",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_concepts"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Xét tính tuần hoàn và tìm chu kỳ (nếu có) của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "f(x) = \\arccos(\\sin x)",
+      "b_inline_math_01_01": "f(x) = \\cos(\\arcsin x)",
+      "c_inline_math_01_01": "f(x) = \\cos^2 x",
+      "d_inline_math_01_01": "f(x) = \\frac{\\sin 2x}{\\sqrt{2}\\cos x}",
+      "e_inline_math_01_01": "f(x) = 2\\sin x + \\sin 2x",
+      "f_inline_math_01_01": "f(x) = \\sin(x^2)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-9",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_sequences"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Xét sự hội tụ và tìm giới hạn (nếu có) của các dãy số với số hạng tổng quát",
+      "inline_math_01_01": "u_n",
+      "line_01_02": "như sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "u_n = n - \\sqrt{n^2 - n}",
+      "b_inline_math_01_01": "u_n = \\frac{1}{1.2} + \\frac{1}{2.3} + \\dots + \\frac{1}{(n - 1)n}",
+      "c_inline_math_01_01": "u_n = \\frac{\\sin^2 n - \\cos^3 n}{n}",
+      "d_inline_math_01_01": "u_n = \\frac{n + \\cos n}{n^2 + \\sin(n^2)}",
+      "e_inline_math_01_01": "u_n = \\frac{2^n}{n^2}",
+      "f_inline_math_01_01": "u_n = \\frac{n\\cos(n\\pi)}{n + 1}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-10",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_function_limits"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tính giới hạn",
+      "inline_math_01_01": "\\lim_{x \\to 1} x^2",
+      "line_01_02": "bằng định nghĩa."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-11",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_limits"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{x \\to 0} \\left(\\frac{1}{x}\\sqrt{1 + x} - \\frac{1}{x}\\right)",
+      "b_inline_math_01_01": "\\lim_{x \\to +\\infty} (\\sqrt[3]{x^3 + x^2 - 1} - x)",
+      "c_inline_math_01_01": "\\lim_{x \\to -\\infty} (x + \\sqrt{x^2 + 1})",
+      "d_inline_math_01_01": "\\lim_{x \\to 0} \\frac{\\sqrt[m]{1 + \\alpha x} - 1}{x},\\ (m \\in \\mathbb{N}^*, \\alpha \\neq 0)",
+      "e_inline_math_01_01": "\\lim_{x \\to 0^+} x^\\alpha \\sin \\frac{1}{x^\\beta},\\ \\alpha, \\beta \\in \\mathbb{R}",
+      "f_inline_math_01_01": "\\lim_{x \\to +\\infty} \\cos x"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-12",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_limits",
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Cho hàm số",
+      "inline_math_01_01": "f(x) = 1 + x\\sin \\frac{1}{x}",
+      "line_01_02": "với",
+      "inline_math_01_02": "x \\neq 0",
+      "line_01_03": "và hàm số",
+      "display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "2 + (x - 1)\\sin \\frac{1}{x - 1}, & \\text{nếu } x \\neq 1,",
+          "0, & \\text{nếu } x = 1."
+        ]
+      }
+    },
+    "part": {
+      "a_line_01_01": "Chứng minh rằng",
+      "a_inline_math_01_01": "\\lim_{x \\to 0} f(x) = 1",
+      "a_line_01_02": "và",
+      "a_inline_math_01_02": "\\lim_{x \\to 1} g(x) = 2",
+      "a_line_01_03": ".",
+      "b_line_01_01": "Khẳng định",
+      "b_inline_math_01_01": "\\lim_{x \\to 0} g(f(x)) = 2",
+      "b_line_01_02": "có đúng không? Giải thích."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-13",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "So sánh các cặp VCB sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\alpha(x) = \\sqrt{x + \\sqrt{x}}",
+      "a_line_01_01": "và",
+      "a_inline_math_01_02": "\\beta(x) = e^{\\sin x} - \\cos x",
+      "a_line_01_02": ", khi",
+      "a_inline_math_01_03": "x \\to 0^+",
+      "b_inline_math_01_01": "\\alpha(x) = \\sqrt[3]{x} - \\sqrt{x}",
+      "b_line_01_01": "và",
+      "b_inline_math_01_02": "\\beta(x) = \\cos x - 1",
+      "b_line_01_02": ", khi",
+      "b_inline_math_01_03": "x \\to 0^+",
+      "c_inline_math_01_01": "\\alpha(x) = x^3 + \\sin^2 x",
+      "c_line_01_01": "và",
+      "c_inline_math_01_02": "\\beta(x) = \\ln(1 + 2\\arctan(x^2))",
+      "c_line_01_02": ", khi",
+      "c_inline_math_01_03": "x \\to 0",
+      "d_inline_math_01_01": "\\alpha(x) = \\sin x - \\tan x + x^2",
+      "d_line_01_01": "và",
+      "d_inline_math_01_02": "\\beta(x) = \\sin x - \\tan x",
+      "d_line_01_02": ", khi",
+      "d_inline_math_01_03": "x \\to 0"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-14",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_limits",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{x \\to 0} \\frac{x + \\sin^2 x + \\tan^3 x}{e^x - \\cos 2x + 2x}",
+      "b_inline_math_01_01": "\\lim_{x \\to 0^+} \\frac{\\ln(x + \\arcsin^3 x) - \\ln x}{x^2}",
+      "c_inline_math_01_01": "\\lim_{x \\to +\\infty} (\\sin\\sqrt{x + 1} - \\sin\\sqrt{x})",
+      "d_inline_math_01_01": "\\lim_{x \\to 0} \\frac{\\sqrt{\\cos x} - \\sqrt[3]{\\cos x}}{\\sin^2 x}",
+      "e_inline_math_01_01": "\\lim_{x \\to 0} \\frac{1 - \\cos x \\cos 2x}{1 - \\cos x}",
+      "f_inline_math_01_01": "\\lim_{x \\to +\\infty} (3^x |\\sin x| + 2^x |\\cos x|)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-15",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Cho hàm số",
+      "display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "-1 \\text{ nếu } x \\in [k\\pi, \\frac{\\pi}{2} + k\\pi]",
+          "1 \\text{ nếu } x \\in (\\frac{\\pi}{2} + k\\pi, (k + 1)\\pi)"
+        ]
+      },
+      "line_02_01": ", với",
+      "inline_math_02_01": "k \\in \\mathbb{Z}",
+      "line_02_02": "."
+    },
+    "part": {
+      "a_line_01_01": "Xác định và phân loại các điểm gián đoạn của hàm số",
+      "a_inline_math_01_01": "f(x)",
+      "a_line_01_02": ".",
+      "b_line_01_01": "Xác định và phân loại các điểm gián đoạn của hàm số",
+      "b_inline_math_01_01": "f(x)\\sin x",
+      "b_line_01_02": "."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-16",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm",
+      "inline_math_01_01": "a",
+      "line_01_02": "để hàm số liên tục tại",
+      "inline_math_01_02": "x = 0"
+    },
+    "part": {
+      "a_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "\\frac{1 - \\cos x}{x^2}, & \\text{nếu } x \\neq 0,",
+          "a, & \\text{nếu } x = 0."
+        ]
+      },
+      "b_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "ax^2 + bx + 1, & \\text{nếu } x \\geq 0,",
+          "a\\cos x + b\\sin x, & \\text{nếu } x < 0."
+        ]
+      }
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-17",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Hàm",
+      "inline_math_01_01": "f(x)",
+      "line_01_02": "sau liên tục tại những giá trị",
+      "inline_math_01_02": "x",
+      "line_01_03": "nào?"
+    },
+    "part": {
+      "a_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "0, & \\text{nếu } x \\text{ hữu tỉ},",
+          "1, & \\text{nếu } x \\text{ vô tỉ}."
+        ]
+      },
+      "b_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "0, & \\text{nếu } x \\text{ hữu tỉ},",
+          "x, & \\text{nếu } x \\text{ vô tỉ}."
+        ]
+      }
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-18",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Điểm",
+      "inline_math_01_01": "x = 0",
+      "line_01_02": "là điểm gián đoạn loại gì của các hàm số sau?"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\frac{8}{1 - 2^{\\cot x}}",
+      "b_inline_math_01_01": "y = \\frac{1}{x}\\arcsin x",
+      "c_inline_math_01_01": "y = \\frac{\\sin \\frac{1}{x}}{e^{\\frac{1}{x}} + 1}",
+      "d_inline_math_01_01": "y = \\frac{e^{ax} - e^{bx}}{x}\\ (a \\neq b)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-19",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Cho hàm số",
+      "display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "a + e^{\\frac{b}{x}} & \\text{nếu } x > 0",
+          "e^{bx} & \\text{nếu } x < 0"
+        ]
+      },
+      "line_02_01": ", với",
+      "inline_math_02_01": "a, b \\in \\mathbb{R}",
+      "line_02_02": ". Tìm",
+      "inline_math_02_03": "a, b",
+      "line_02_04": "để hàm số",
+      "inline_math_02_05": "f(x)",
+      "line_02_06": "nhận",
+      "inline_math_02_07": "x = 0",
+      "line_02_08": "là"
+    },
+    "part": {
+      "a_line_01_01": "điểm gián đoạn loại I không bỏ được",
+      "b_line_01_01": "Gián đoạn loại I bỏ được",
+      "c_line_01_01": "Gián đoạn loại II"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-20",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng phương trình",
+      "inline_math_01_01": "\\alpha x^3 + \\sin(x + e^x) - \\ln(2x^2 + 1) = 0",
+      "line_01_02": "luôn có nghiệm với mọi",
+      "inline_math_01_02": "\\alpha \\in \\mathbb{R}",
+      "line_01_03": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-21",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tìm một hàm số",
+      "inline_math_01_01": "f(x)",
+      "line_01_02": "liên tục trên",
+      "inline_math_01_02": "\\mathbb{R}",
+      "line_01_03": "thoả mãn",
+      "inline_math_01_04": "\\lim_{x \\to +\\infty} f(x)",
+      "line_01_05": "và",
+      "inline_math_01_06": "\\lim_{x \\to -\\infty} f(x)",
+      "line_01_07": "tồn tại và hữu hạn nhưng",
+      "inline_math_01_08": "f(x)",
+      "line_01_09": "không đạt giá trị lớn nhất và không đạt giá trị nhỏ nhất trên",
+      "inline_math_01_10": "\\mathbb{R}",
+      "line_01_11": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-22",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_limits",
+      "c1_lhospital_rule"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{x \\to +\\infty} \\left(\\frac{x^2 - 1}{x^2 + 1}\\right)^{\\frac{x - 1}{x + 1}}",
+      "b_inline_math_01_01": "\\lim_{x \\to 0^+} (\\cos\\sqrt{x})^{\\frac{1}{x}}",
+      "c_inline_math_01_01": "\\lim_{x \\to 0} [\\ln(e + 2x)]^{\\frac{1}{\\sin x}}",
+      "d_inline_math_01_01": "\\lim_{x \\to +\\infty} \\left(\\sin\\frac{1}{x} + \\cos\\frac{1}{x}\\right)^x",
+      "e_inline_math_01_01": "\\lim_{x \\to 1} (1 + \\sin(\\pi x))^{\\cot(\\pi x)}",
+      "f_inline_math_01_01": "\\lim_{x \\to 0^+} x^{\\frac{1}{\\sin \\frac{1}{x} + \\ln x}}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-23",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_continuous_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hai điểm",
+      "inline_math_01_01": "A = (-1, 3)",
+      "line_01_02": "và",
+      "inline_math_01_02": "B = (2, 4)",
+      "line_01_03": ". Tìm tất cả các giá trị",
+      "inline_math_01_04": "a \\in \\mathbb{R}",
+      "line_01_05": "sao cho với mọi hàm số",
+      "inline_math_01_06": "f(x)",
+      "line_01_07": "liên tục có đồ thị đi qua",
+      "inline_math_01_08": "A",
+      "line_01_09": "và",
+      "inline_math_01_10": "B",
+      "line_01_11": "thì đường thẳng",
+      "inline_math_01_12": "y = ax",
+      "line_01_13": "luôn cắt đồ thị hàm số",
+      "inline_math_01_14": "f(x)",
+      "line_01_15": "tại ít nhất một điểm khác",
+      "inline_math_01_16": "A",
+      "line_01_17": "và",
+      "inline_math_01_18": "B",
+      "line_01_19": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-24",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tìm đạo hàm của hàm số",
+      "display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "1 - x, & \\text{nếu } x < 1,",
+          "(1 - x)(2 - x), & \\text{nếu } 1 \\leq x \\leq 2,",
+          "x - 2, & \\text{nếu } x > 2."
+        ]
+      }
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-25",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tìm",
+      "inline_math_01_01": "f'(x)",
+      "line_01_02": "biết",
+      "inline_math_01_03": "\\frac{d}{dx}[f(2017x)] = x^2",
+      "line_01_04": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-26",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_continuous_functions",
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Cho hàm số",
+      "display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "x^n \\sin \\frac{1}{x}, & \\text{nếu } x \\neq 0,",
+          "0, & \\text{nếu } x = 0,"
+        ]
+      },
+      "line_02_01": "(với",
+      "inline_math_02_01": "n \\in \\mathbb{Z}",
+      "line_02_02": ")."
+    },
+    "part": {
+      "a_line_01_01": "Tìm",
+      "a_inline_math_01_01": "n",
+      "a_line_01_02": "để hàm số liên tục tại",
+      "a_inline_math_01_02": "x = 0",
+      "a_line_01_03": ".",
+      "b_line_01_01": "Tìm",
+      "b_inline_math_01_01": "n",
+      "b_line_01_02": "để hàm số khả vi tại",
+      "b_inline_math_01_02": "x = 0",
+      "b_line_01_03": ".",
+      "c_line_01_01": "Tìm",
+      "c_inline_math_01_01": "n",
+      "c_line_01_02": "để",
+      "c_inline_math_01_02": "\\lim_{x \\to 0^+} f'(x)",
+      "c_line_01_03": "và",
+      "c_inline_math_01_03": "\\lim_{x \\to 0^-} f'(x)",
+      "c_line_01_04": "không tồn tại nhưng hàm số",
+      "c_inline_math_01_04": "f(x)",
+      "c_line_01_05": "vẫn khả vi tại",
+      "c_inline_math_01_05": "x = 0",
+      "c_line_01_06": ".",
+      "d_line_01_01": "Tìm",
+      "d_inline_math_01_01": "n",
+      "d_line_01_02": "để hàm số để",
+      "d_inline_math_01_02": "f'(x)",
+      "d_line_01_03": "liên tục tại",
+      "d_inline_math_01_03": "x = 0",
+      "d_line_01_04": "."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-27",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính đạo hàm của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "f(x) = \\frac{\\sin x}{\\sqrt{1 + \\cos^2 x}}",
+      "b_inline_math_01_01": "f(x) = \\arcsin(x + e^x)",
+      "c_inline_math_01_01": "f(x) = \\ln(\\cos x + \\arccos x)",
+      "d_inline_math_01_01": "f(x) = \\sqrt{\\tanh x}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-28",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "g(x)",
+      "line_01_02": "là hàm số ngược của hàm số",
+      "inline_math_01_02": "f(x) = \\sinh(x)",
+      "line_01_03": ". Tính",
+      "inline_math_01_04": "g'(x), x \\in \\mathbb{R}",
+      "line_01_05": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-29",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "f(x) = |x - a|\\varphi(x)",
+      "line_01_02": ", trong đó",
+      "inline_math_01_03": "\\varphi(x)",
+      "line_01_04": "là một hàm số liên tục và",
+      "inline_math_01_05": "\\varphi(a) \\neq 0",
+      "line_01_06": ". Chứng minh rằng",
+      "inline_math_01_07": "f(x)",
+      "line_01_08": "không khả vi tại điểm",
+      "inline_math_01_09": "x = a",
+      "line_01_10": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-30",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm vi phân của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\frac{1}{a} \\arctan \\frac{x}{a},\\ (a \\neq 0)",
+      "b_inline_math_01_01": "y = \\arcsin \\frac{x}{a},\\ (a \\neq 0)",
+      "c_inline_math_01_01": "y = \\frac{1}{2a} \\ln \\left|\\frac{x - a}{x + a}\\right|,\\ (a \\neq 0)",
+      "d_inline_math_01_01": "y = \\ln |x + \\sqrt{x^2 + a}|"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-31",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\frac{d}{d(x^2)} \\left(\\frac{\\sin x}{x}\\right)",
+      "b_inline_math_01_01": "\\frac{d(\\sin x)}{d(\\cos x)}",
+      "c_inline_math_01_01": "\\frac{d}{d(x^3)} (x^3 - 2x^6 - x^9)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-32",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính gần đúng giá trị của các biểu thức sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\sqrt[3]{7{,}97}",
+      "b_inline_math_01_01": "\\sqrt[4]{\\frac{2 - 0{,}02}{2 + 0{,}02}}",
+      "c_inline_math_01_01": "\\sqrt{3e^{0{,}04} + 1{,}02^2}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-33",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm đạo hàm cấp cao của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\frac{x^2}{1 - x}",
+      "a_line_01_01": ", tính",
+      "a_inline_math_01_02": "y^{(8)}(x)",
+      "b_inline_math_01_01": "y = \\frac{x + 2}{x^2 + 5x + 4}",
+      "b_line_01_01": ", tính",
+      "b_inline_math_01_02": "y^{(10)}(x)",
+      "c_inline_math_01_01": "y = \\frac{1 + x}{\\sqrt{1 - x}}",
+      "c_line_01_01": ", tính",
+      "c_inline_math_01_02": "y^{(100)}(x)",
+      "d_inline_math_01_01": "y = \\ln(2x - x^2)",
+      "d_line_01_01": ", tính",
+      "d_inline_math_01_02": "y^{(5)}(x)",
+      "e_inline_math_01_01": "y = x^2 \\sin x",
+      "e_line_01_01": ", tính",
+      "e_inline_math_01_02": "y^{(50)}(x)",
+      "f_inline_math_01_01": "y = e^{x^2}",
+      "f_line_01_01": ", tính",
+      "f_inline_math_01_02": "y^{(10)}(0)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-34",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính đạo hàm cấp",
+      "inline_math_01_01": "n",
+      "line_01_02": "của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\frac{x}{x^2 - 1}",
+      "b_inline_math_01_01": "y = \\frac{1}{x^2 - 3x + 2}",
+      "c_inline_math_01_01": "y = \\frac{x}{\\sqrt[3]{1 + x}}",
+      "d_inline_math_01_01": "y = \\sin^4 x + \\cos^4 x",
+      "e_inline_math_01_01": "y = \\cos(2 - 3x)",
+      "f_inline_math_01_01": "y = e^{ax} \\sin(bx + c),\\ a, b, c \\in \\mathbb{R}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-35",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm vi phân cấp cao của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = (2x + 1) \\sin x",
+      "a_line_01_01": ". Tính",
+      "a_inline_math_01_02": "d^{10}y(0)",
+      "b_inline_math_01_01": "y = e^x \\cos x",
+      "b_line_01_01": ". Tính",
+      "b_inline_math_01_02": "d^{20}y(0)",
+      "c_inline_math_01_01": "y = x^9 \\ln x",
+      "c_line_01_01": ". Tính",
+      "c_inline_math_01_02": "d^{10}y(1)",
+      "d_inline_math_01_01": "y = x^2 e^{ax}",
+      "d_line_01_01": ". Tính",
+      "d_inline_math_01_02": "d^{20}y(0),\\ a \\in \\mathbb{R}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-36",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng",
+      "inline_math_01_01": "\\forall a, b, c \\in \\mathbb{R}",
+      "line_01_02": ", phương trình",
+      "display_math_01_01": "a\\cos x + b\\cos 2x + c\\cos 3x = 0",
+      "line_02_01": "có nghiệm trong khoảng",
+      "inline_math_02_01": "(0, \\pi)",
+      "line_02_02": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-37",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng phương trình",
+      "inline_math_01_01": "x^n + px + q = 0",
+      "line_01_02": "với",
+      "inline_math_01_02": "n",
+      "line_01_03": "nguyên dương,",
+      "inline_math_01_04": "n \\geq 2",
+      "line_01_05": ", không thể có quá 2 nghiệm thực nếu",
+      "inline_math_01_06": "n",
+      "line_01_07": "chẵn, không có quá 3 nghiệm thực nếu",
+      "inline_math_01_08": "n",
+      "line_01_09": "lẻ."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-38",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho ba số thực",
+      "inline_math_01_01": "a, b, c",
+      "line_01_02": "thỏa mãn",
+      "inline_math_01_02": "a + b + c = 0",
+      "line_01_03": ". Chứng minh rằng phương trình",
+      "inline_math_01_04": "8ax^7 + 3bx^2 + c = 0",
+      "line_01_05": "có ít nhất một nghiệm trong khoảng",
+      "inline_math_01_06": "(0, 1)",
+      "line_01_07": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-39",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Giải thích tại sao công thức Cauchy dạng",
+      "inline_math_01_01": "\\frac{f(b) - f(a)}{g(b) - g(a)} = \\frac{f'(c)}{g'(c)}",
+      "line_01_02": "không áp dụng được đối với các hàm số",
+      "inline_math_01_03": "f(x) = x^2",
+      "line_01_04": ",",
+      "inline_math_01_05": "g(x) = x^3",
+      "line_01_06": ",",
+      "inline_math_01_07": "-1 \\leq x \\leq 1",
+      "line_01_08": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-40",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Chứng minh các bất đẳng thức sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "|\\sin x - \\sin y| \\leq |x - y|",
+      "b_inline_math_01_01": "\\frac{a - b}{a} < \\ln\\frac{a}{b} < \\frac{a - b}{b},\\ 0 < b < a",
+      "c_inline_math_01_01": "\\frac{b - a}{1 + b^2} < \\arctan b - \\arctan a < \\frac{b - a}{1 + a^2},\\ 0 < a < b"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-41",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tồn tại hay không hàm số",
+      "inline_math_01_01": "f(x)",
+      "line_01_02": "sao cho",
+      "inline_math_01_03": "f(0) = -1",
+      "line_01_04": ",",
+      "inline_math_01_05": "f(2) = 4",
+      "line_01_06": "và",
+      "inline_math_01_07": "f'(x) \\leq 2",
+      "line_01_08": "với mọi",
+      "inline_math_01_09": "x",
+      "line_01_10": "?"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-42",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_infinitesimals_infinities",
+      "c1_lhospital_rule"
+    ],
+    "point": null,
+    "main": {},
+    "part": {
+      "a_line_01_01": "Chứng minh rằng với mọi",
+      "a_inline_math_01_01": "\\alpha, \\beta > 0",
+      "a_line_01_02": "thì",
+      "a_inline_math_01_02": "\\lim_{x \\to +\\infty} \\frac{e^{\\alpha x}}{x^\\beta} = +\\infty",
+      "a_line_01_03": "và",
+      "a_inline_math_01_03": "\\lim_{x \\to +\\infty} \\frac{(\\ln x)^\\alpha}{x^\\beta} = 0",
+      "a_line_01_04": ".",
+      "b_line_01_01": "Tìm điều kiện của",
+      "b_inline_math_01_01": "\\beta \\in \\mathbb{R}",
+      "b_line_01_02": "để hàm số",
+      "b_inline_math_01_02": "y = \\ln(x)|\\sin x|^\\beta",
+      "b_line_01_03": "là một vô cùng lớn khi",
+      "b_inline_math_01_03": "x \\to +\\infty",
+      "b_line_01_04": "."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-43",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_function_limits",
+      "c1_lhospital_rule",
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{x \\to 1} \\left(\\frac{x}{x - 1} - \\frac{1}{\\ln x}\\right)",
+      "b_inline_math_01_01": "\\lim_{x \\to +\\infty} \\frac{e^{\\frac{1}{x}} - \\cos\\frac{1}{x}}{1 - \\sqrt{1 - \\frac{1}{x^2}}}",
+      "c_inline_math_01_01": "\\lim_{x \\to 0} \\frac{e^x \\sin x - x(1 + x)}{x^3}",
+      "d_inline_math_01_01": "\\lim_{x \\to 0} \\frac{\\sin(\\sin x) - x + \\frac{x^3}{3}}{x^5}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-44",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_lhospital_rule",
+      "c1_function_limits"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{x \\to 0^+} x^x",
+      "b_inline_math_01_01": "\\lim_{x \\to 0} (1 - \\cos x)^{\\tan x}",
+      "c_inline_math_01_01": "\\lim_{x \\to -\\infty} (x^2 + 2^x)^{\\frac{1}{x}}",
+      "d_inline_math_01_01": "\\lim_{x \\to 0^+} (\\sinh x)^{\\tanh x}",
+      "e_inline_math_01_01": "\\lim_{x \\to 0^+} x^{\\frac{1}{\\ln x}}",
+      "f_inline_math_01_01": "\\lim_{x \\to 0^+} x^{\\frac{|\\sin \\frac{1}{x}|}{\\ln x}}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-45",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_infinitesimals_infinities",
+      "c1_lhospital_rule"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Xét hàm",
+      "inline_math_01_01": "f(x) = x + \\cos x",
+      "line_01_02": ",",
+      "inline_math_01_02": "g(x) = x - \\sin x",
+      "line_01_03": ",",
+      "inline_math_01_03": "x \\in \\mathbb{R}",
+      "line_01_04": "."
+    },
+    "part": {
+      "a_line_01_01": "Chứng minh",
+      "a_inline_math_01_01": "f(x)",
+      "a_line_01_02": "và",
+      "a_inline_math_01_02": "g(x)",
+      "a_line_01_03": "là hai vô cùng lớn tương đương khi",
+      "a_inline_math_01_03": "x \\to +\\infty",
+      "a_line_01_04": ". Ta có thể áp dụng quy tắc L'Hospital để chứng minh không?",
+      "b_line_01_01": "Chứng minh",
+      "b_inline_math_01_01": "e^{f(x)}",
+      "b_line_01_02": "và",
+      "b_inline_math_01_02": "e^{g(x)}",
+      "b_line_01_03": "là hai vô cùng lớn khi",
+      "b_inline_math_01_03": "x \\to +\\infty",
+      "b_line_01_04": ". Hai vô cùng lớn này có tương đương với nhau không? Tại sao?"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-46",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Xét",
+      "inline_math_01_01": "f_1(x) = x",
+      "line_01_02": ",",
+      "inline_math_01_02": "f_2(x) = x + x^2",
+      "line_01_03": "và",
+      "display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "x^3 \\sin \\frac{1}{x} & \\text{nếu } x \\neq 0,",
+          "0 & \\text{nếu } x = 0."
+        ]
+      },
+      "line_02_01": "Chứng minh rằng",
+      "inline_math_02_01": "g(f_1(x))",
+      "line_02_02": "và",
+      "inline_math_02_02": "g(f_2(x))",
+      "line_02_03": "là hai vô cùng bé khi",
+      "inline_math_02_03": "x \\to 0",
+      "line_02_04": "nhưng không tương đương với nhau."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-47",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính khai triển Maclaurin đến cấp 4 của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "f(x) = \\sin^2 x",
+      "b_inline_math_01_01": "f(x) = \\frac{1}{\\sqrt{1 + x}}",
+      "c_inline_math_01_01": "f(x) = \\ln(1 + 3x)",
+      "d_inline_math_01_01": "f(x) = \\sinh(2x)",
+      "e_inline_math_01_01": "f(x) = e^{x^2}",
+      "f_inline_math_01_01": "f(x) = \\cosh^2(x)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-48",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm khai triển Taylor đến cấp 4 của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "f(x) = \\sin(x)",
+      "a_line_01_01": "tại",
+      "a_inline_math_01_02": "x = 1",
+      "b_inline_math_01_01": "f(x) = \\tan(x)",
+      "b_line_01_01": "tại",
+      "b_inline_math_01_02": "x = \\frac{\\pi}{4}",
+      "c_inline_math_01_01": "f(x) = \\sin(\\sin x)",
+      "c_line_01_01": "tại",
+      "c_inline_math_01_02": "x = 0",
+      "d_inline_math_01_01": "f(x) = \\sin(\\cos x)",
+      "d_line_01_01": "tại",
+      "d_inline_math_01_02": "x = 0"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-49",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_taylor_maclaurin",
+      "c1_derivatives_differentials"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Cho phân tích phân thức",
+      "display_math_01_01": "\\frac{1}{x^n(x - 2)} = \\frac{A_{n-1}}{x} + \\frac{A_{n-2}}{x^2} + \\dots + \\frac{A_1}{x^{n-1}} + \\frac{A_0}{x^n} + \\frac{B}{x - 2},\\ x \\neq 0, x \\neq 2."
+    },
+    "part": {
+      "a_line_01_01": "Chứng minh rằng",
+      "a_inline_math_01_01": "B = \\frac{1}{2^n}",
+      "a_line_01_02": ". (Gợi ý: Nhân cả hai vế với",
+      "a_inline_math_01_02": "x - 2",
+      "a_line_01_03": ").",
+      "b_line_01_01": "Chứng minh rằng với giá trị nguyên",
+      "b_inline_math_01_01": "0 \\leq k \\leq n - 1",
+      "b_line_01_02": ",",
+      "b_display_math_01_01": "A_k = \\frac{1}{k!} \\left.\\frac{d^k}{dx^k}\\left(\\frac{1}{x - 2}\\right)\\right|_{x=0}.",
+      "b_line_02_01": "(Gợi ý: Nhân cả hai vế với",
+      "b_inline_math_02_01": "x^n",
+      "b_line_02_02": "rồi lấy đạo hàm cấp",
+      "b_inline_math_02_03": "k",
+      "b_line_02_03": "hai vế)."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-50",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_taylor_maclaurin",
+      "c1_function_limits"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Xác định",
+      "inline_math_01_01": "a, b",
+      "line_01_02": "sao cho hàm số sau đây có giới hạn hữu hạn khi",
+      "inline_math_01_03": "x \\to 0",
+      "display_math_01_01": "f(x) = \\frac{1}{\\sin^3 x} - \\frac{1}{x^3} - \\frac{a}{x^2} - \\frac{b}{x}."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-51",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_monotonic_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Khảo sát tính đơn điệu của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = x^4 - 2x^3 + 2x - 1",
+      "b_inline_math_01_01": "y = 3\\arctan x - \\ln(1 + x^2)",
+      "c_inline_math_01_01": "y = \\cosh x",
+      "d_inline_math_01_01": "y = x + |\\sin 2x|,\\ x \\in [0, \\pi]"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-52",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_monotonic_functions",
+      "c1_taylor_maclaurin"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Chứng minh các bất đẳng thức sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "2x \\arctan x \\geq \\ln(1 + x^2)",
+      "a_line_01_01": "với mọi",
+      "a_inline_math_01_02": "x \\in \\mathbb{R}",
+      "b_inline_math_01_01": "x - \\frac{x^2}{2} \\leq \\ln(1 + x) \\leq x",
+      "b_line_01_01": "với mọi",
+      "b_inline_math_01_02": "x \\geq 0",
+      "c_inline_math_01_01": "\\cos x \\leq 1 - \\frac{x^2}{2} + \\frac{x^4}{24}",
+      "c_line_01_01": "với mọi",
+      "c_inline_math_01_02": "x \\in \\left[0, \\frac{\\pi}{2}\\right]"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-53",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_single_variable_extrema"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm giá trị lớn nhất và giá trị nhỏ nhất của các hàm số trên đoạn đã cho."
+    },
+    "part": {
+      "a_inline_math_01_01": "y = x^3 - 3x + 2",
+      "a_line_01_01": "trên đoạn",
+      "a_inline_math_01_02": "[-2, 2]",
+      "b_inline_math_01_01": "y = \\frac{x^2}{x^2 + 1}",
+      "b_line_01_01": "trên đoạn",
+      "b_inline_math_01_02": "[0, 1]",
+      "c_inline_math_01_01": "y = e^{-2x}(x^2 + x + 1)",
+      "c_line_01_01": "trên đoạn",
+      "c_inline_math_01_02": "[0, 4]",
+      "d_inline_math_01_01": "y = \\sin x + \\sin 3x",
+      "d_line_01_01": "trên đoạn",
+      "d_inline_math_01_02": "[0, 10\\pi]"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-54",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_single_variable_extrema"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm cực trị của các hàm số"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\frac{3x^2 + 4x + 4}{x^2 + x + 1}",
+      "b_inline_math_01_01": "y = x - \\ln(1 + x)",
+      "c_inline_math_01_01": "y = \\sqrt[3]{(1 - x)(x - 2)^2}",
+      "d_inline_math_01_01": "y = x^{\\frac{2}{3}} + (x - 2)^{\\frac{2}{3}}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-55",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c1_curve_sketching"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tìm tiệm cận của các đường cong sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\sqrt[3]{1 + x^3}",
+      "b_inline_math_01_01": "y = \\ln(1 + e^{-x})",
+      "c_inline_math_01_01": "y = \\frac{x^3 \\operatorname{arccot} x}{1 + x^2}",
+      "d_inline_math_01_01": "y = \\sqrt{\\frac{x^3}{x - 2}}",
+      "e_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "x = t",
+          "y = t + 2\\arctan t"
+        ]
+      },
+      "f_inline_math_01_01": "y = \\frac{x - 2}{\\sqrt{x^2 + 1}}",
+      "g_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "x = \\frac{2t}{1 - t^2}",
+          "y = \\frac{t^2}{1 + t}"
+        ]
+      }
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null,
+      "g": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-56",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c1_continuous_functions",
+      "c1_curve_sketching"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "(Mở rộng của Bài 23) Cho hai điểm",
+      "inline_math_01_01": "A = (-1, 3)",
+      "line_01_02": "và",
+      "inline_math_01_02": "B = (2, 4)",
+      "line_01_03": ". Tìm tất cả các giá trị",
+      "inline_math_01_04": "a \\in \\mathbb{R}",
+      "line_01_05": "sao cho với mọi đường cong cho bởi tham số",
+      "inline_math_01_06": "(C)",
+      "display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "x = x(t)",
+          "y = y(t)"
+        ]
+      },
+      "line_02_01": ", với",
+      "inline_math_02_01": "t \\in \\mathbb{R}",
+      "line_02_02": ", với",
+      "inline_math_02_03": "x(t), y(t)",
+      "line_02_04": "là các hàm số liên tục, đi qua",
+      "inline_math_02_05": "A",
+      "line_02_06": "và",
+      "inline_math_02_07": "B",
+      "line_02_08": "thì đường thẳng",
+      "inline_math_02_09": "y = ax",
+      "line_02_10": "luôn cắt",
+      "inline_math_02_11": "(C)",
+      "line_02_12": "tại ít nhất một điểm khác",
+      "inline_math_02_13": "A",
+      "line_02_14": "và",
+      "inline_math_02_15": "B",
+      "line_02_16": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-57",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_definite_integrals",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng hàm số",
+      "inline_math_01_01": "f(x) = \\int_0^x \\sqrt{\\tan(t)} dt",
+      "line_01_02": "là một vô cùng bé khi",
+      "inline_math_01_02": "x \\to 0^+",
+      "line_01_03": ". So sánh bậc của",
+      "inline_math_01_04": "f(x)",
+      "line_01_05": "với",
+      "inline_math_01_06": "\\alpha(x) = \\sqrt{x}",
+      "line_01_07": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-58",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_definite_integrals",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng hàm số",
+      "inline_math_01_01": "f(x) = \\int_0^x \\arctan t dt",
+      "line_01_02": "là một vô cùng lớn khi",
+      "inline_math_01_02": "x \\to +\\infty",
+      "line_01_03": ". So sánh bậc của",
+      "inline_math_01_04": "f(x)",
+      "line_01_05": "với",
+      "inline_math_01_06": "\\beta(x) = \\ln x",
+      "line_01_07": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-59",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals",
+      "c1_lhospital_rule"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{x \\to 0^+} \\frac{\\int_0^{\\sin x} \\sqrt{\\tan t} dt}{\\int_0^{\\tan x} \\sqrt{\\sin t} dt}",
+      "b_inline_math_01_01": "\\lim_{x \\to +\\infty} \\frac{\\int_0^x (\\arctan t)^2 dt}{\\sqrt{x^2 + 1}}",
+      "c_inline_math_01_01": "\\lim_{x \\to +\\infty} \\frac{\\left(\\int_0^x e^{t^2} dt\\right)^2}{\\int_0^x e^{2t^2} dt}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  }
+]

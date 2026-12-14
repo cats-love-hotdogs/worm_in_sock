@@ -1,0 +1,108 @@
+[
+  {
+    "question_code": "2026-10-23-11-02-1",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c5_inner_product_spaces",
+      "c5_gram_schmidt_process",
+      "c5_orthogonal_projection"
+    ],
+    "point": "3",
+    "main": {
+      "line_01_01": "Cho không gian Euclid",
+      "inline_math_01_01": "\\mathbb{R}^3",
+      "line_01_02": "với tích vô hướng thông thường,",
+      "inline_math_01_02": "V = \\operatorname{Span}\\{\\epsilon_1, \\epsilon_2, \\epsilon_3\\}",
+      "line_01_03": "với",
+      "inline_math_01_03": "\\epsilon_1 = (1, 0, 1)",
+      "line_01_04": ";",
+      "inline_math_01_04": "\\epsilon_2 = (0, 1, 1)",
+      "line_01_05": ";",
+      "inline_math_01_05": "\\epsilon_3 = (1, 1, 2)",
+      "line_01_06": "."
+    },
+    "part": {
+      "a_line_01_01": "Tìm",
+      "a_inline_math_01_01": "u \\in \\mathbb{R}^3",
+      "a_line_01_02": "sao cho",
+      "a_inline_math_01_02": "u",
+      "a_line_01_03": "có độ dài là",
+      "a_inline_math_01_03": "3\\sqrt{3}",
+      "a_line_01_04": "và",
+      "a_inline_math_01_04": "u",
+      "a_line_01_05": "trực giao với",
+      "a_inline_math_01_05": "\\epsilon_1, \\epsilon_2, \\epsilon_3",
+      "a_line_01_06": ".",
+      "b_line_01_01": "Bằng phương pháp trực chuẩn hóa Gram-Schmidt tìm một cơ sở trực chuẩn của",
+      "b_inline_math_01_01": "V",
+      "b_line_01_02": ".",
+      "c_line_01_01": "Tìm hình chiếu trực giao của",
+      "c_inline_math_01_01": "\\omega = (3, 3, 3)",
+      "c_line_01_02": "lên",
+      "c_inline_math_01_02": "V",
+      "c_line_01_03": "."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-23-11-02-2",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c5_quadratic_forms",
+      "c5_orthogonal_reduction_quadratic_form",
+      "c5_conic_sections"
+    ],
+    "point": "3",
+    "main": {
+      "line_01_01": "Trên",
+      "inline_math_01_01": "\\mathbb{R}^2",
+      "line_01_02": "xét dạng toàn phương",
+      "display_math_01_01": "Q(v) = x^2 + 4y^2 + 4xy, v = (x, y) \\in \\mathbb{R}^2."
+    },
+    "part": {
+      "a_line_01_01": "Đưa",
+      "a_inline_math_01_01": "Q",
+      "a_line_01_02": "về dạng chính tắc bằng phương pháp chéo hóa trực giao, viết biểu thức mới của",
+      "a_inline_math_01_02": "Q",
+      "a_line_01_03": ".",
+      "b_line_01_01": "Nhận dạng đường bậc hai sau",
+      "b_inline_math_01_01": "x^2 + 4y^2 + 4xy - 6y = 0",
+      "b_line_01_02": "."
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-23-11-02-3",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_determinants",
+      "c5_orthogonal_diagonalization"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "P \\in M_n(\\mathbb{R})",
+      "line_01_02": "và",
+      "inline_math_01_02": "P",
+      "line_01_03": "là một ma trận trực giao thỏa mãn",
+      "inline_math_01_03": "\\det P = -1",
+      "line_01_04": ". Chứng minh rằng ma trận",
+      "inline_math_01_04": "(I + P)",
+      "line_01_05": "không khả nghịch với",
+      "inline_math_01_05": "I",
+      "line_01_06": "là ma trận đơn vị cấp",
+      "inline_math_01_06": "n",
+      "line_01_07": "."
+    },
+    "solution": null
+  }
+]

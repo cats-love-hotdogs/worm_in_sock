@@ -1,0 +1,71 @@
+[
+  {
+    "question_code": "2026-10-23-11-02-1",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_matrix_operations"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Cho các ma trận",
+      "inline_math_01_01": "A =",
+      "inline_matrix_01_01": {
+        "style": "pmatrix",
+        "rows": [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "0",
+            "3"
+          ]
+        ]
+      },
+      "line_01_02": "và",
+      "inline_math_01_02": "B =",
+      "inline_matrix_01_02": {
+        "style": "pmatrix",
+        "rows": [
+          [
+            "4",
+            "0"
+          ],
+          [
+            "0",
+            "6"
+          ]
+        ]
+      },
+      "line_01_03": ". Giải phương trình ma trận",
+      "inline_math_01_03": "AX + XA = B",
+      "line_01_04": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-11-02-2",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_determinants",
+      "c5_orthogonal_diagonalization"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "P \\in M_n(\\mathbb{R})",
+      "line_01_02": "và",
+      "inline_math_01_02": "P",
+      "line_01_03": "là một ma trận trực giao thỏa mãn",
+      "inline_math_01_03": "\\det P = -1",
+      "line_01_04": ". Chứng minh rằng ma trận",
+      "inline_math_01_04": "(I + P)",
+      "line_01_05": "không khả nghịch với",
+      "inline_math_01_05": "I",
+      "line_01_06": "là ma trận đơn vị cấp",
+      "inline_math_01_06": "n",
+      "line_01_07": "."
+    },
+    "solution": null
+  }
+]

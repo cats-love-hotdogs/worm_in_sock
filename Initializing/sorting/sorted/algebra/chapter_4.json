@@ -1,0 +1,46 @@
+[
+  {
+    "question_code": "2026-10-23-11-02-1",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c4_linear_mappings",
+      "c4_kernel_and_image"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Cho ma trận",
+      "inline_math_01_01": "A =",
+      "inline_matrix_01_01": {
+        "style": "pmatrix",
+        "rows": [
+          [
+            "1",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      "line_01_02": ". Xét ánh xạ tuyến tính",
+      "inline_math_01_02": "f : M_{4 \\times 1}(\\mathbb{R}) \\to M_{3 \\times 1}(\\mathbb{R})",
+      "line_01_03": "cho tương ứng",
+      "inline_math_01_03": "f(X) = AX",
+      "line_01_04": ". Tìm một cơ sở và số chiều của",
+      "inline_math_01_04": "\\operatorname{Ker} f",
+      "line_01_05": "."
+    },
+    "solution": null
+  }
+]

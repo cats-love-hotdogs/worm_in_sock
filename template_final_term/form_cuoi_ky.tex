@@ -1,0 +1,60 @@
+\documentclass[14pt, a4paper]{extarticle}
+\usepackage[utf8]{vietnam}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{mathptmx}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{indentfirst}
+\usepackage{fancyhdr}
+\usepackage{thoth}
+
+\geometry{
+  left=2cm,
+  right=2cm,
+  top=1.5cm,
+  bottom=2cm
+}
+
+\pagestyle{empty}
+
+% Đây là phần form đề thi cuối kỳ, áp dụng cho các môn học Giải tích I, Giải tích II, Giải tích III, Đại số.
+
+
+\begin{document}
+
+\Header{1} % Tham số 1 ở đây là mã đề
+
+\vspace{2pt} % Không thay đổi
+\noindent\rule{\textwidth}{0.5pt} % Không thay đổi
+
+\Heading{\CalOne}{\CalOneCode} % Hai tham số ở đây là tên môn học và mã học phần
+
+\OnePointQues{1} Tìm tập xác định và tập giá trị của hàm số
+\[ y = \ln\left(\sqrt{1 - x^2}\right). \]
+
+\vspace{0.3cm} % Sử dụng khi bài toán kết thúc bằng displaymath hoặc equation
+\OnePointQues{2} Tính giới hạn $\displaystyle \lim_{x \to 0} \frac{\arcsin(2x) + x^2}{\arctan(x)}$.
+
+\vspace{0.5cm} % Sử dụng khi bài toán kết thúc bằng inline math, text
+\OnePointQues{3} Tính giới hạn $\displaystyle \lim_{(x,y) \to (0,0)} \frac{x^3 + y^3}{x^2 + y^2}$.
+
+\vspace{0.5cm}
+\OnePointQues{4} Tính tích phân $\displaystyle \int \frac{1 - 2x}{\sqrt{2x - x^2}} dx$.
+
+\vspace{0.5cm}
+\OnePointQues{5} Tính $f^{(100)}(0)$ với $f(x) = x^2\left(\sin 2x + e^{x^2}\right)$.
+
+\vspace{0.3cm}
+\OnePointQues{6} Tính giới hạn
+\[ \lim_{n \to \infty} \sum_{k=1}^{n} \frac{1}{\sqrt{4n^2 - k^2}}. \]
+
+%....còn nhiều câu nữa....
+% cẩu trúc đề cuối kỳ sẽ đảm bảo số điểm các câu cộng lại sẽ bằng 10 điểm và số câu 1 điểm sẽ phải không nhỏ hơn một nửa tổng số câu. Các câu hỏi bắt buộc là tự luận. Vị trí câu 2 điểm (nếu có) là ngẫu nhiên chứ không có vị trí bắt buộc.
+
+\Ending%
+
+\end{document}

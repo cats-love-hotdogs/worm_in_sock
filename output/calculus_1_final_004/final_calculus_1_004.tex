@@ -1,0 +1,69 @@
+\documentclass[14pt, a4paper]{extarticle}
+\usepackage[utf8]{vietnam}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{mathptmx}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{indentfirst}
+\usepackage{fancyhdr}
+\usepackage{thoth}
+
+\geometry{
+    left=2cm,
+    right=2cm,
+    top=1.5cm,
+    bottom=2cm
+}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\Header{004}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{0.5pt}
+
+\Heading{\CalOne}{\CalOneCode}
+
+\TwoPointQues{1} Xét hàm $f(x) = x + \cos x$ , $g(x) = x - \sin x$ , $x \in \mathbb{R}$ .
+\begin{enumerate}[label=\alph*)]
+    \item Chứng minh $f(x)$ và $g(x)$ là hai vô cùng lớn tương đương khi $x \to +\infty$ . Ta có thể áp dụng quy tắc L'Hospital để chứng minh không?
+    \item Chứng minh $e^{f(x)}$ và $e^{g(x)}$ là hai vô cùng lớn khi $x \to +\infty$ . Hai vô cùng lớn này có tương đương với nhau không? Tại sao?
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{2} Chứng minh rằng hàm số $f(x) = \int_0^x \sqrt{\tan(t)} dt$ là một vô cùng bé khi $x \to 0^+$ . So sánh bậc của $f(x)$ với $\alpha(x) = \sqrt{x}$ .
+
+\vspace{0.5cm}
+\OnePointQues{3} Tính diện tích phần hình phẳng giới hạn bởi đường cong $x^3 + y^3 = 6xy$ , $x, y \ge 0$ .
+
+\vspace{0.5cm}
+\OnePointQues{4} Tồn tại hay không hàm số $f(x)$ sao cho $f(0) = -1$ , $f(2) = 4$ và $f'(x) \leq 2$ với mọi $x$ ?
+
+\vspace{0.5cm}
+\TwoPointQues{5} Cho hàm số $f(x) = \frac{x + 1}{x - 1}$ và hàm số $g(x) = \frac{2x}{x + 2}$ .
+\begin{enumerate}[label=\alph*)]
+    \item Tính $f(f(x)), g(g(x))$ và $f(g(x))$ .
+    \item Tìm hàm số $h(x)$ sao cho $f(h(x)) = g(x)$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{6} Tìm tiệm cận của đồ thị hàm số $y = \sqrt{x^2 + 1}$ .
+
+\vspace{0.5cm}
+\OnePointQues{7} Chứng minh rằng phương trình $x^n + px + q = 0$ với $n$ nguyên dương, $n \geq 2$ , không thể có quá 2 nghiệm thực nếu $n$ chẵn, không có quá 3 nghiệm thực nếu $n$ lẻ.
+
+\vspace{0.5cm}
+\OnePointQues{8} Xét $f_1(x) = x$ , $f_2(x) = x + x^2$ và \[\begin{cases} x^3 \sin \frac{1}{x} & \text{nếu } x \neq 0, \\ 0 & \text{nếu } x = 0. \end{cases}\]
+Chứng minh rằng $g(f_1(x))$ và $g(f_2(x))$ là hai vô cùng bé khi $x \to 0$ nhưng không tương đương với nhau.
+
+\vspace{0.5cm}
+
+\Ending%
+
+\end{document}

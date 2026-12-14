@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICSC — Hệ thống tạo đề thi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montagu+Slab:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="/static/common.js"></script>
+  <script defer src="/static/render.js"></script>
+  <script defer src="/static/generate.js"></script>
+  <script defer src="/static/data.js"></script>
+  <script defer src="/static/bank.js"></script>
+  <script defer src="/static/outputs.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <div class="header-top">
+        <div>
+          <h1>ICSC — Hệ thống tạo đề thi</h1>
+          <p class="subtitle">Intelligent Course Support Center</p>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#generate" class="nav-link" data-nav="generate">Tạo đề</a>
+        <a href="#data" class="nav-link" data-nav="data">Dữ liệu</a>
+        <a href="#bank" class="nav-link" data-nav="bank">Kho câu hỏi</a>
+        <a href="#outputs" class="nav-link" data-nav="outputs">Đề đã tạo</a>
+      </nav>
+    </header>
+
+    <!-- View 1: Tạo đề -->
+    <section class="view" data-view="generate">
+      <form id="exam-form" class="card" novalidate>
+        <section class="section">
+          <h2>1. Môn học</h2>
+          <div id="subjects-list" class="option-grid" role="radiogroup" aria-label="Môn học"></div>
+        </section>
+
+        <section class="section">
+          <h2>2. Loại đề</h2>
+          <div id="exam-types-list" class="option-stack" role="radiogroup" aria-label="Loại đề"></div>
+        </section>
+
+        <section class="section" id="options-section">
+          <h2>3. Tùy chọn</h2>
+
+          <div id="code-options" class="option-panel">
+            <label class="field-label" for="exam-code-input">Mã đề</label>
+            <input
+              type="text"
+              id="exam-code-input"
+              class="text-input"
+              maxlength="20"
+              autocomplete="off"
+            >
+            <p class="hint" id="exam-code-hint"></p>
+          </div>
+
+          <div id="practice-options" class="option-panel hidden">
+            <div class="practice-toolbar">
+              <span class="field-label">Phạm vi kiến thức</span>
+              <button type="button" id="select-all-btn" class="btn-secondary">Chọn tất cả</button>
+            </div>
+            <p id="practice-status" class="hint"></p>
+            <div id="chapters-list" class="chapters-list"></div>
+
+            <div class="count-panel">
+              <span class="field-label">Số lượng câu hỏi</span>
+              <div class="count-modes">
+                <label class="inline-radio">
+                  <input type="radio" name="count-mode" value="all" checked>
+                  <span>Toàn bộ câu phù hợp</span>
+                </label>
+                <label class="inline-radio">
+                  <input type="radio" name="count-mode" value="fixed">
+                  <span>Số câu cố định</span>
+                </label>
+                <input
+                  type="number"
+                  id="practice-count-input"
+                  class="number-input"
+                  min="1"
+                  step="1"
+                  placeholder="VD: 10"
+                  disabled
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="actions">
+          <button type="submit" id="generate-btn" class="btn-primary">Tạo đề</button>
+          <span id="form-status" class="status-text" aria-live="polite"></span>
+        </div>
+      </form>
+
+      <section id="result-section" class="card hidden" aria-live="polite">
+        <h2>Kết quả</h2>
+        <p id="result-message" class="result-message"></p>
+        <div id="result-links" class="result-links"></div>
+        <details id="result-log-details" class="log-details">
+          <summary>Nhật ký</summary>
+          <pre id="result-log" class="log-pre"></pre>
+        </details>
+      </section>
+    </section>
+
+    <!-- View 2: Dữ liệu -->
+    <section class="view hidden" data-view="data">
+      <div class="card">
+        <div class="section-header-row">
+          <h2>Tải tài liệu đề thi</h2>
+          <button type="button" id="refresh-data-btn" class="btn-secondary">Làm mới</button>
+        </div>
+        <div id="upload-dropzone" class="dropzone" tabindex="0" role="button" aria-label="Chọn hoặc kéo thả tệp ảnh hoặc PDF">
+          <p class="dropzone-title">Kéo thả ảnh hoặc PDF vào đây, hoặc bấm để chọn tệp</p>
+          <p class="hint">Hỗ trợ: PNG, JPG, JPEG, WEBP, GIF, BMP, PDF (tối đa 50 MB / tệp)</p>
+          <input
+            type="file"
+            id="upload-file-input"
+            class="hidden"
+            multiple
+            accept=".png,.jpg,.jpeg,.webp,.gif,.bmp,.pdf"
+          >
+        </div>
+        <p id="upload-status" class="hint status-line" aria-live="polite"></p>
+        <div id="inputs-list" class="file-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Chạy xử lý dữ liệu</h2>
+        <p id="api-key-status" class="status-banner"></p>
+
+        <div class="pipeline-controls">
+          <div class="control-block">
+            <span class="field-label">Chế độ chạy</span>
+            <div class="radio-group-vertical">
+              <label class="inline-radio">
+                <input type="radio" name="pipeline-mode" value="full" checked>
+                <span>Đầy đủ (OCR → Phân loại)</span>
+              </label>
+              <label class="inline-radio">
+                <input type="radio" name="pipeline-mode" value="ocr">
+                <span>Chỉ OCR</span>
+              </label>
+              <label class="inline-radio">
+                <input type="radio" name="pipeline-mode" value="sort">
+                <span>Chỉ phân loại (SORTER)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <label class="field-label" for="pipeline-subject">Môn học (OCR)</label>
+            <select id="pipeline-subject" class="select-input">
+              <option value="">Tự nhận diện</option>
+            </select>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="pipeline-reprocess">
+              <span>Quét lại toàn bộ tệp (--reprocess)</span>
+            </label>
+            <p class="hint warn-text">Có thể tạo câu hỏi trùng lặp trong kho nếu các tệp cũ đã được phân loại trước đó.</p>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="pipeline-run-btn" class="btn-primary">Chạy</button>
+          <button type="button" id="pipeline-stop-btn" class="btn-secondary" disabled>Dừng</button>
+          <span id="pipeline-status-text" class="status-text" aria-live="polite">Chưa chạy</span>
+        </div>
+
+        <pre id="pipeline-log" class="log-pre pipeline-log"></pre>
+      </div>
+
+      <div class="card">
+        <h2>Kết quả OCR</h2>
+        <div id="ocr-outputs-list" class="file-list"></div>
+      </div>
+    </section>
+
+    <!-- View 3: Kho câu hỏi -->
+    <section class="view hidden" data-view="bank">
+      <div class="card">
+        <h2>Kho câu hỏi</h2>
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label class="field-label" for="bank-subject">Môn học</label>
+            <select id="bank-subject" class="select-input"></select>
+          </div>
+          <div class="filter-field">
+            <label class="field-label" for="bank-chapter">Chương</label>
+            <select id="bank-chapter" class="select-input"></select>
+          </div>
+          <div class="filter-field">
+            <label class="field-label" for="bank-type">Loại câu</label>
+            <select id="bank-type" class="select-input"></select>
+          </div>
+          <div class="filter-field">
+            <label class="field-label" for="bank-tag">Tag kiến thức</label>
+            <select id="bank-tag" class="select-input"></select>
+          </div>
+          <div class="filter-field">
+            <label class="field-label" for="bank-used">Trạng thái sử dụng</label>
+            <select id="bank-used" class="select-input">
+              <option value="">Tất cả</option>
+              <option value="used">Đã dùng gần đây</option>
+              <option value="unused">Chưa dùng</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label class="field-label" for="bank-search">Tìm kiếm</label>
+            <input
+              type="search"
+              id="bank-search"
+              class="text-input full-width"
+              placeholder="Tìm theo nội dung hoặc mã câu"
+            >
+          </div>
+        </div>
+        <p id="bank-summary" class="hint summary-line"></p>
+      </div>
+
+      <div id="bank-items" class="bank-items"></div>
+
+      <div id="bank-pagination" class="pagination hidden">
+        <button type="button" id="bank-prev-btn" class="btn-secondary">‹ Trước</button>
+        <span id="bank-page-info" class="page-info"></span>
+        <button type="button" id="bank-next-btn" class="btn-secondary">Sau ›</button>
+      </div>
+    </section>
+
+    <!-- View 4: Đề đã tạo -->
+    <section class="view hidden" data-view="outputs">
+      <div class="card">
+        <div class="section-header-row">
+          <h2>Thư mục đề đã tạo</h2>
+          <button type="button" id="refresh-outputs-btn" class="btn-secondary">Làm mới</button>
+        </div>
+        <div id="outputs-list" class="outputs-list"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-header-row">
+          <h2>Lịch sử tạo đề (dùng để tránh trùng câu)</h2>
+          <button type="button" id="refresh-history-btn" class="btn-secondary">Làm mới</button>
+        </div>
+        <p class="hint history-note">Hệ thống lưu tối đa 5 đề gần nhất trong nhật ký để ưu tiên tránh lặp lại câu hỏi.</p>
+        <div id="history-list" class="outputs-list"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

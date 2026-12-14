@@ -1,0 +1,886 @@
+[
+  {
+    "question_code": "2026-10-22-21-33-1",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals",
+      "c2_definite_integrals"
+    ],
+    "point": "2",
+    "main": {
+      "line_01_01": "Tính các tích phân sau:"
+    },
+    "part": {
+      "a_display_math_01_01": "\\int \\frac{dx}{x\\sqrt{x^2 + 1}}",
+      "b_display_math_01_01": "\\int_0^{\\sqrt{3}} x \\arctan xdx"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-22-21-33-2",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_improper_unbounded_functions",
+      "c2_improper_convergence_tests"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Xét sự hội tụ của tích phân suy rộng",
+      "display_math_01_01": "\\int_0^1 \\frac{\\ln(x + 1)}{(1 - \\cos x)\\sqrt{x + 1}}dx."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-22-21-33-3",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_app_solid_volume"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Với",
+      "inline_math_01_01": "c \\in \\mathbb{R}",
+      "line_01_02": ", gọi",
+      "inline_math_01_02": "V(c)",
+      "line_01_03": "là thể tích của vật thể tròn xoay sinh ra khi quay miền giới hạn bởi các đường",
+      "inline_math_01_03": "y = x^3",
+      "line_01_04": ",",
+      "inline_math_01_04": "x = 1",
+      "line_01_05": "và trục",
+      "inline_math_01_05": "Ox",
+      "line_01_06": ", quanh đường thẳng",
+      "inline_math_01_06": "y = c",
+      "line_01_07": "một vòng. Tìm công thức tường minh để tính",
+      "inline_math_01_07": "V(c)",
+      "line_01_08": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-1",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tính tích phân",
+      "inline_math_01_01": "\\int \\frac{1 - 2x}{\\sqrt{2x - x^2}} dx",
+      "line_01_02": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-2",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_improper_infinite_intervals"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tính tích phân suy rộng",
+      "display_math_01_01": "\\int_0^{+\\infty} x e^{-x^2} dx."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-3",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tính giới hạn",
+      "display_math_01_01": "\\lim_{n \\to \\infty} \\sum_{k=1}^n \\frac{1}{\\sqrt{4n^2 - k^2}}."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-23-09-51-4",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_app_plane_area"
+    ],
+    "point": "1",
+    "question": {
+      "line_01_01": "Tính diện tích phần hình phẳng giới hạn bởi đường cong",
+      "inline_math_01_01": "x^3 + y^3 = 6xy",
+      "line_01_02": ",",
+      "inline_math_01_02": "x, y \\ge 0",
+      "line_01_03": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-1",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân bất định sau theo phương pháp đổi biến:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int \\frac{2x + 1}{\\sqrt[5]{x^2 + x}} dx",
+      "b_inline_math_01_01": "\\int 2x e^{x^2 + 1} dx",
+      "c_inline_math_01_01": "\\int \\tanh x dx",
+      "d_inline_math_01_01": "\\int \\frac{(\\ln x - 1)^2}{x} dx",
+      "e_inline_math_01_01": "\\int \\frac{\\sin(\\tan x)}{\\cos^2 x} dx",
+      "f_inline_math_01_01": "\\int \\frac{\\arcsin x}{\\sqrt{1 - x^2}} dx"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-2",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân bất định sau theo phương pháp tích phân từng phần:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int (x + 2)\\ln x dx",
+      "b_inline_math_01_01": "\\int (2x - 1)^2 e^x dx",
+      "c_inline_math_01_01": "\\int (x^2 + x + 1)\\sin(x) dx",
+      "d_inline_math_01_01": "\\int (x - \\cosh x)^2 dx",
+      "e_inline_math_01_01": "\\int \\arcsin x dx",
+      "f_inline_math_01_01": "\\int \\sin x \\sinh x dx"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-3",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân bất định của các phân thức hữu tỷ:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int \\frac{dx}{1 - 3x + 2x^2}",
+      "b_inline_math_01_01": "\\int \\frac{dx}{9x^2 + 4}",
+      "c_inline_math_01_01": "\\int \\frac{(2x + 1)dx}{4x^2 + 4x + 10}",
+      "d_inline_math_01_01": "\\int \\frac{dx}{x^3 + 8}",
+      "e_inline_math_01_01": "\\int \\frac{dx}{(x^2 + 4)(9x^2 + 1)}",
+      "f_inline_math_01_01": "\\int \\frac{dx}{x^3(x^2 + 1)}",
+      "g_inline_math_01_01": "\\int \\frac{dx}{\\sin x}",
+      "h_inline_math_01_01": "\\int \\frac{dx}{\\cos x}",
+      "i_inline_math_01_01": "\\int \\frac{\\arctan x}{(x + 1)^2} dx"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null,
+      "g": null,
+      "h": null,
+      "i": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-4",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân bất định của các hàm vô tỷ:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int \\sqrt{x^2 + 4} dx",
+      "b_inline_math_01_01": "\\int \\sqrt{9 - 4x^2} dx",
+      "c_inline_math_01_01": "\\int \\frac{1}{\\sqrt{x^2 + 4}} dx",
+      "d_inline_math_01_01": "\\int \\frac{1}{\\sqrt{8 - 6x - 9x^2}} dx",
+      "e_inline_math_01_01": "\\int (x + 1)\\sqrt{x^2 + 1} dx",
+      "f_inline_math_01_01": "\\int \\frac{\\sqrt{x^2 + 1}}{x} dx",
+      "g_inline_math_01_01": "\\int \\frac{\\sqrt{1 - x^2}}{x} dx",
+      "h_inline_math_01_01": "\\int \\frac{dx}{x\\sqrt{x^2 + 1}}",
+      "i_inline_math_01_01": "\\int \\frac{dx}{x\\sqrt{1 - x^2}}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null,
+      "g": null,
+      "h": null,
+      "i": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-5",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân bất định sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int e^{\\sin^2 x} \\sin 2x dx",
+      "b_inline_math_01_01": "\\int (\\ln x + 2)^2 dx",
+      "c_inline_math_01_01": "\\int \\frac{x dx}{(x + 2)(x + 5)}",
+      "d_inline_math_01_01": "\\int \\frac{(x^2 + 2)dx}{x^3 + 1}",
+      "e_inline_math_01_01": "\\int \\frac{dx}{(x + a)^2(x + b)^2}",
+      "f_inline_math_01_01": "\\int \\sin 5x \\cos 3x dx",
+      "g_inline_math_01_01": "\\int \\tan^3 x dx",
+      "h_inline_math_01_01": "\\int \\frac{dx}{3\\sin x - 4\\cos x}",
+      "i_inline_math_01_01": "\\int \\frac{(3 - 2x)dx}{\\sqrt{1 - x^2}}",
+      "j_inline_math_01_01": "\\int \\frac{dx}{1 + \\sqrt{x^2 + 4x + 5}}",
+      "k_inline_math_01_01": "\\int \\frac{(x + 1)dx}{\\sqrt{x^2 - 2x - 1}}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null,
+      "g": null,
+      "h": null,
+      "i": null,
+      "j": null,
+      "k": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-6",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân bất định sau với",
+      "inline_math_01_01": "m, n \\in \\mathbb{Z}"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int \\sin(nx) \\cos(mx) dx",
+      "b_inline_math_01_01": "\\int \\sin(nx) \\sin(mx) dx",
+      "c_inline_math_01_01": "\\int \\cos(nx) \\cos(mx) dx"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-7",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_indefinite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Lập công thức truy hồi tính",
+      "inline_math_01_01": "I_n, n \\in \\mathbb{N}"
+    },
+    "part": {
+      "a_inline_math_01_01": "I_n = \\int x^n e^x dx",
+      "b_inline_math_01_01": "I_n = \\int \\sin^n x dx",
+      "c_inline_math_01_01": "I_n = \\int \\frac{dx}{\\cos^n x}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-8",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hàm số",
+      "inline_math_01_01": "f(x) = e^x",
+      "line_01_02": ". Viết tổng tích phân của hàm số",
+      "inline_math_01_02": "f(x)",
+      "line_01_03": "trên đoạn",
+      "inline_math_01_04": "[0, 1]",
+      "line_01_05": ", phép chia",
+      "inline_math_01_06": "x_i = \\frac{i}{n}, 0 \\leq i \\leq n",
+      "line_01_07": ", điểm chọn",
+      "inline_math_01_08": "x_j^* = x_j, 1 \\leq j \\leq n",
+      "line_01_09": ". Tính giới hạn của tổng tích phân trên."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-9",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các đạo hàm"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\frac{d}{dx} \\int_x^y e^{t^2} dt",
+      "b_inline_math_01_01": "\\frac{d}{dy} \\int_x^y e^{t^2} dt",
+      "c_inline_math_01_01": "\\frac{d}{dx} \\int_{x^2}^{x^3} \\frac{dt}{\\sqrt{1 + t^4}}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-10",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Dùng định nghĩa và cách tính tích phân xác định, tìm các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{n \\to \\infty} \\left[\\frac{1}{n\\alpha} + \\frac{1}{n\\alpha + \\beta} + \\frac{1}{n\\alpha + 2\\beta} + \\dots + \\frac{1}{n\\alpha + (n - 1)\\beta}\\right],\\ (\\alpha, \\beta > 0)",
+      "b_inline_math_01_01": "\\lim_{n \\to \\infty} \\frac{1}{n}\\left(\\sqrt{1 + \\frac{1}{n}} + \\sqrt{1 + \\frac{2}{n}} + \\dots + \\sqrt{1 + \\frac{n}{n}}\\right)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-11",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_definite_integrals",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng hàm số",
+      "inline_math_01_01": "f(x) = \\int_0^x \\sqrt{\\tan(t)} dt",
+      "line_01_02": "là một vô cùng bé khi",
+      "inline_math_01_02": "x \\to 0^+",
+      "line_01_03": ". So sánh bậc của",
+      "inline_math_01_04": "f(x)",
+      "line_01_05": "với",
+      "inline_math_01_06": "\\alpha(x) = \\sqrt{x}",
+      "line_01_07": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-12",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_definite_integrals",
+      "c1_infinitesimals_infinities"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng hàm số",
+      "inline_math_01_01": "f(x) = \\int_0^x \\arctan t dt",
+      "line_01_02": "là một vô cùng lớn khi",
+      "inline_math_01_02": "x \\to +\\infty",
+      "line_01_03": ". So sánh bậc của",
+      "inline_math_01_04": "f(x)",
+      "line_01_05": "với",
+      "inline_math_01_06": "\\beta(x) = \\ln x",
+      "line_01_07": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-13",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals",
+      "c1_lhospital_rule"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các giới hạn sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\lim_{x \\to 0^+} \\frac{\\int_0^{\\sin x} \\sqrt{\\tan t} dt}{\\int_0^{\\tan x} \\sqrt{\\sin t} dt}",
+      "b_inline_math_01_01": "\\lim_{x \\to +\\infty} \\frac{\\int_0^x (\\arctan t)^2 dt}{\\sqrt{x^2 + 1}}",
+      "c_inline_math_01_01": "\\lim_{x \\to +\\infty} \\frac{\\left(\\int_0^x e^{t^2} dt\\right)^2}{\\int_0^x e^{2t^2} dt}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-14",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính tích phân xác định trên đoạn",
+      "inline_math_01_01": "[-2, 2]",
+      "line_01_02": "của các hàm số sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "f(x) = (x + \\cosh x)^2",
+      "b_inline_math_01_01": "f(x) = \\ln(x + \\sqrt{x^2 + 1})",
+      "c_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "-1 & \\text{nếu } x < -1",
+          "-x & \\text{nếu } x \\geq -1"
+        ]
+      },
+      "d_inline_math_01_01": "f(x) = \\frac{1}{(x^2 + 1)(2^x + 1)}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-15",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân xác định sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int_0^{\\sqrt{3}} \\frac{dx}{9 + x^2}",
+      "b_inline_math_01_01": "\\int_2^4 \\frac{dx}{2 - x - x^2}",
+      "c_inline_math_01_01": "\\int_0^{\\frac{1}{\\sqrt{2}}} \\sqrt{1 - x^2} dx",
+      "d_inline_math_01_01": "\\int_0^1 \\arccos(x) dx",
+      "e_inline_math_01_01": "\\int_0^{\\frac{\\pi}{2}} \\frac{dx}{\\sin x + 2\\cos x + 2}",
+      "f_inline_math_01_01": "\\int_0^\\pi x^2 \\sin(nx) dx,\\ n \\in \\mathbb{N}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-16",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính các tích phân xác định sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int_{1/e}^e |\\ln x|(x + 1) dx",
+      "b_inline_math_01_01": "\\int_1^e (x \\ln x)^2 dx",
+      "c_inline_math_01_01": "\\int_0^{3\\pi/2} \\frac{dx}{2 + \\cos x}",
+      "d_inline_math_01_01": "\\int_0^{\\pi/6} \\frac{\\sin 2x \\cos x}{(1 + \\tan^2 x)^2} dx",
+      "e_inline_math_01_01": "\\int_0^3 \\arcsin\\sqrt{\\frac{x}{1 + x}} dx",
+      "f_inline_math_01_01": "\\int_0^{\\pi/2} \\cos^n x \\cos(nx) dx,\\ n \\in \\mathbb{N}^*"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-17",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Chứng minh rằng nếu",
+      "inline_math_01_01": "f(x)",
+      "line_01_02": "liên tục trên",
+      "inline_math_01_02": "[0, 1]",
+      "line_01_03": "thì",
+      "display_math_01_01": "\\text{a) } \\int_0^{\\pi/2} f(\\sin x)dx = \\int_0^{\\pi/2} f(\\cos x)dx \\qquad \\text{b) } \\int_0^\\pi x f(\\sin x)dx = \\int_0^\\pi \\frac{\\pi}{2} f(\\sin x)dx",
+      "line_02_01": "Áp dụng công thức trên, tính các tích phân sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int_0^\\pi \\frac{x\\sin x dx}{1 + \\cos^2 x}",
+      "b_inline_math_01_01": "\\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}dx}{\\sqrt{\\sin x} + \\sqrt{\\cos x}}"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-18",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_definite_integrals"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho",
+      "inline_math_01_01": "f(x), g(x)",
+      "line_01_02": "là hai hàm số khả tích trên",
+      "inline_math_01_03": "[a, b]",
+      "line_01_04": ". Chứng minh bất đẳng thức (với",
+      "inline_math_01_05": "a < b",
+      "line_01_06": ")",
+      "display_math_01_01": "\\left(\\int_a^b f(x)g(x)dx\\right)^2 \\leq \\left(\\int_a^b f^2(x)dx\\right)\\left(\\int_a^b g^2(x)dx\\right).",
+      "line_02_01": "(Bất đẳng thức Cauchy-Schwartz)"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-19",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_improper_infinite_intervals",
+      "c2_improper_unbounded_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Xét sự hội tụ và tính (trong trường hợp hội tụ) các tích phân suy rộng sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int_{-\\infty}^0 x e^x dx",
+      "b_inline_math_01_01": "\\int_{-\\infty}^{+\\infty} \\frac{dx}{(x^2 + 1)^2}",
+      "c_inline_math_01_01": "\\int_0^1 \\frac{dx}{\\sqrt{x(1 - x)}}",
+      "d_inline_math_01_01": "\\int_2^{+\\infty} \\frac{dx}{x\\ln x}",
+      "e_inline_math_01_01": "\\int_0^{+\\infty} \\frac{dx}{x^2 + 3x + 2}",
+      "f_inline_math_01_01": "\\int_0^{+\\infty} \\frac{x^2 + 1}{x^4 + 1} dx"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-20",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_improper_convergence_tests",
+      "c2_improper_infinite_intervals",
+      "c2_improper_unbounded_functions"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Xét sự hội tụ của các tích phân suy rộng sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "\\int_1^{+\\infty} \\frac{\\ln(1 + x)dx}{x^2}",
+      "b_inline_math_01_01": "\\int_1^{+\\infty} \\frac{dx}{\\sqrt{x + x^3}}",
+      "c_inline_math_01_01": "\\int_2^{+\\infty} \\frac{x dx}{\\ln^3 x}",
+      "d_inline_math_01_01": "\\int_0^1 \\frac{dx}{\\tan x - x}",
+      "e_inline_math_01_01": "\\int_0^\\pi \\frac{dx}{\\sqrt[3]{\\sin x}}",
+      "f_inline_math_01_01": "\\int_0^{+\\infty} \\frac{\\ln(1 + 3x)}{x\\sqrt{x}} dx",
+      "g_inline_math_01_01": "\\int_0^{+\\infty} \\cos(\\alpha x) e^{-sx} dx,\\ s > 0",
+      "h_inline_math_01_01": "\\int_0^{+\\infty} e^{-sx} \\ln x dx,\\ s > 0",
+      "i_inline_math_01_01": "\\int_0^{+\\infty} \\frac{x - \\sin x}{\\sqrt{x^7}} dx",
+      "j_inline_math_01_01": "\\int_0^{+\\infty} \\frac{\\arctan x dx}{\\sqrt{x^3}}",
+      "k_inline_math_01_01": "\\int_0^{+\\infty} \\frac{\\sin 2x}{x} dx",
+      "l_inline_math_01_01": "\\int_0^{+\\infty} \\frac{\\cos x - \\cos 2x}{\\sqrt{x}(1 + x^2)} dx"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null,
+      "f": null,
+      "g": null,
+      "h": null,
+      "i": null,
+      "j": null,
+      "k": null,
+      "l": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-21",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_improper_convergence_tests",
+      "c2_improper_unbounded_functions"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Khảo sát sự hội tụ của tích phân suy rộng",
+      "inline_math_01_01": "\\int_0^1 x^\\alpha (\\ln x)^\\beta dx",
+      "line_01_02": "với",
+      "inline_math_01_03": "\\alpha, \\beta \\in \\mathbb{R}",
+      "line_01_04": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-22",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_improper_convergence_tests",
+      "c2_improper_infinite_intervals"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Chứng minh rằng tích phân suy rộng",
+      "inline_math_01_01": "\\int_0^{+\\infty} x^\\alpha e^{-2x} dx",
+      "line_01_02": "hội tụ khi và chỉ khi",
+      "inline_math_01_03": "\\alpha > -1",
+      "line_01_04": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-23",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_improper_infinite_intervals"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Nếu",
+      "inline_math_01_01": "\\int_0^{+\\infty} f(x)dx",
+      "line_01_02": "hội tụ thì có suy ra được",
+      "inline_math_01_03": "\\lim_{x \\to +\\infty} f(x) = 0",
+      "line_01_04": "không? Xét ví dụ",
+      "inline_math_01_05": "\\int_0^{+\\infty} \\sin(x^2) dx",
+      "line_01_06": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-24",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_improper_infinite_intervals"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Cho hàm",
+      "inline_math_01_01": "f(x)",
+      "line_01_02": "liên tục trên",
+      "inline_math_01_03": "[a, +\\infty)",
+      "line_01_04": "và",
+      "inline_math_01_05": "\\lim_{x \\to +\\infty} f(x) = A \\neq 0",
+      "line_01_06": ". Tích phân suy rộng",
+      "inline_math_01_07": "\\int_a^{+\\infty} f(x)dx",
+      "line_01_08": "có hội tụ không?"
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-25",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_app_plane_area"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính diện tích hình phẳng giới hạn bởi"
+    },
+    "part": {
+      "a_line_01_01": "Parabol",
+      "a_inline_math_01_01": "y = x^2 + 4",
+      "a_line_01_02": "và đường thẳng",
+      "a_inline_math_01_02": "x - y + 4 = 0",
+      "b_line_01_01": "Đường cong",
+      "b_inline_math_01_01": "y = x^3",
+      "b_line_01_02": "và các đường",
+      "b_inline_math_01_02": "y = x, y = 4x,\\ (x \\geq 0)",
+      "c_line_01_01": "Đường tròn",
+      "c_inline_math_01_01": "x^2 + y^2 = 2x",
+      "c_line_01_02": "và parabol",
+      "c_inline_math_01_02": "y^2 = x,\\ (y^2 \\leq x)",
+      "d_line_01_01": "Đường cong",
+      "d_inline_math_01_01": "y^2 = x^2 - x^4",
+      "e_line_01_01": "Đường cong",
+      "e_inline_math_01_01": "x^4 + y^4 = x^2 + y^2"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null,
+      "c": null,
+      "d": null,
+      "e": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-26",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_app_solid_volume"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tính thể tích của vật thể là phần chung của hai hình trụ",
+      "inline_math_01_01": "x^2 + y^2 \\leq a^2",
+      "line_01_02": "và",
+      "inline_math_01_03": "y^2 + z^2 \\leq a^2",
+      "line_01_04": ",",
+      "inline_math_01_05": "(a > 0)",
+      "line_01_06": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-27",
+    "question_type": "FRQ_SP",
+    "section_tags": [
+      "c2_app_solid_volume"
+    ],
+    "point": null,
+    "question": {
+      "line_01_01": "Tính thể tích vật thể giới hạn bởi mặt cong",
+      "inline_math_01_01": "z = 4 - y^2",
+      "line_01_02": ", các mặt phẳng tọa độ",
+      "inline_math_01_03": "x = 0, z = 0",
+      "line_01_04": "và mặt phẳng",
+      "inline_math_01_05": "x = a\\ (a \\neq 0)",
+      "line_01_06": "."
+    },
+    "solution": null
+  },
+  {
+    "question_code": "2026-10-24-16-21-28",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_app_solid_volume"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính thể tích khối tròn xoay tạo nên khi quay hình giới hạn bởi các đường",
+      "inline_math_01_01": "y = 2x - x^2",
+      "line_01_02": "và",
+      "inline_math_01_03": "y = 0"
+    },
+    "part": {
+      "a_line_01_01": "quanh trục Ox một vòng",
+      "b_line_01_01": "quanh trục Oy một vòng"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-29",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_app_arc_length"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính độ dài các đường cong sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\ln \\frac{e^x + 1}{e^x - 1}",
+      "a_line_01_01": "khi",
+      "a_inline_math_01_02": "x",
+      "a_line_01_02": "biến thiên từ 1 đến 2",
+      "b_display_system_01_01": {
+        "style": "cases",
+        "eqs": [
+          "x = a\\left(\\cos t + \\ln\\tan\\frac{t}{2}\\right)",
+          "y = a\\sin t"
+        ]
+      },
+      "b_line_01_01": "khi",
+      "b_inline_math_01_01": "t",
+      "b_line_01_02": "biến thiên từ",
+      "b_inline_math_01_02": "\\frac{\\pi}{3}",
+      "b_line_01_03": "đến",
+      "b_inline_math_01_03": "\\frac{\\pi}{2},\\ (a > 0)"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  },
+  {
+    "question_code": "2026-10-24-16-21-30",
+    "question_type": "FRQ_MP",
+    "section_tags": [
+      "c2_app_surface_of_revolution"
+    ],
+    "point": null,
+    "main": {
+      "line_01_01": "Tính diện tích mặt tròn xoay tạo nên khi quay các đường sau:"
+    },
+    "part": {
+      "a_inline_math_01_01": "y = \\sin x,\\ 0 \\leq x \\leq \\frac{\\pi}{2}",
+      "a_line_01_01": "quay quanh trục Ox",
+      "b_inline_math_01_01": "y = \\frac{1}{3}(1 - x)^3,\\ 0 \\leq x \\leq 1",
+      "b_line_01_01": "quay quanh trục Ox"
+    },
+    "end": null,
+    "solution": {
+      "a": null,
+      "b": null
+    }
+  }
+]
