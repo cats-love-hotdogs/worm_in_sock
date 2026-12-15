@@ -10,7 +10,10 @@ import re
 import subprocess
 import sys
 import threading
+import time
+import urllib.error
 import urllib.parse
+import urllib.request
 from datetime import datetime
 from pathlib import Path
 
@@ -23,6 +26,38 @@ OCR_OUTPUT_DIR = INIT_DIR / "OCR" / "output"
 OCR_PROCESSED_LOG = INIT_DIR / "OCR" / ".processed_files.json"
 SORT_PROCESSED_LOG = INIT_DIR / "sorting" / ".processed_files.json"
 INITIALIZER = INIT_DIR / "initializer.py"
+OCR_SCRIPT = INIT_DIR / "OCR" / "OCR.py"
+
+DEFAULT_OCR_MODEL = "gemini-3.5-flash-lite"
+DEFAULT_TAG_MODEL = "gemini-3.5-flash"
+FALLBACK_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "gemini-3.1-flash-lite",
+    "gemini-3.1-pro-preview",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-pro",
+]
+_EXCLUDED_MODEL_MARKERS = (
+    "-tts",
+    "-image",
+    "nano-banana",
+    "transcribe",
+    "robotics",
+    "computer-use",
+    "customtools",
+    "omni",
+)
+_MODEL_NAME_RE = re.compile(r"^[A-Za-z0-9._-]{1,80}$")
+
+_MODELS_CACHE_LOCK = threading.Lock()
+_MODELS_CACHE_DATA: list[str] | None = None
+_MODELS_CACHE_TS = 0.0
+_MODELS_CACHE_TTL = 300.0
 
 SUPPORTED_IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"}
 SUPPORTED_PDF_EXTS = {".pdf"}
@@ -45,10 +80,11 @@ def _read_json_list(path: Path) -> set[str]:
     return set()
 
 
-def api_key_status() -> bool:
-    """Kiểm tra đã cấu hình GEMINI_API_KEY hay chưa (không trả giá trị key)."""
-    if (os.environ.get("GEMINI_API_KEY") or "").strip():
-        return True
+def _get_api_key() -> str:
+    """Đọc GEMINI_API_KEY từ biến môi trường hoặc file .env (chỉ dùng nội bộ)."""
+    env_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if env_key:
+        return env_key
 
     env_paths = [
         OCR_INPUT_DIR.parent / ".env",
@@ -69,8 +105,104 @@ def api_key_status() -> bool:
             if key.strip() == "GEMINI_API_KEY":
                 cleaned = val.strip().strip('"').strip("'").strip()
                 if cleaned:
-                    return True
-    return False
+                    return cleaned
+    return ""
+
+
+def api_key_status() -> bool:
+    """Kiểm tra đã cấu hình GEMINI_API_KEY hay chưa (không trả giá trị key)."""
+    return bool(_get_api_key())
+
+
+def fetch_gemini_models(force_refresh: bool = False) -> tuple[list[str], str]:
+    """Lấy danh sách model phù hợp OCR/Tagging trực tiếp từ Gemini API (có cache 5 phút)."""
+    global _MODELS_CACHE_DATA, _MODELS_CACHE_TS
+
+    now = time.monotonic()
+    with _MODELS_CACHE_LOCK:
+        if (
+            not force_refresh
+            and _MODELS_CACHE_DATA is not None
+            and (now - _MODELS_CACHE_TS) < _MODELS_CACHE_TTL
+        ):
+            return list(_MODELS_CACHE_DATA), "api"
+        cached_backup = list(_MODELS_CACHE_DATA) if _MODELS_CACHE_DATA is not None else None
+
+    key = _get_api_key()
+    if not key:
+        return list(FALLBACK_MODELS), "fallback"
+
+    req = urllib.request.Request(
+        "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+        headers={"x-goog-api-key": key},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+        raw_models = payload.get("models") if isinstance(payload, dict) else None
+        if not isinstance(raw_models, list):
+            raise ValueError("Invalid models payload")
+
+        filtered: list[str] = []
+        for item in raw_models:
+            if not isinstance(item, dict):
+                continue
+            methods = item.get("supportedGenerationMethods") or []
+            if "generateContent" not in methods:
+                continue
+            raw_name = str(item.get("name") or "")
+            name = raw_name[7:] if raw_name.startswith("models/") else raw_name
+            if not (name.startswith("gemini-") or name.startswith("gemma-")):
+                continue
+            lower_name = name.lower()
+            if any(marker in lower_name for marker in _EXCLUDED_MODEL_MARKERS):
+                continue
+            if name not in filtered:
+                filtered.append(name)
+
+        if not filtered:
+            raise ValueError("Empty filtered model list")
+
+        with _MODELS_CACHE_LOCK:
+            _MODELS_CACHE_DATA = list(filtered)
+            _MODELS_CACHE_TS = time.monotonic()
+        return filtered, "api"
+    except (OSError, urllib.error.URLError, json.JSONDecodeError, ValueError):
+        if cached_backup:
+            return cached_backup, "api"
+        return list(FALLBACK_MODELS), "fallback"
+
+
+def model_config(refresh: bool = False) -> dict:
+    """Đọc model mặc định từ OCR.py và ghép với danh sách model thật từ Gemini API."""
+    default_ocr = DEFAULT_OCR_MODEL
+    default_tag = DEFAULT_TAG_MODEL
+
+    if OCR_SCRIPT.is_file():
+        try:
+            text = OCR_SCRIPT.read_text(encoding="utf-8-sig")
+            m_ocr = re.search(r'^OCR_MODEL_NAME\s*=\s*["\']([^"\']+)["\']', text, re.MULTILINE)
+            m_tag = re.search(r'^TAG_MODEL_NAME\s*=\s*["\']([^"\']+)["\']', text, re.MULTILINE)
+            if m_ocr:
+                default_ocr = m_ocr.group(1).strip() or default_ocr
+            if m_tag:
+                default_tag = m_tag.group(1).strip() or default_tag
+        except OSError:
+            pass
+
+    api_models, source = fetch_gemini_models(force_refresh=refresh)
+
+    presets: list[str] = []
+    for name in [default_ocr, default_tag, *api_models]:
+        if name and name not in presets:
+            presets.append(name)
+
+    return {
+        "default_ocr_model": default_ocr,
+        "default_tag_model": default_tag,
+        "presets": presets,
+        "source": source,
+    }
 
 
 def list_inputs() -> list[dict]:
@@ -255,13 +387,27 @@ class PipelineJob:
         with self._lock:
             return self.running
 
-    def start(self, mode: str, subject: str = "", reprocess: bool = False) -> dict:
+    def start(
+        self,
+        mode: str,
+        subject: str = "",
+        reprocess: bool = False,
+        ocr_model: str = "",
+        tag_model: str = "",
+    ) -> dict:
         if mode not in _VALID_MODES:
             raise ValueError("Chế độ xử lý không hợp lệ.")
         subject = (subject or "").strip()
         if subject and subject not in _VALID_SUBJECT_NAMES:
             raise ValueError("Môn học không hợp lệ.")
         reprocess = bool(reprocess)
+
+        ocr_model = (ocr_model or "").strip()
+        tag_model = (tag_model or "").strip()
+        if ocr_model and not _MODEL_NAME_RE.match(ocr_model):
+            raise ValueError("Tên model OCR không hợp lệ.")
+        if tag_model and not _MODEL_NAME_RE.match(tag_model):
+            raise ValueError("Tên model gắn tag không hợp lệ.")
 
         cmd = [sys.executable, "-u", str(INITIALIZER)]
         if mode == "sort":
@@ -272,6 +418,10 @@ class PipelineJob:
             cmd.extend(["--subject", subject])
         if reprocess and mode != "sort":
             cmd.append("--reprocess")
+        if ocr_model and mode != "sort":
+            cmd.extend(["--ocr-model", ocr_model])
+        if tag_model and mode != "sort":
+            cmd.extend(["--tag-model", tag_model])
 
         env = os.environ.copy()
         env["PYTHONIOENCODING"] = "utf-8"
@@ -295,6 +445,8 @@ class PipelineJob:
                 "mode": mode,
                 "subject": subject if mode != "sort" else "",
                 "reprocess": reprocess if mode != "sort" else False,
+                "ocr_model": ocr_model if mode != "sort" else "",
+                "tag_model": tag_model if mode != "sort" else "",
             }
             self.lines = [f"$ {cmd_display}"]
 

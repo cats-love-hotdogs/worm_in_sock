@@ -1,0 +1,202 @@
+\documentclass[11pt, a4paper]{extarticle}
+\usepackage[utf8]{vietnam}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{lastpage}
+\usepackage{thoth}
+
+\geometry{
+    a4paper,
+    left=1.45cm,
+    right=1.45cm,
+    top=1.4cm,
+    bottom=1.6cm,
+    headheight=15pt,
+    headsep=10pt,
+    footskip=20pt
+}
+
+% Header và Footer với số trang
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small Trang \thepage/\pageref{LastPage}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{ĐỀ TỰ LUYỆN MÔN \Algebra}\\
+    \textbf{Mã học phần: \AlgebraCode}\\[6pt]
+    \textit{Tổng số câu: 23}\\[3pt]
+    \small\textit{Tags: c1\_set\_theory, c1\_mappings, c1\_complex\_numbers\_algebraic, c1\_complex\_numbers\_trigonometric, c2\_matrix\_operations, c2\_determinants, c3\_subspaces, c3\_linear\_independence, c4\_linear\_mappings, c4\_kernel\_and\_image, c4\_matrix\_representation, c4\_eigenvalues\_eigenvectors\_matrix, c4\_eigenvalue\_properties, c5\_quadratic\_forms, c5\_inner\_product\_spaces, c5\_gram\_schmidt\_process, c5\_orthogonal\_projection, c5\_orthogonal\_diagonalization, c5\_orthogonal\_reduction\_quadratic\_form, c5\_conic\_sections}
+\end{center}
+
+\vspace{0.3cm}
+\noindent\rule{\textwidth}{0.5pt}
+\vspace{0.3cm}
+
+\vspace{0.5cm}
+\noindent\textbf{PHẦN II. TỰ LUẬN}\par\vspace{6pt}
+
+\OnePointQues{1} Giải phương trình sau trong trường số phức: \[(z + 1)^{2025} - 1 = 0.\]
+
+\vspace{0.3cm}
+\OnePointQues{2} Cho ánh xạ $f : \mathbb{R} \to \mathbb{R}^2$ $f(x) = (x^2 + 3x, 2x + 3)$ , tập $A = [-2, +\infty) \times (0; 2)$ .
+Xác định $f^{-1}(A)$ .
+
+\vspace{0.5cm}
+\OnePointQues{3} Cho các tập hợp $A, B, C$ . Chứng minh rằng: $A \times (B \cap C) = (A \times B) \cap (A \times C)$
+
+\vspace{0.5cm}
+\OnePointQues{4} Cho ánh xạ $f : \mathbb{R} \to \mathbb{R}^2, f(x) = (x^2+3x, 2x+3)$ , tập $A = [-2, +\infty) \times (0; 2)$ .
+Xác định $f^{-1}(A)$ .
+
+\vspace{0.5cm}
+\OnePointQues{5} Cho các tập hợp $A, B, C$ . Chứng minh rằng: $A \times (B \cap C) = (A \times B) \cap (A \times C)$ .
+
+\vspace{0.5cm}
+\OnePointQues{6} Cho các ma trận $A =$ $\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$ và $B =$ $\begin{pmatrix} 4 & 0 \\ 0 & 6 \end{pmatrix}$ . Giải phương trình ma trận $AX + XA = B$ .
+
+\vspace{0.5cm}
+\OnePointQues{7} Cho $P \in M_n(\mathbb{R})$ và $P$ là một ma trận trực giao thỏa mãn $\det P = -1$ . Chứng minh rằng ma trận $(I + P)$ không khả nghịch với $I$ là ma trận đơn vị cấp $n$ .
+
+\vspace{0.5cm}
+\OnePointQues{8} Cho ma trận $A =$ $\begin{pmatrix} 1 & 1 & 1 & 0 \\ 0 & 1 & 1 & 1 \\ 1 & 0 & 0 & 1 \end{pmatrix}$ . Xét ánh xạ tuyến tính $f : M_{4 \times 1}(\mathbb{R}) \to M_{3 \times 1}(\mathbb{R})$ cho tương ứng $f(X) = AX$ . Tìm một cơ sở và số chiều của $\operatorname{Ker} f$ .
+
+\vspace{0.5cm}
+\OnePointQues{9} c) $1\text{đ}$ Ma trận của $f$ đối với cơ sở chính tắc là: $A$ = \[\begin{bmatrix} 5 & 6 & -3 \\ -1 & 0 & 1 \\ 1 & 2 & -1 \end{bmatrix}\]
+Xét phương trình: $det(A-\lambda I) = 0 \Leftrightarrow$ \[\begin{vmatrix} 5-\lambda & 6 & -3 \\ -1 & 0-\lambda & 1 \\ 1 & 2 & -1-\lambda \end{vmatrix}\]
+$-\lambda^3 + 4\lambda^2 - 2\lambda - 4 = 0 \Leftrightarrow$ \[\begin{cases} \lambda = 2 \\ \lambda = 1-\sqrt{3} \\ \lambda = 1+\sqrt{3} \end{cases}\]
++) Với $\lambda = 2$ , xét hệ phương trình:
+\begin{enumerate}[label=\alph*)]
+    \item $\begin{pmatrix} 5-2 & 6 & -3 \\ -1 & -2 & 1 \\ 1 & 2 & -1-2 \end{pmatrix}$ $\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}$ $=$ $\begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix}$ $\Leftrightarrow$ $\begin{cases} 3x_1 + 6x_2 - 3x_3 = 0 \\ -x_1 - 2x_2 + x_3 = 0 \\ x_1 + 2x_2 - 3x_3 = 0 \end{cases}$ $\Leftrightarrow$ $\begin{cases} x_1 = -2x_2 \\ x_3 = 0 \end{cases}$ Vậy: $u_1 = (-2t, t, 0)$ với $t \in \mathbb{R} \setminus \{0\}$ là các vector riêng ứng với trị riêng $\lambda = 2$
+    \item +) Với $\lambda = 1 - \sqrt{3}$ , xét hệ phương trình: $\begin{pmatrix} 5 - 1 + \sqrt{3} & 6 & -3 \\ -1 & -1 + \sqrt{3} & 1 \\ 1 & 2 & -1 - 1 + \sqrt{3} \end{pmatrix}$ $\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}$ $=$ $\begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix}$ $\Leftrightarrow$ $\begin{cases} (4 + \sqrt{3})x_1 + 6x_2 - 3x_3 = 0 \\ -x_1 + (\sqrt{3} - 1)x_2 + x_3 = 0 \\ x_1 + 2x_2 + (\sqrt{3} - 2)x_3 = 0 \end{cases}$ $\Leftrightarrow$ $\begin{cases} x_1 = -3x_2 \\ x_3 = (-2 - \sqrt{3})x_2 \end{cases}$ Vậy: $u_2 = (-3t, t, (-2 - \sqrt{3})t)$ với $t \in \mathbb{R} \setminus \{0\}$ là các vector riêng ứng với trị riêng $\lambda = 1 - \sqrt{3}$
+    \item +) Với $\lambda = 1 + \sqrt{3}$ , xét hệ phương trình: $\begin{pmatrix} 5 - 1 - \sqrt{3} & 6 & -3 \\ -1 & -1 - \sqrt{3} & 1 \\ 1 & 2 & -1 - 1 - \sqrt{3} \end{pmatrix}$ $\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}$ $=$ $\begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix}$ $\Leftrightarrow$ $\begin{cases} (4 - \sqrt{3})x_1 + 6x_2 - 3x_3 = 0 \\ -x_1 + (-1 - \sqrt{3})x_2 + x_3 = 0 \\ x_1 + 2x_2 - (2 + \sqrt{3})x_3 = 0 \end{cases}$ $\Leftrightarrow$ $\begin{cases} x_1 = -3x_2 \\ x_3 = (\sqrt{3} - 2)x_2 \end{cases}$ Vậy: $u_1 = (-3t, t, (\sqrt{3} - 2)t)$ với $t \in \mathbb{R} \setminus \{0\}$ là các vector riêng ứng với trị riêng $\lambda = 1 + \sqrt{3}$
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{10} Giải câu 6. $\text{Nếu } \lambda \text{ là một trị riêng của } A \Rightarrow \lambda + \lambda^k \text{ là một trị riêng của } A^T = A + A^k \Rightarrow \lambda + \lambda^k \text{ là một trị riêng của } A.$ Ta sẽ chứng minh $A$ nếu có các trị riêng $\lambda_1, \lambda_2, ..., \lambda_n$ thì $\lambda_1 = \lambda_2 = ... = \lambda_n = 0$
+Thật vậy, xét $A + A^k = A^T$ , ta có:
+$\bullet$ Với $k$ lẻ, giả sử $\exists i : \lambda_i \neq 0$ . Xét trị riêng $\lambda$ thỏa mãn $|\lambda| = \max\{|\lambda_i|, i = \overline{1, n}\}$
+Khi đó, do $\lambda + \lambda^k$ cũng là trị riêng của $A$ mà do $k$ lẻ, $|\lambda + \lambda^k| = |\lambda| + |\lambda|^k > |\lambda|$
+$\Rightarrow \exists \lambda' = \lambda + \lambda^k : |\lambda'| > |\lambda|$ và $\lambda'$ là trị riêng của $A$ . (mâu thuẫn với giả thiết)
+$\Rightarrow$ Với $k$ lẻ, $\forall i = \overline{1, n}, \lambda_i = 0$
+$\bullet$ Với $k$ chẵn, ta có: $tr(A) = tr(A^T) = tr(A + A^k) \Rightarrow \sum_{i=1}^n \lambda_i = \sum_{i=1}^n (\lambda_i + \lambda_i^k)$
+$\Rightarrow \sum_{i=1}^n \lambda_i^k = 0 \Rightarrow \forall i = \overline{1, n}, \lambda_i = 0$
+Từ 2 trường hợp trên, ta chứng minh được $A$ có trị riêng $\lambda_1 = \lambda_2 = ... = \lambda_n = 0$ do đó $A$ là ma trận lũy linh. Mà $k \ge n \Rightarrow A^k = 0 \Rightarrow A = A^T \Rightarrow A$ là ma trận chéo hóa trực giao được.(đpcm!)
+
+\vspace{0.5cm}
+\OnePointQues{11} Cho $P \in M_n(\mathbb{R})$ và $P$ là một ma trận trực giao thỏa mãn $\det P = -1$ . Chứng minh rằng ma trận $(I + P)$ không khả nghịch với $I$ là ma trận đơn vị cấp $n$ .
+
+\vspace{0.5cm}
+\OnePointQues{12} Cho $A$ là ma trận thực, vuông cấp $n$ có các trị riêng đều là số thực và thỏa mãn: \[A + A^k = A^T \forall k \ge n\]
+Chứng minh rằng $A$ là ma trận chéo hóa trực giao được.
+
+\vspace{0.5cm}
+\OnePointQues{13} Giải câu 6. $\text{Nếu } \lambda \text{ là một trị riêng của } A \Rightarrow \lambda + \lambda^k \text{ là một trị riêng của } A^T = A + A^k \Rightarrow \lambda + \lambda^k \text{ là một trị riêng của } A.$ Ta sẽ chứng minh $A$ nếu có các trị riêng $\lambda_1, \lambda_2, ..., \lambda_n$ thì $\lambda_1 = \lambda_2 = ... = \lambda_n = 0$
+Thật vậy, xét $A + A^k = A^T$ , ta có:
+$\bullet$ Với $k$ lẻ, giả sử $\exists i : \lambda_i \neq 0$ . Xét trị riêng $\lambda$ thỏa mãn $|\lambda| = \max\{|\lambda_i|, i = \overline{1, n}\}$
+Khi đó, do $\lambda + \lambda^k$ cũng là trị riêng của $A$ mà do $k$ lẻ, $|\lambda + \lambda^k| = |\lambda| + |\lambda|^k > |\lambda|$
+$\Rightarrow \exists \lambda' = \lambda + \lambda^k : |\lambda'| > |\lambda|$ và $\lambda'$ là trị riêng của $A$ . (mâu thuẫn với giả thiết)
+$\Rightarrow$ Với $k$ lẻ, $\forall i = \overline{1, n}, \lambda_i = 0$
+$\bullet$ Với $k$ chẵn, ta có: $tr(A) = tr(A^T) = tr(A + A^k) \Rightarrow \sum_{i=1}^n \lambda_i = \sum_{i=1}^n (\lambda_i + \lambda_i^k)$
+$\Rightarrow \sum_{i=1}^n \lambda_i^k = 0 \Rightarrow \forall i = \overline{1, n}, \lambda_i = 0$
+Từ 2 trường hợp trên, ta chứng minh được $A$ có trị riêng $\lambda_1 = \lambda_2 = ... = \lambda_n = 0$ do đó $A$ là ma trận lũy linh. Mà $k \ge n \Rightarrow A^k = 0 \Rightarrow A = A^T \Rightarrow A$ là ma trận chéo hóa trực giao được.(đpcm!)
+
+\vspace{0.5cm}
+\OnePointQues{14} Cho $A$ là ma trận thực, vuông cấp $n$ có các trị riêng đều là số thực và thỏa mãn: \[A + A^k = A^T \quad \forall k \ge n\]
+Chứng minh rằng $A$ là ma trận chéo hóa trực giao được.
+
+\vspace{0.5cm}
+\TwoPointQues{15} Trong không gian $\mathbb{R}^4$ cho các vector:
+$u_1 = (1, 0, 1, 0), u_2 = (0, 1, -1, 1), u_3 = (1, 1, 1, 2), u_4 = (0, 0, 1, 1)$
+Đặt $U = \text{span}\{u_1, u_2\}, V = \text{span}\{u_3, u_4\}$
+\begin{enumerate}[label=\alph*)]
+    \item Hệ vector $u_1, u_2, u_3, u_4$ độc lập tuyến tính hay phụ thuộc tuyến tính.
+    \item Tìm số chiều và một cơ sở của không gian $U \cap V$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\TwoPointQues{16} Trong không gian $\mathbb{R}^4$ cho các vector: \[u_1 = (1, 0, 1, 0), u_2 = (0, 1, -1, 1), u_3 = (1, 1, 1, 2), u_4 = (0, 0, 1, 1)\]
+Đặt $U = \operatorname{span}\{u_1, u_2\}, V = \operatorname{span}\{u_3, u_4\}$
+\begin{enumerate}[label=\alph*)]
+    \item Hệ vector $u_1, u_2, u_3, u_4$ độc lập tuyến tính hay phụ thuộc tuyến tính.
+    \item Tìm số chiều và một cơ sở của không gian $U \cap V$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\TwoPointQues{17} Không gian $\mathbb{R}^3$ với tích vô hướng $\langle x, y \rangle = x^T A y (x, y \in \mathbb{R}^3), A =$ \[\begin{bmatrix} 3 & -2 & 2 \\ -2 & 6 & 1 \\ 2 & 1 & 3 \end{bmatrix}\]
+\begin{enumerate}[label=\alph*)]
+    \item Tính khoảng cách giữa hai vector $v_1 = (0, 3, 2)$ và $v_2 = (1, -1, 1)$ .
+    \item Tìm một cơ sở trực chuẩn của không gian con $V = \text{span}\{v_1, v_2\}$ bằng phương pháp trực chuẩn hóa Gram-Schmidt.
+    \item Tìm vector thuộc $V$ sao cho khoảng cách từ vector này tới $w = (1, 1, 1)$ là nhỏ nhất.
+    \item Với ma trận $A$ nào thì tích vô hướng đã cho trở thành tích vô hướng chính tắc?
+\end{enumerate}
+
+\vspace{0.3cm}
+\TwoPointQues{18} Giải câu 5. $2$ điểm
+\begin{enumerate}[label=\alph*)]
+    \item a) (0.5) Ta có: $v_1 - v_2 = (-1, 4, 1)$ $d(v_1, v_2) = \|v_1 - v_2\| = \sqrt{\langle v_1 - v_2, v_1 - v_2 \rangle} = \sqrt{(v_1 - v_2)^T \cdot A \cdot (v_1 - v_2)} = \sqrt{122}$
+    \item b) (0.75) Dễ thấy $B = \{v_1, v_2\}$ là một hệ vector độc lập tuyến tính và là cơ sở của $V$ . Ta thực hiện trực chuẩn hóa Gramm-Schmidt như sau:
+$\bullet$ $u_1 = \frac{v_1}{\|v_1\|} = \frac{1}{\sqrt{\langle v_1, v_1 \rangle}} v_1 = \frac{1}{\sqrt{v_1^T \cdot A \cdot v_1}} = \frac{1}{\sqrt{78}} v_1 = \left(0, \frac{3}{\sqrt{78}}, \frac{2}{\sqrt{78}}\right)$
+$\bullet$ $\overline{v_2} = v_2 - \langle v_2, u_1 \rangle u_1 = v_2 + \frac{13}{\sqrt{78}} u_1 = \left(1, -\frac{1}{2}, \frac{4}{3}\right)$ $v_2 = \frac{\overline{v_2}}{\|\overline{v_2}\|} = \frac{\sqrt{570}}{95} \overline{v_2} = \left(\frac{\sqrt{570}}{95}, -\frac{\sqrt{570}}{190}, \frac{4\sqrt{570}}{285}\right)$
+Vậy một cơ sở trực chuẩn của $V$ là $B' = \{u_1, u_2\}$ .
+    \item c) (0.5) Vector cần tìm là hình chiếu trực giao của $w$ xuống $V$ .
+$Pr_V (w) = \langle w, u_1 \rangle u_1 + \langle w, u_2 \rangle u_2$
+$= \frac{27}{\sqrt{78}} u_1 + \frac{17\sqrt{570}}{190} u_2$
+$= \left(\frac{51}{95}, \frac{951}{1235}, \frac{1739}{1235}\right)$
+    \item d) (0.25đ) Tích vô hướng đã cho trở thành tích vô hướng chính tắc khi $A = I_3$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\TwoPointQues{19} Không gian $\mathbb{R}^3$ với tích vô hướng $\langle x, y \rangle = x^T Ay (x, y \in \mathbb{R}^3), A =$ $\begin{bmatrix} 3 & -2 & 2 \\ -2 & 6 & 1 \\ 2 & 1 & 3 \end{bmatrix}$
+\begin{enumerate}[label=\alph*)]
+    \item Tính khoảng cách giữa hai vector $v_1 = (0, 3, 2)$ và $v_2 = (1, -1, 1)$ .
+    \item Tìm một cơ sở trực chuẩn của không gian con $V = \operatorname{span}\{v_1, v_2\}$ bằng phương pháp trực chuẩn hóa Gram-Schmidt.
+    \item Tìm vector thuộc $V$ sao cho khoảng cách từ vector này tới $w = (1, 1, 1)$ là nhỏ nhất.
+    \item Với ma trận $A$ nào thì tích vô hướng đã cho trở thành tích vô hướng chính tắc?
+\end{enumerate}
+
+\vspace{0.3cm}
+\ThreePointQues{20} Cho toán tử tuyến tính trên $P_2[x]$ xác định bởi:
+$f(1+x) = 11 - x + 3x^2, f(1+2x+x^2) = 14 + 4x^2, f(1+2x+3x^2) = 8 + 2x + 2x^2$
+\begin{enumerate}[label=\alph*)]
+    \item Tìm ma trận của $f$ đối với cơ sở chính tắc của $P_2[x]$
+    \item Tìm $\text{Ker}(f)$
+    \item Xác định các giá trị riêng và vector riêng của ma trận của $f$ đối với cơ sở chính tắc
+\end{enumerate}
+
+\vspace{0.3cm}
+\ThreePointQues{21} Cho toán tử tuyến tính trên $P_2[x]$ xác định bởi: \[f(1+x) = 11-x+3x^2, f(1+2x+x^2) = 14+4x^2, f(1+2x+3x^2) = 8+2x+2x^2\]
+\begin{enumerate}[label=\alph*)]
+    \item Tìm ma trận của $f$ đối với cơ sở chính tắc của $P_2[x]$
+    \item Tìm $\operatorname{Ker}(f)$
+    \item Xác định các giá trị riêng và vector riêng của ma trận của $f$ đối với cơ sở chính tắc
+\end{enumerate}
+
+\vspace{0.3cm}
+\ThreePointQues{22} Cho không gian Euclid $\mathbb{R}^3$ với tích vô hướng thông thường, $V = \operatorname{Span}\{\epsilon_1, \epsilon_2, \epsilon_3\}$ với $\epsilon_1 = (1, 0, 1)$ ; $\epsilon_2 = (0, 1, 1)$ ; $\epsilon_3 = (1, 1, 2)$ .
+\begin{enumerate}[label=\alph*)]
+    \item Tìm $u \in \mathbb{R}^3$ sao cho $u$ có độ dài là $3\sqrt{3}$ và $u$ trực giao với $\epsilon_1, \epsilon_2, \epsilon_3$ .
+    \item Bằng phương pháp trực chuẩn hóa Gram-Schmidt tìm một cơ sở trực chuẩn của $V$ .
+    \item Tìm hình chiếu trực giao của $\omega = (3, 3, 3)$ lên $V$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\ThreePointQues{23} Trên $\mathbb{R}^2$ xét dạng toàn phương \[Q(v) = x^2 + 4y^2 + 4xy, v = (x, y) \in \mathbb{R}^2.\]
+\begin{enumerate}[label=\alph*)]
+    \item Đưa $Q$ về dạng chính tắc bằng phương pháp chéo hóa trực giao, viết biểu thức mới của $Q$ .
+    \item Nhận dạng đường bậc hai sau $x^2 + 4y^2 + 4xy - 6y = 0$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+
+\Ending%
+
+\end{document}

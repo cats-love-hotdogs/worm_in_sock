@@ -412,8 +412,10 @@ class ExamWebHandler(BaseHTTPRequestHandler):
             return
 
         if path == "/api/inputs":
+            refresh_models = (qs.get("refresh_models") or ["0"])[0] == "1"
             self._send_json(HTTPStatus.OK, {
                 "api_key_configured": data_service.api_key_status(),
+                "models": data_service.model_config(refresh=refresh_models),
                 "files": data_service.list_inputs(),
                 "ocr_outputs": data_service.list_ocr_outputs(),
             })
@@ -451,6 +453,11 @@ class ExamWebHandler(BaseHTTPRequestHandler):
                 self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Tham số phân trang không hợp lệ."})
                 return
 
+            sort = (qs.get("sort") or [""])[0].strip()
+            if sort not in bank_service.VALID_SORTS:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Tham số sắp xếp không hợp lệ."})
+                return
+
             result = bank_service.query_bank(
                 subject_folder=subject,
                 chapter=chapter,
@@ -458,6 +465,7 @@ class ExamWebHandler(BaseHTTPRequestHandler):
                 tag=(qs.get("tag") or [""])[0],
                 text=(qs.get("q") or [""])[0],
                 used=(qs.get("used") or [""])[0],
+                sort=sort,
                 page=page,
                 page_size=page_size,
             )
@@ -537,8 +545,23 @@ class ExamWebHandler(BaseHTTPRequestHandler):
             mode = payload.get("mode", "full")
             subject = payload.get("subject", "")
             reprocess = bool(payload.get("reprocess", False))
+            ocr_model = payload.get("ocr_model")
+            tag_model = payload.get("tag_model")
+            if ocr_model is None:
+                ocr_model = ""
+            if tag_model is None:
+                tag_model = ""
+            if not isinstance(ocr_model, str) or not isinstance(tag_model, str):
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Tên model không hợp lệ."})
+                return
             try:
-                status = data_service.PIPELINE.start(mode, subject, reprocess)
+                status = data_service.PIPELINE.start(
+                    mode,
+                    subject,
+                    reprocess,
+                    ocr_model=ocr_model,
+                    tag_model=tag_model,
+                )
             except ValueError as exc:
                 self._send_json(HTTPStatus.BAD_REQUEST, {"error": str(exc)})
                 return
@@ -565,6 +588,55 @@ class ExamWebHandler(BaseHTTPRequestHandler):
                 return
             status, resp = _delete_output_dir(payload.get("name", ""))
             self._send_json(status, resp)
+            return
+
+        if path == "/api/bank/update":
+            payload = self._read_json()
+            if payload is None:
+                return
+            if not isinstance(payload, dict):
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Dữ liệu JSON không hợp lệ."})
+                return
+            if data_service.PIPELINE.is_running():
+                self._send_json(
+                    HTTPStatus.CONFLICT,
+                    {"error": "Đang chạy xử lý dữ liệu, vui lòng đợi hoàn tất."},
+                )
+                return
+            if GEN_LOCK.locked():
+                self._send_json(
+                    HTTPStatus.CONFLICT,
+                    {"error": "Đang tạo đề thi, vui lòng đợi hoàn tất."},
+                )
+                return
+
+            subject = payload.get("subject")
+            if subject not in VALID_SUBJECT_FOLDERS:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Môn học không hợp lệ."})
+                return
+
+            try:
+                updated = bank_service.update_question(
+                    subject_folder=subject,
+                    chapter=payload.get("chapter"),
+                    index=payload.get("index"),
+                    original_question_code=payload.get("original_question_code"),
+                    new_data=payload.get("data"),
+                )
+            except ValueError as exc:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": str(exc)})
+                return
+            except FileNotFoundError as exc:
+                self._send_json(HTTPStatus.NOT_FOUND, {"error": str(exc)})
+                return
+            except LookupError as exc:
+                self._send_json(HTTPStatus.CONFLICT, {"error": str(exc)})
+                return
+            except OSError as exc:
+                self._send_json(HTTPStatus.INTERNAL_SERVER_ERROR, {"error": f"Không thể ghi tệp: {exc}"})
+                return
+
+            self._send_json(HTTPStatus.OK, {"ok": True, "item": updated})
             return
 
         self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint không tồn tại."})

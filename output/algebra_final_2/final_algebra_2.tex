@@ -1,0 +1,68 @@
+\documentclass[14pt, a4paper]{extarticle}
+\usepackage[utf8]{vietnam}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{mathptmx}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{indentfirst}
+\usepackage{fancyhdr}
+\usepackage{thoth}
+
+\geometry{
+    left=2cm,
+    right=2cm,
+    top=1.5cm,
+    bottom=2cm
+}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\Header{2}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{0.5pt}
+
+\Heading{\Algebra}{\AlgebraCode}
+
+\ThreePointQues{1} Trên $\mathbb{R}^2$ xét dạng toàn phương \[Q(v) = x^2 + 4y^2 + 4xy, v = (x, y) \in \mathbb{R}^2.\]
+\begin{enumerate}[label=\alph*)]
+    \item Đưa $Q$ về dạng chính tắc bằng phương pháp chéo hóa trực giao, viết biểu thức mới của $Q$ .
+    \item Nhận dạng đường bậc hai sau $x^2 + 4y^2 + 4xy - 6y = 0$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{2} Cho $P \in M_n(\mathbb{R})$ và $P$ là một ma trận trực giao thỏa mãn $\det P = -1$ . Chứng minh rằng ma trận $(I + P)$ không khả nghịch với $I$ là ma trận đơn vị cấp $n$ .
+
+\vspace{0.5cm}
+\OnePointQues{3} Cho ma trận $A =$ $\begin{pmatrix} 1 & 1 & 1 & 0 \\ 0 & 1 & 1 & 1 \\ 1 & 0 & 0 & 1 \end{pmatrix}$ . Xét ánh xạ tuyến tính $f : M_{4 \times 1}(\mathbb{R}) \to M_{3 \times 1}(\mathbb{R})$ cho tương ứng $f(X) = AX$ . Tìm một cơ sở và số chiều của $\operatorname{Ker} f$ .
+
+\vspace{0.5cm}
+\OnePointQues{4} Giải phương trình sau trong trường số phức: \[(z + 1)^{2025} - 1 = 0.\]
+
+\vspace{0.3cm}
+\TwoPointQues{5} Trong không gian $\mathbb{R}^4$ cho các vector:
+$u_1 = (1, 0, 1, 0), u_2 = (0, 1, -1, 1), u_3 = (1, 1, 1, 2), u_4 = (0, 0, 1, 1)$
+Đặt $U = \text{span}\{u_1, u_2\}, V = \text{span}\{u_3, u_4\}$
+\begin{enumerate}[label=\alph*)]
+    \item Hệ vector $u_1, u_2, u_3, u_4$ độc lập tuyến tính hay phụ thuộc tuyến tính.
+    \item Tìm số chiều và một cơ sở của không gian $U \cap V$ .
+\end{enumerate}
+
+\vspace{0.3cm}
+\OnePointQues{6} Cho ánh xạ $f : \mathbb{R} \to \mathbb{R}^2$ $f(x) = (x^2 + 3x, 2x + 3)$ , tập $A = [-2, +\infty) \times (0; 2)$ .
+Xác định $f^{-1}(A)$ .
+
+\vspace{0.5cm}
+\OnePointQues{7} Cho các tập hợp $A, B, C$ . Chứng minh rằng: $A \times (B \cap C) = (A \times B) \cap (A \times C)$
+
+\vspace{0.5cm}
+
+\Ending%
+
+\end{document}

@@ -36,8 +36,52 @@ def fix_backslashes(text):
 
 # Pattern: {optional_prefix_}{content_type}_{row}_{col}
 _KEY_PATTERN = re.compile(
-    r"^(?:([a-z])_)?(line|inline_math|display_math|inline_matrix|display_system)_(\d+)_(\d+)$"
+    r"^(?:([a-z])_)?(line|inline_math|display_math|inline_matrix|display_matrix|inline_system|display_system)_(\d+)_(\d+)$"
 )
+
+_MATH_CMD_RE = re.compile(
+    r"\\(?:Rightarrow|Leftrightarrow|Leftarrow|to|rightarrow|leftrightarrow|"
+    r"exists|forall|sum|prod|int|frac|sqrt|overline|underline|left|right|"
+    r"langle|rangle|cdot|times|cap|cup|in|notin|subset|subseteq|setminus|"
+    r"neq|le|ge|leq|geq|approx|equiv|infty|partial|nabla|pm|mp|"
+    r"lambda|alpha|beta|gamma|delta|epsilon|varphi|phi|theta|pi|omega|sigma|"
+    r"mathbb|mathcal|operatorname|text|vec|hat|bar|tilde|det|"
+    r"sin|cos|tan|cot|ln|log|exp|lim|max|min|sup|inf)\b|\\\\\|"
+)
+_SUB_SUP_RE = re.compile(r"[A-Za-z0-9)\]}]\s*[_^]\s*(?:\{[^}]+\}|[A-Za-z0-9])")
+_VIET_ACCENT_RE = re.compile(
+    r"[àáảãạăắằẳẵặâấầẩẫậđèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợ"
+    r"ùúủũụưứừửữựỳýỷỹỵ"
+    r"ÀÁẢÃẠĂẮẰẲẴẶÂẤẦẨẪẬĐÈÉẺẼẸÊẾỀỂỄỆÌÍỈĨỊÒÓỎÕỌÔỐỒỔỖỘƠỚỜỞỠỢ"
+    r"ÙÚỦŨỤƯỨỪỬỮỰỲÝỶỸỴ]"
+)
+
+
+def sanitize_text_line(text):
+    """
+    Làm sạch chuỗi văn bản (type='line') để biên dịch LaTeX an toàn:
+    - Nếu là biểu thức toán học bị OCR gán nhầm vào key 'line_*', bọc vào $...$.
+    - Nếu là văn bản tiếng Việt thường, thay bullet '•' thành '$\\bullet$' và escape '_' / '^' trần.
+    """
+    text = fix_backslashes(str(text))
+
+    if re.search(r"(?<!\\)\$", text):
+        if "•" not in text:
+            return text
+        # Chỉ thay bullet ở ngoài vùng $...$
+        parts = re.split(r"(\$(?:\\.|[^$])+\$)", text)
+        for idx, part in enumerate(parts):
+            if not (part.startswith("$") and part.endswith("$")):
+                parts[idx] = part.replace("•", r"$\bullet$")
+        return "".join(parts)
+
+    if (_MATH_CMD_RE.search(text) or _SUB_SUP_RE.search(text)) and not _VIET_ACCENT_RE.search(text):
+        return f"${text}$"
+
+    text = text.replace("•", r"$\bullet$")
+    text = re.sub(r"(?<!\\)_", r"\\_", text)
+    text = re.sub(r"(?<!\\)\^", r"\\^{}", text)
+    return text
 
 
 def parse_key(key):
@@ -67,18 +111,24 @@ def parse_key(key):
 
 def render_matrix(matrix_data):
     """
-    Render inline_matrix dict thành LaTeX.
+    Render inline_matrix / display_matrix dict thành LaTeX.
 
     Args:
-        matrix_data: Dict với 'style' (vd: 'pmatrix') và 'rows' (list of lists).
+        matrix_data: Dict với 'style' (vd: 'pmatrix'), 'rows' (list of lists)
+                     và tùy chọn 'col_spec' (khi style='array').
 
     Returns:
         LaTeX string dạng \\begin{pmatrix} ... \\end{pmatrix}
     """
+    if not isinstance(matrix_data, dict):
+        return fix_backslashes(str(matrix_data))
     style = matrix_data.get("style", "pmatrix")
     rows = matrix_data.get("rows", [])
-    row_strs = [" & ".join(str(cell) for cell in row) for row in rows]
+    row_strs = [" & ".join(fix_backslashes(str(cell)) for cell in row) for row in rows]
     inner = " \\\\ ".join(row_strs)
+    if style == "array":
+        col_spec = matrix_data.get("col_spec", "c")
+        return f"\\begin{{array}}{{{col_spec}}} {inner} \\end{{array}}"
     return f"\\begin{{{style}}} {inner} \\end{{{style}}}"
 
 
@@ -88,7 +138,7 @@ def render_matrix(matrix_data):
 
 def render_system(system_data):
     """
-    Render display_system dict thành LaTeX.
+    Render inline_system / display_system dict thành LaTeX.
 
     Args:
         system_data: Dict với 'style' (vd: 'cases') và 'eqs' (list of strings).
@@ -102,6 +152,9 @@ def render_system(system_data):
     eqs = system_data.get("eqs", [])
     eq_strs = [fix_backslashes(str(eq)) for eq in eqs]
     inner = " \\\\ ".join(eq_strs)
+    if style == "array":
+        col_spec = system_data.get("col_spec", "l")
+        return f"\\begin{{array}}{{{col_spec}}} {inner} \\end{{array}}"
     return f"\\begin{{{style}}} {inner} \\end{{{style}}}"
 
 
@@ -164,7 +217,7 @@ def render_content_block(data_dict, prefix=None, row_separator="\\\\\n",
 
         for content_type, value in row_items:
             if content_type == "line":
-                parts.append(fix_backslashes(str(value)))
+                parts.append(sanitize_text_line(value))
             elif content_type == "inline_math":
                 parts.append(f"${fix_backslashes(value)}$")
             elif content_type == "display_math":
@@ -176,6 +229,15 @@ def render_content_block(data_dict, prefix=None, row_separator="\\\\\n",
                     parts.append(f"\\[{fixed}\\]")
             elif content_type == "inline_matrix":
                 parts.append(f"${render_matrix(value)}$")
+            elif content_type == "display_matrix":
+                matrix_tex = render_matrix(value)
+                if display_as_inline or prefix is not None:
+                    parts.append(f"${matrix_tex}$")
+                else:
+                    has_display = True
+                    parts.append(f"\\[{matrix_tex}\\]")
+            elif content_type == "inline_system":
+                parts.append(f"${render_system(value)}$")
             elif content_type == "display_system":
                 system_tex = render_system(value)
                 if display_as_inline or prefix is not None:

@@ -34,8 +34,9 @@
 ```mermaid
 flowchart TD
     subgraph S1["TẦNG 1: THU NẠP DỮ LIỆU (UPSTREAM INGESTION)"]
-        A["Tệp đề gốc (PDF / Ảnh)<br/><code>Initializing/OCR/input/</code>"] --> B["OCR Engine (Gemini 3.8 Flash)<br/><code>OCR.py</code> + Prompts & Few-shots"]
-        B --> C["JSON Thô có cấu trúc<br/><code>Initializing/OCR/output/*.json</code>"]
+        A["Tệp đề gốc (PDF / Ảnh)<br/><code>Initializing/OCR/input/</code>"] --> B["Stage 1: Parallel OCR (gemini-3.5-flash-lite, MEDIUM)<br/><code>preprocessor.py</code> + Time API + Chunk 4-5 trang"]
+        B --> B2["Stage 2: High-Thinking Tagging (gemini-3.5-flash, HIGH)<br/><code>tagger.py</code> + Whitelist Validation"]
+        B2 --> C["JSON Thô có cấu trúc<br/><code>Initializing/OCR/output/*.json</code>"]
         C --> D["Sorter Engine<br/><code>SORTER.py</code> (Map tag c1..c5 & Sinh question_code)"]
         D --> E[("Kho câu hỏi theo chương<br/><code>sorting/sorted/{subject}/chapter_{N}.json</code>")]
     end
@@ -95,11 +96,15 @@ ICSC/
 ├── Initializing/                     # Pipeline nạp dữ liệu đầu vào
 │   ├── initializer.py                # Script điều phối chạy OCR.py -> SORTER.py
 │   ├── OCR/
-│   │   ├── OCR.py                    # Đọc PDF/ảnh, prompt Gemini 3.8 Flash, xuất JSON
+│   │   ├── OCR.py                    # Điều phối pipeline 2 giai đoạn (OCR LOW -> Tagging HIGH)
+│   │   ├── preprocessor.py           # Lấy giờ API, tách chunk 4-5 trang, OCR song song & merge
+│   │   ├── tagger.py                 # Gắn section_tags (ThinkingLevel.HIGH) & lọc whitelist
+│   │   ├── rate_limiter.py           # Giới hạn RPM & backoff 429 cho Google AI Studio Free Tier
 │   │   ├── .env                      # Lưu GEMINI_API_KEY (không commit lên git)
 │   │   ├── .processed_files.json     # Ghi nhận các file input đã được quét
 │   │   ├── input/                    # Thư mục đặt ảnh hoặc PDF đề thi gốc
-│   │   └── output/                   # Thư mục lưu JSON thô sau OCR
+│   │   ├── staging/                  # Checkpoint JSON đã merge giữa Stage 1 và Stage 2
+│   │   └── output/                   # Thư mục lưu JSON chuẩn sau OCR + Tagging
 │   └── sorting/
 │       ├── SORTER.py                 # Phân bổ câu hỏi vào thư mục môn/chương tương ứng
 │       ├── .processed_files.json     # Ghi nhận các file JSON thô đã được sắp xếp
@@ -125,15 +130,18 @@ ICSC/
 
 ### Tầng 1: Thu nạp & Tiền xử lý dữ liệu (Upstream Ingestion)
 
-#### 1. Động cơ OCR (`Initializing/OCR/OCR.py`)
-- **Nhiệm vụ**: Chuyển đổi đề thi dạng hình ảnh (`.png`, `.jpg`, `.jpeg`) hoặc PDF trong thư mục `Initializing/OCR/input/` thành cấu trúc dữ liệu JSON có gắn nhãn ngữ nghĩa.
+#### 1. Động cơ OCR 2 giai đoạn (`Initializing/OCR/OCR.py`)
+- **Nhiệm vụ**: Chuyển đổi đề thi dạng hình ảnh (`.png`, `.jpg`, `.jpeg`) hoặc PDF trong thư mục `Initializing/OCR/input/` thành JSON chuẩn xác, giảm ảo tưởng và tối ưu tốc độ trên Google AI Studio Free Tier.
 - **Cách thức hoạt động**:
   1. Kiểm tra log `.processed_files.json` để bỏ qua các file đã xử lý trước đó (trừ khi dùng cờ `--reprocess`).
-  2. Nạp system prompt và rules từ file [resource/template_v3.md](file:///d:/Coding/ICSC/resource/template_v3.md) cùng danh sách tags từ [resource/tags_01_v2.md](file:///d:/Coding/ICSC/resource/tags_01_v2.md).
-  3. Cung cấp các few-shot examples (ảnh + JSON mẫu tương ứng) từ thư mục `examples/`.
-  4. Gửi yêu cầu đa phương thức (multimodal) tới mô hình **Gemini 3.8 Flash** qua SDK `google-genai`.
-  5. Parse kết quả trả về, làm sạch chuỗi markdown code block (````json ... ````), kiểm tra tính hợp lệ JSON (`json.loads`).
-  6. Lưu kết quả thô vào `Initializing/OCR/output/YYYY-MM-DD-HH-mm.json`.
+  2. **Giai đoạn 1 (`preprocessor.py` — `gemini-3.5-flash-lite`, `ThinkingLevel.MEDIUM`)**:
+     - Gọi Time API (`timeapi.io` / `worldtimeapi.org`) lấy mốc thời gian GMT+7.
+     - Tách PDF thành các chunk cân bằng 4–5 trang (mặc định 5 trang) bằng `pypdf` và gom ảnh rời.
+     - Chạy song song qua `ThreadPoolExecutor` dưới sự kiểm soát của `FreeTierRateLimiter` (mặc định 5 RPM, tự động backoff khi gặp 429).
+     - Chỉ dùng quy chuẩn OCR tại [resource/template_v3.md](file:///d:/Coding/ICSC/resource/template_v3.md) (kèm few-shot không gắn tag), rồi merge theo đúng thứ tự thành 1 JSON checkpoint trong `staging/`.
+  3. **Giai đoạn 2 (`tagger.py` — `gemini-3.5-flash`, `ThinkingLevel.HIGH`)**:
+     - Đọc JSON đã merge, nạp danh mục chuẩn từ [resource/tags_01_v2.md](file:///d:/Coding/ICSC/resource/tags_01_v2.md), gắn `section_tags` theo từng batch và đối chiếu whitelist để loại bỏ mọi tag ngoài danh mục.
+  4. Lưu kết quả hoàn chỉnh vào `Initializing/OCR/output/YYYY-MM-DD-HH-MM.json`.
 
 #### 2. Động cơ Phân loại & Đánh mã (`Initializing/sorting/SORTER.py`)
 - **Nhiệm vụ**: Phân loại từng câu hỏi trong JSON thô vào đúng môn học và chương, đồng thời gán mã định danh duy nhất (`question_code`).
@@ -230,7 +238,7 @@ Mọi nội dung đề bài được lưu dưới dạng `TEXT_BLOCK` phẳng v�
    - Đảm bảo lệnh `pdflatex` đã có trong biến môi trường `PATH`.
 3. **Cài đặt thư viện Python**:
    ```bash
-   pip install google-genai python-dotenv
+   pip install google-genai python-dotenv pypdf requests
    ```
 
 ### Bước 2: Thiết lập biến môi trường

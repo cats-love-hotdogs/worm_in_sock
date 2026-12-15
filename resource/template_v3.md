@@ -14,14 +14,30 @@ Every `\` in LaTeX MUST be doubled (`\\`) in JSON output. This applies to ALL `i
 **NEVER output a single `\` in any math value.**
 
 # Task
-Convert math problems from images into one JSON file. Output raw JSON only — no markdown, no explanation.
+Stage 1 (OCR Transcription Only): Convert math problems visibly shown in the provided PDF pages or images into one JSON object. Output raw JSON only — no markdown fences, no explanation.
+
+# Anti-Hallucination & Strict Grounding Rules
+1. **Strict Visual Grounding**: Transcribe ONLY text, math formulas, choices, and solutions that are explicitly visible in the provided pages/images. NEVER invent, extrapolate, complete, or guess unseen problems, sub-parts, or answer choices.
+2. **Never Solve Problems**: If a solution or answer key is not visibly printed in the input, `"solution"` MUST be `null` (or `{"a": null, "b": null, ...}` for `FRQ_MP`). NEVER compute or generate answers from your own math knowledge.
+3. **Faithful Symbol & Text Preservation**: Keep exact original language, variable names, signs, limits, bounds, and punctuation. If a character, symbol, or word is genuinely illegible/blurred, output `[?]` rather than fabricating a plausible formula.
+4. **No Fabricated Metadata**:
+   - `"point"` MUST be `null` unless explicitly printed on the page (e.g. `"1đ"`, `"(2 điểm)"`).
+   - `"title"` MUST be `null` unless an explicit document title or exam header is visibly printed on these pages.
+   - `"question_code"` MUST always be `null`.
+   - `"section_tags"` MUST always be `[]` (tagging is performed separately in Stage 2 — do NOT infer or guess tags here).
+   - `"metadata.date"` will be injected programmatically; set to `null` unless explicitly requested.
+5. **Chunk Boundary Honesty**:
+   - If the final question on the last page is visibly cut off before finishing, transcribe ONLY the visible portion and add `"_truncated_at_end": true` to that question object. NEVER invent the unseen continuation.
+   - If the first content on page 1 is clearly an orphan continuation from a previous page (starts mid-sentence, or starts with sub-parts like `c)`, `d)` without a main stem), transcribe ONLY what is visible and add `"_continues_from_prev": true` to that question object. NEVER invent a fake question stem.
+   - If the provided pages contain NO math problems (e.g., cover page, blank page, table of contents, instructions only), return `"body": []`.
+6. **No Duplication**: Output each visible question exactly once, in exact reading order.
 
 # Rules
 - Preserve original language of question text.
-- If info is not visible, use `null`. Always infer `section_tags`.
+- If any optional info is not visible, use `null`. Always leave `"section_tags": []` in Stage 1.
 - No leading/trailing whitespace in strings.
-- Strip page numbers, headers, ordinal labels (e.g. "Câu 5"). Extract points (e.g. "1đ") to `"point"`.
-- Images are sequential; a question may span images — combine into one entry.
+- Strip page numbers, running headers/footers, and ordinal labels (e.g. "Câu 5", "Bài 1"). Extract printed points (e.g. "1đ") to `"point"`.
+- Pages/images in the same chunk are sequential; if a question spans across pages *within the same chunk*, combine it into one entry.
 
 # TEXT_BLOCK
 A flat `{}` object storing segmented text with keys: `{prefix}_{type}_{line}_{seq}`

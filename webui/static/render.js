@@ -174,27 +174,73 @@
     return wrap;
   }
 
+  function hasTextBlockKeys(obj) {
+    return Boolean(
+      obj
+      && typeof obj === "object"
+      && !Array.isArray(obj)
+      && Object.keys(obj).some((k) => KEY_RE.test(k))
+    );
+  }
+
+  function hasUnprefixedKeys(obj) {
+    return Object.keys(obj).some((k) => {
+      const m = KEY_RE.exec(k);
+      return Boolean(m && !m[1]);
+    });
+  }
+
+  function isNonEmptySolution(val) {
+    if (val === null || val === undefined) return false;
+    if (typeof val === "string") return val.trim().length > 0;
+    if (Array.isArray(val)) return val.some(isNonEmptySolution);
+    if (typeof val === "object") {
+      if ("answer" in val || "full" in val) {
+        return isNonEmptySolution(val.answer) || isNonEmptySolution(val.full);
+      }
+      if (hasTextBlockKeys(val)) {
+        return Object.entries(val).some(
+          ([k, v]) => KEY_RE.test(k) && v !== null && v !== undefined && v !== ""
+            && !(Array.isArray(v) && !v.length)
+            && !(typeof v === "object" && !Array.isArray(v) && !Object.keys(v).length)
+        );
+      }
+      return Object.values(val).some(isNonEmptySolution);
+    }
+    return true;
+  }
+
+  function renderTextBlockOrPrefixed(target, block) {
+    if (hasUnprefixedKeys(block)) {
+      target.appendChild(renderTextBlock(block, null));
+    }
+    if (prefixesOf(block).length) {
+      const prefEl = renderPrefixedItems(block, false);
+      if (prefEl) target.appendChild(prefEl);
+    }
+  }
+
   function renderSolution(sol) {
-    if (sol === null || sol === undefined) return null;
+    if (!isNonEmptySolution(sol)) return null;
 
     if (typeof sol === "string") {
-      if (!sol.trim()) return null;
       const box = el("div", "solution-box");
       box.appendChild(el("div", null, `Đáp án: ${sol}`));
       return box;
     }
 
     if (Array.isArray(sol)) {
-      if (!sol.length) return null;
+      const cleanItems = sol.filter((v) => v !== null && v !== undefined && String(v).trim() !== "");
+      if (!cleanItems.length) return null;
       const box = el("div", "solution-box");
-      box.appendChild(el("div", null, `Đáp án: ${sol.join(", ")}`));
+      box.appendChild(el("div", null, `Đáp án: ${cleanItems.join(", ")}`));
       return box;
     }
 
     if (typeof sol === "object") {
       if ("answer" in sol || "full" in sol) {
-        const hasAnswer = sol.answer !== null && sol.answer !== undefined && sol.answer !== "";
-        const hasFull = sol.full && typeof sol.full === "object" && Object.keys(sol.full).length > 0;
+        const hasAnswer = isNonEmptySolution(sol.answer);
+        const hasFull = isNonEmptySolution(sol.full);
         if (!hasAnswer && !hasFull) return null;
 
         const box = el("div", "solution-box");
@@ -203,12 +249,25 @@
           box.appendChild(el("div", "tb-row", `Đáp án: ${ansText}`));
         }
         if (hasFull) {
-          box.appendChild(renderTextBlock(sol.full, null));
+          if (typeof sol.full === "string") {
+            box.appendChild(el("div", "tb-row", sol.full));
+          } else if (hasTextBlockKeys(sol.full)) {
+            renderTextBlockOrPrefixed(box, sol.full);
+          } else {
+            const nested = renderSolution(sol.full);
+            if (nested) box.appendChild(nested);
+          }
         }
-        return box;
+        return box.childNodes.length ? box : null;
       }
 
-      const entries = Object.entries(sol).filter(([, v]) => v !== null && v !== undefined && v !== "");
+      if (hasTextBlockKeys(sol)) {
+        const box = el("div", "solution-box");
+        renderTextBlockOrPrefixed(box, sol);
+        return box.childNodes.length ? box : null;
+      }
+
+      const entries = Object.entries(sol).filter(([, v]) => isNonEmptySolution(v));
       if (!entries.length) return null;
 
       const box = el("div", "solution-box solution-parts");
@@ -218,8 +277,14 @@
         const content = el("div", "item-content");
         if (typeof v === "string") {
           content.textContent = v;
+        } else if (Array.isArray(v)) {
+          content.textContent = v.join(", ");
+        } else if (typeof v === "object" && hasTextBlockKeys(v)) {
+          renderTextBlockOrPrefixed(content, v);
         } else if (typeof v === "object") {
-          content.appendChild(renderTextBlock(v, null));
+          const nested = renderSolution(v);
+          if (nested) content.appendChild(nested);
+          else content.textContent = JSON.stringify(v);
         } else {
           content.textContent = String(v);
         }
@@ -235,6 +300,7 @@
   window.ICSC.render = {
     tex,
     prefixesOf,
+    hasSolution: isNonEmptySolution,
     renderTextBlock,
     renderQuestion,
     renderSolution,

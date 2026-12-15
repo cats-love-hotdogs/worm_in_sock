@@ -24,3 +24,7 @@ __pycache__/
 # OS
 Thumbs.db
 .DS_Store
+
+# OCR staging & temporary PDF chunks
+Initializing/OCR/staging/
+Initializing/OCR/chunks/

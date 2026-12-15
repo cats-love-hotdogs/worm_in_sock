@@ -8,6 +8,7 @@ và filter theo loại câu hỏi hoặc tags.
 import json
 import os
 import glob
+import re
 from . import config
 
 
@@ -187,8 +188,8 @@ def filter_frq_mp_max_parts(questions, max_parts=2):
 def get_question_point(question):
     """
     Lấy số điểm của câu hỏi.
-    - Nếu có trường point trong JSON: lấy giá trị int(point).
-    - Nếu point là null/None:
+    - Nếu có trường point trong JSON: trích xuất số (hỗ trợ '1', '1.5', '1đ', '2 điểm'...).
+    - Nếu point là null/None hoặc không trích được số:
       + Nếu là FRQ_MP: số điểm bằng số ý (mặc định 2 nếu có 2 ý a, b).
       + Nếu là FRQ_SP (hoặc loại khác): số điểm mặc định là config.FINAL_DEFAULT_POINT (1).
 
@@ -196,11 +197,14 @@ def get_question_point(question):
         question: Dict câu hỏi
 
     Returns:
-        Số điểm (int).
+        Số điểm (int hoặc float).
     """
     point = question.get("point")
     if point is not None:
-        return int(point)
+        match = re.search(r"\d+(?:\.\d+)?", str(point))
+        if match:
+            val = float(match.group(0))
+            return int(val) if val.is_integer() else val
     if question.get("question_type") == "FRQ_MP":
         parts = _count_frq_mp_parts(question)
         return parts if parts > 0 else 2

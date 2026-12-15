@@ -1,0 +1,397 @@
+{
+  "metadata": {
+    "title": "ĐỀ THI THỬ CUỐI KỲ MÔN ĐẠI SỐ - Học kì 2022.1",
+    "date": "2026-12-15-17-44",
+    "subject": "Algebra"
+  },
+  "body": [
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_mappings"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Cho ánh xạ",
+        "inline_math_01_01": "f : \\mathbb{R} \\to \\mathbb{R}^2, f(x) = (x^2+3x, 2x+3)",
+        "line_01_02": ", tập",
+        "inline_math_01_02": "A = [-2, +\\infty) \\times (0; 2)",
+        "line_01_03": ".",
+        "line_02_01": "Xác định",
+        "inline_math_02_01": "f^{-1}(A)",
+        "line_02_02": "."
+      },
+      "solution": {
+        "line_01_01": "Ta có:",
+        "display_math_01_01": "f^{-1}(A) = \\{x \\in \\mathbb{R}, f(x) \\in A\\} = \\{x \\in \\mathbb{R}, (x^2+3x, 2x+3) \\in A\\}",
+        "line_02_01": "Ta lại có:",
+        "inline_math_03_01": "(x^2+3x, 2x+3) \\in A \\Leftrightarrow",
+        "inline_system_03_01": {
+          "style": "cases",
+          "eqs": [
+            "2x+3 \\in (0; 2)",
+            "x^2+3x \\in [-2; +\\infty)"
+          ]
+        },
+        "inline_math_03_02": "\\Leftrightarrow",
+        "inline_system_03_02": {
+          "style": "cases",
+          "eqs": [
+            "-\\frac{3}{2} < x < -\\frac{1}{2}",
+            "x \\geqslant -1"
+          ]
+        },
+        "inline_math_03_03": "\\Leftrightarrow -1 < x < -\\frac{1}{2}",
+        "display_math_04_01": "\\Rightarrow f^{-1}(A) = \\left[-1; -\\frac{1}{2}\\right)"
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_set_theory"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Cho các tập hợp",
+        "inline_math_01_01": "A, B, C",
+        "line_01_02": ". Chứng minh rằng:",
+        "inline_math_01_03": "A \\times (B \\cap C) = (A \\times B) \\cap (A \\times C)",
+        "line_01_04": "."
+      },
+      "solution": {
+        "line_01_01": "1. Chứng minh:",
+        "inline_math_01_01": "A \\times (B \\cap C) \\subset (A \\times B) \\cap (A \\times C)",
+        "line_02_01": "Lấy",
+        "inline_math_02_01": "(x, y) \\in A \\times (B \\cap C) \\Longrightarrow",
+        "inline_system_02_01": {
+          "style": "cases",
+          "eqs": [
+            "x \\in A",
+            "y \\in B \\cap C"
+          ]
+        },
+        "inline_math_02_02": "\\Longrightarrow",
+        "inline_system_02_02": {
+          "style": "cases",
+          "eqs": [
+            "x \\in A",
+            "\\begin{cases} y \\in B \\\\ y \\in C \\end{cases}"
+          ]
+        },
+        "inline_math_03_01": "\\Longrightarrow",
+        "inline_system_03_01": {
+          "style": "cases",
+          "eqs": [
+            "\\begin{cases} x \\in A \\\\ y \\in B \\end{cases}",
+            "\\begin{cases} x \\in A \\\\ y \\in C \\end{cases}"
+          ]
+        },
+        "inline_math_03_02": "\\Longrightarrow",
+        "inline_system_03_02": {
+          "style": "cases",
+          "eqs": [
+            "(x, y) \\in (A \\times B)",
+            "(x, y) \\in (A \\times C)"
+          ]
+        },
+        "inline_math_03_03": "\\Longrightarrow (x, y) \\in (A \\times B) \\cap (A \\times C)",
+        "line_04_01": "Nên:",
+        "inline_math_04_01": "A \\times (B \\cap C) \\subset (A \\times B) \\cap (A \\times C)",
+        "line_05_01": "2. Chứng minh:",
+        "inline_math_05_01": "(A \\times B) \\cap (A \\times C) \\subset A \\times (B \\cap C)",
+        "line_06_01": "Lấy",
+        "inline_math_06_01": "(x, y) \\in (A \\times B) \\cap (A \\times C)",
+        "display_system_07_01": {
+          "style": "cases",
+          "eqs": [
+            "(x, y) \\in (A \\times B)",
+            "(x, y) \\in (A \\times C)"
+          ]
+        },
+        "inline_math_08_01": "\\Longrightarrow",
+        "inline_system_08_01": {
+          "style": "cases",
+          "eqs": [
+            "\\begin{cases} x \\in A \\\\ y \\in B \\end{cases}",
+            "\\begin{cases} x \\in A \\\\ y \\in C \\end{cases}"
+          ]
+        },
+        "inline_math_08_02": "\\Longrightarrow",
+        "inline_system_08_02": {
+          "style": "cases",
+          "eqs": [
+            "x \\in A",
+            "\\begin{cases} y \\in B \\\\ y \\in C \\end{cases}"
+          ]
+        },
+        "inline_math_09_01": "\\Longrightarrow",
+        "inline_system_09_01": {
+          "style": "cases",
+          "eqs": [
+            "x \\in A",
+            "y \\in B \\cap C"
+          ]
+        },
+        "inline_math_09_02": "\\Longrightarrow (x, y) \\in A \\times (B \\cap C)",
+        "line_10_01": "Nên:",
+        "inline_math_10_01": "(A \\times C) \\cap (A \\times C) \\subset A \\times (B \\cap C)",
+        "line_11_01": "3. Từ 1 và 2 suy ra điều phải chứng minh."
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c3_linear_independence",
+        "c3_subspaces"
+      ],
+      "point": "2",
+      "main": {
+        "line_01_01": "Trong không gian",
+        "inline_math_01_01": "\\mathbb{R}^4",
+        "line_01_02": "cho các vector:",
+        "display_math_01_01": "u_1 = (1, 0, 1, 0), u_2 = (0, 1, -1, 1), u_3 = (1, 1, 1, 2), u_4 = (0, 0, 1, 1)",
+        "line_02_01": "Đặt",
+        "inline_math_02_01": "U = \\operatorname{span}\\{u_1, u_2\\}, V = \\operatorname{span}\\{u_3, u_4\\}"
+      },
+      "part": {
+        "a_line_01_01": "Hệ vector",
+        "a_inline_math_01_01": "u_1, u_2, u_3, u_4",
+        "a_line_01_02": "độc lập tuyến tính hay phụ thuộc tuyến tính.",
+        "b_line_01_01": "Tìm số chiều và một cơ sở của không gian",
+        "b_inline_math_01_01": "U \\cap V",
+        "b_line_01_02": "."
+      },
+      "end": null,
+      "solution": {
+        "a": {
+          "line_01_01": "Xét:",
+          "inline_math_01_01": "\\lambda_1 u_1 + \\lambda_2 u_2 + \\lambda_3 u_3 + \\lambda_4 u_4 = 0 \\quad (\\lambda_1, \\lambda_2, \\lambda_3, \\lambda_4 \\in \\mathbb{R})",
+          "display_math_02_01": "\\lambda_1(1; 0; 1; 0) + \\lambda_2(0; 1; -1; 1) + \\lambda_3(1; 1; 1; 2) + \\lambda_4(0; 0; 1; 1) = 0",
+          "inline_math_03_01": "\\Rightarrow",
+          "inline_system_03_01": {
+            "style": "cases",
+            "eqs": [
+              "\\lambda_1 + \\lambda_3 = 0",
+              "\\lambda_2 + \\lambda_3 = 0",
+              "\\lambda_1 - \\lambda_2 + \\lambda_3 + \\lambda_4 = 0",
+              "\\lambda_2 + 2\\lambda_3 + \\lambda_4 = 0"
+            ]
+          },
+          "inline_math_03_02": "\\Leftrightarrow",
+          "inline_system_03_02": {
+            "style": "cases",
+            "eqs": [
+              "\\lambda_1 = -\\lambda_3",
+              "\\lambda_2 = -\\lambda_3 = \\lambda_1",
+              "\\lambda_4 = \\lambda_1"
+            ]
+          },
+          "display_math_04_01": "\\Leftrightarrow (\\lambda_1, \\lambda_2, \\lambda_3, \\lambda_4) = t(1, 1, -1, 1) (t \\in \\mathbb{R}).",
+          "display_math_05_01": "\\Rightarrow \\exists (\\lambda_1, \\lambda_2, \\lambda_3, \\lambda_4) \\in \\mathbb{R}^4 \\setminus \\{(0; 0; 0; 0)\\} : \\lambda_1 u_1 + \\lambda_2 u_2 + \\lambda_3 u_3 + \\lambda_4 u_4 = 0",
+          "line_06_01": "⇒ Hệ",
+          "inline_math_06_01": "\\{u_1, u_2, u_3, u_4\\}",
+          "line_06_02": "phụ thuộc tuyến tính."
+        },
+        "b": {
+          "line_01_01": "Giả sử",
+          "inline_math_01_01": "x \\in U \\cap V \\Rightarrow x = x_1 u_1 + x_2 u_2 = x_3 u_3 + x_4 u_4 \\quad (x_1, x_2, x_3, x_4 \\in \\mathbb{R})",
+          "inline_math_02_01": "\\Leftrightarrow",
+          "inline_system_02_01": {
+            "style": "cases",
+            "eqs": [
+              "x_1 = x_3",
+              "x_2 = x_3",
+              "x_1 - x_2 = x_3 + x_4",
+              "x_2 = 2x_3 + x_4"
+            ]
+          },
+          "inline_math_02_02": "\\Leftrightarrow",
+          "inline_system_02_02": {
+            "style": "cases",
+            "eqs": [
+              "x_1 = x_2 = x_3",
+              "x_4 = -x_3"
+            ]
+          },
+          "inline_math_02_03": "\\Rightarrow x = x_1 u_1 + x_2 u_2 = x_1(1; 1; 0; 1)",
+          "display_math_03_01": "\\Rightarrow U \\cap V = \\{t(1; 1; 0; 1) \\mid t \\in \\mathbb{R}\\}",
+          "line_04_01": "⇒",
+          "inline_math_04_01": "\\dim U \\cap V = 1",
+          "line_04_02": "và một cơ sở của",
+          "inline_math_04_02": "U \\cap V",
+          "line_04_03": "là",
+          "inline_math_04_04": "\\{(1; 1; 0; 1)\\}"
+        }
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c4_matrix_representation",
+        "c4_eigenvalues_eigenvectors_matrix"
+      ],
+      "point": "3",
+      "main": {
+        "line_01_01": "Cho toán tử tuyến tính trên",
+        "inline_math_01_01": "P_2[x]",
+        "line_01_02": "xác định bởi:",
+        "display_math_01_01": "f(1+x) = 11-x+3x^2, f(1+2x+x^2) = 14+4x^2, f(1+2x+3x^2) = 8+2x+2x^2"
+      },
+      "part": {
+        "a_line_01_01": "Tìm ma trận của",
+        "a_inline_math_01_01": "f",
+        "a_line_01_02": "đối với cơ sở chính tắc của",
+        "a_inline_math_01_02": "P_2[x]",
+        "b_line_01_01": "Tìm",
+        "b_inline_math_01_01": "\\operatorname{Ker}(f)",
+        "c_line_01_01": "Xác định các giá trị riêng và vector riêng của ma trận của",
+        "c_inline_math_01_01": "f",
+        "c_line_01_02": "đối với cơ sở chính tắc"
+      },
+      "end": null,
+      "solution": {
+        "a": {
+          "line_01_01": "Cơ sở chính tắc của",
+          "inline_math_01_01": "P_2[x]",
+          "line_01_02": "là:",
+          "inline_math_01_03": "\\{e_1 = 1; e_2 = x; e_3 = x^2\\}",
+          "line_02_01": "Ta có:",
+          "display_math_03_01": "f(1+x) = 11-x+3x^2 \\Leftrightarrow f(1) + f(x) = 11-x+3x^2",
+          "display_math_04_01": "f(1+2x+x^2) = 14+4x^2 \\Leftrightarrow f(1) + 2f(x) + f(x^2) = 14+4x^2",
+          "display_math_05_01": "f(1+2x+3x^2) = 8+2x+2x^2 \\Leftrightarrow f(1) + 2f(x) + 3f(x^2) = 8+2x+2x^2",
+          "line_06_01": "Ta có hệ phương trình:",
+          "display_system_07_01": {
+            "style": "cases",
+            "eqs": [
+              "f(1) + f(x) = 11-x+3x^2",
+              "f(1) + 2f(x) + f(x^2) = 14+4x^2",
+              "f(1) + 2f(x) + 3f(x^2) = 8+2x+2x^2"
+            ]
+          },
+          "inline_math_08_01": "\\Leftrightarrow",
+          "display_system_08_01": {
+            "style": "cases",
+            "eqs": [
+              "f(1) = 5-x+x^2",
+              "f(x) = 6+2x^2",
+              "f(x^2) = -3+x-x^2"
+            ]
+          },
+          "line_09_01": "⇒ Ma trận của",
+          "inline_math_09_01": "f",
+          "line_09_02": "đối với cơ sở chính tắc của",
+          "inline_math_09_03": "P_2[x] : A =",
+          "display_matrix_09_01": {
+            "style": "bmatrix",
+            "rows": [
+              [
+                "5",
+                "6",
+                "-3"
+              ],
+              [
+                "-1",
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "2",
+                "-1"
+              ]
+            ]
+          }
+        },
+        "b": {
+          "line_01_01": "Xét",
+          "inline_math_01_01": "f(a+bx+cx^2) = 0 \\Leftrightarrow af(1) + bf(x) + cf(x^2) = 0"
+        },
+        "c": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c5_inner_product_spaces",
+        "c5_gram_schmidt_process"
+      ],
+      "point": "2",
+      "main": {
+        "line_01_01": "Không gian",
+        "inline_math_01_01": "\\mathbb{R}^3",
+        "line_01_02": "với tích vô hướng",
+        "inline_math_01_03": "\\langle x, y \\rangle = x^T Ay (x, y \\in \\mathbb{R}^3), A =",
+        "inline_matrix_01_01": {
+          "style": "bmatrix",
+          "rows": [
+            [
+              "3",
+              "-2",
+              "2"
+            ],
+            [
+              "-2",
+              "6",
+              "1"
+            ],
+            [
+              "2",
+              "1",
+              "3"
+            ]
+          ]
+        }
+      },
+      "part": {
+        "a_line_01_01": "Tính khoảng cách giữa hai vector",
+        "a_inline_math_01_01": "v_1 = (0, 3, 2)",
+        "a_line_01_02": "và",
+        "a_inline_math_01_02": "v_2 = (1, -1, 1)",
+        "a_line_01_03": ".",
+        "b_line_01_01": "Tìm một cơ sở trực chuẩn của không gian con",
+        "b_inline_math_01_01": "V = \\operatorname{span}\\{v_1, v_2\\}",
+        "b_line_01_02": "bằng phương pháp trực chuẩn hóa Gram-Schmidt.",
+        "c_line_01_01": "Tìm vector thuộc",
+        "c_inline_math_01_01": "V",
+        "c_line_01_02": "sao cho khoảng cách từ vector này tới",
+        "c_inline_math_01_03": "w = (1, 1, 1)",
+        "c_line_01_04": "là nhỏ nhất.",
+        "d_line_01_01": "Với ma trận",
+        "d_inline_math_01_01": "A",
+        "d_line_01_02": "nào thì tích vô hướng đã cho trở thành tích vô hướng chính tắc?"
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": null,
+        "c": null,
+        "d": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c5_orthogonal_diagonalization"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Cho",
+        "inline_math_01_01": "A",
+        "line_01_02": "là ma trận thực, vuông cấp",
+        "inline_math_01_03": "n",
+        "line_01_04": "có các trị riêng đều là số thực và thỏa mãn:",
+        "display_math_01_01": "A + A^k = A^T \\quad \\forall k \\ge n",
+        "line_02_01": "Chứng minh rằng",
+        "inline_math_02_01": "A",
+        "line_02_02": "là ma trận chéo hóa trực giao được."
+      },
+      "solution": null
+    }
+  ]
+}

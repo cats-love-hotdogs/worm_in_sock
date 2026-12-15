@@ -18,7 +18,54 @@
   function updateModeControls() {
     const isSortOnly = selectedMode() === "sort";
     els.subjectSelect.disabled = isSortOnly;
+    els.ocrModelSelect.disabled = isSortOnly;
+    els.ocrModelCustom.disabled = isSortOnly;
+    els.tagModelSelect.disabled = isSortOnly;
+    els.tagModelCustom.disabled = isSortOnly;
     els.reprocessCheck.disabled = isSortOnly;
+  }
+
+  function toggleCustomModelInput(selectEl, customEl) {
+    const isCustom = selectEl.value === "__custom__";
+    customEl.classList.toggle("hidden", !isCustom);
+  }
+
+  function populateModelSelect(selectEl, customEl, presets, defaultModel) {
+    const current = selectEl.value;
+    selectEl.innerHTML = "";
+    const list = Array.isArray(presets) ? [...presets] : [];
+    if (defaultModel && !list.includes(defaultModel)) {
+      list.unshift(defaultModel);
+    }
+
+    for (const m of list) {
+      const label = m === defaultModel ? `${m} (mặc định)` : m;
+      const opt = el("option", null, label);
+      opt.value = m;
+      selectEl.appendChild(opt);
+    }
+
+    const customOpt = el("option", null, "Tùy chỉnh…");
+    customOpt.value = "__custom__";
+    selectEl.appendChild(customOpt);
+
+    if (current && (list.includes(current) || current === "__custom__")) {
+      selectEl.value = current;
+    } else if (defaultModel && list.includes(defaultModel)) {
+      selectEl.value = defaultModel;
+    }
+    toggleCustomModelInput(selectEl, customEl);
+  }
+
+  function readModelValue(selectEl, customEl, label) {
+    if (selectEl.value === "__custom__") {
+      const val = customEl.value.trim();
+      if (!val) {
+        throw new Error(`Vui lòng nhập tên ${label}.`);
+      }
+      return val;
+    }
+    return selectEl.value;
   }
 
   function renderApiKeyStatus(configured) {
@@ -135,10 +182,25 @@
     }
   }
 
-  async function refreshInputs() {
+  async function refreshInputs(refreshModels = false) {
     try {
-      const data = await fetchJson("/api/inputs");
+      const url = refreshModels ? "/api/inputs?refresh_models=1" : "/api/inputs";
+      const data = await fetchJson(url);
       renderApiKeyStatus(Boolean(data.api_key_configured));
+      if (data.models) {
+        populateModelSelect(
+          els.ocrModelSelect,
+          els.ocrModelCustom,
+          data.models.presets,
+          data.models.default_ocr_model
+        );
+        populateModelSelect(
+          els.tagModelSelect,
+          els.tagModelCustom,
+          data.models.presets,
+          data.models.default_tag_model
+        );
+      }
       renderInputFiles(data.files || []);
       renderOcrOutputs(data.ocr_outputs || []);
     } catch (err) {
@@ -242,6 +304,19 @@
   }
 
   async function startPipeline() {
+    const mode = selectedMode();
+    let ocrModel = "";
+    let tagModel = "";
+    if (mode !== "sort") {
+      try {
+        ocrModel = readModelValue(els.ocrModelSelect, els.ocrModelCustom, "model OCR");
+        tagModel = readModelValue(els.tagModelSelect, els.tagModelCustom, "model gắn tag");
+      } catch (err) {
+        els.pipelineStatusText.textContent = err.message;
+        return;
+      }
+    }
+
     stopPolling();
     els.pipelineLog.textContent = "";
     state.nextLine = 0;
@@ -249,9 +324,11 @@
 
     try {
       const status = await postJson("/api/pipeline/run", {
-        mode: selectedMode(),
+        mode,
         subject: els.subjectSelect.value,
         reprocess: els.reprocessCheck.checked,
+        ocr_model: ocrModel,
+        tag_model: tagModel,
       });
       applyPipelineStatus(status);
     } catch (err) {
@@ -295,6 +372,10 @@
         inputsList: document.getElementById("inputs-list"),
         apiKeyStatus: document.getElementById("api-key-status"),
         subjectSelect: document.getElementById("pipeline-subject"),
+        ocrModelSelect: document.getElementById("pipeline-ocr-model"),
+        ocrModelCustom: document.getElementById("pipeline-ocr-model-custom"),
+        tagModelSelect: document.getElementById("pipeline-tag-model"),
+        tagModelCustom: document.getElementById("pipeline-tag-model-custom"),
         reprocessCheck: document.getElementById("pipeline-reprocess"),
         runBtn: document.getElementById("pipeline-run-btn"),
         stopBtn: document.getElementById("pipeline-stop-btn"),
@@ -303,7 +384,7 @@
         ocrOutputsList: document.getElementById("ocr-outputs-list"),
       };
 
-      els.refreshBtn.addEventListener("click", refreshInputs);
+      els.refreshBtn.addEventListener("click", () => refreshInputs(true));
 
       els.dropzone.addEventListener("click", () => els.fileInput.click());
       els.dropzone.addEventListener("keydown", (e) => {
@@ -331,6 +412,12 @@
 
       document.querySelectorAll('input[name="pipeline-mode"]').forEach((r) => {
         r.addEventListener("change", updateModeControls);
+      });
+      els.ocrModelSelect.addEventListener("change", () => {
+        toggleCustomModelInput(els.ocrModelSelect, els.ocrModelCustom);
+      });
+      els.tagModelSelect.addEventListener("change", () => {
+        toggleCustomModelInput(els.tagModelSelect, els.tagModelCustom);
       });
       els.runBtn.addEventListener("click", startPipeline);
       els.stopBtn.addEventListener("click", stopPipeline);

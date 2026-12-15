@@ -163,6 +163,28 @@
               <option value="">Tự nhận diện</option>
             </select>
 
+            <label class="field-label field-gap" for="pipeline-ocr-model">Model OCR (Giai đoạn 1)</label>
+            <select id="pipeline-ocr-model" class="select-input"></select>
+            <input
+              type="text"
+              id="pipeline-ocr-model-custom"
+              class="text-input full-width hidden field-sub-input"
+              placeholder="Nhập tên model (VD: gemini-3.5-flash-lite)"
+              maxlength="80"
+              autocomplete="off"
+            >
+
+            <label class="field-label field-gap" for="pipeline-tag-model">Model gắn tag (Giai đoạn 2)</label>
+            <select id="pipeline-tag-model" class="select-input"></select>
+            <input
+              type="text"
+              id="pipeline-tag-model-custom"
+              class="text-input full-width hidden field-sub-input"
+              placeholder="Nhập tên model (VD: gemini-3.5-flash)"
+              maxlength="80"
+              autocomplete="off"
+            >
+
             <label class="checkbox-row">
               <input type="checkbox" id="pipeline-reprocess">
               <span>Quét lại toàn bộ tệp (--reprocess)</span>
@@ -189,7 +211,10 @@
     <!-- View 3: Kho câu hỏi -->
     <section class="view hidden" data-view="bank">
       <div class="card">
-        <h2>Kho câu hỏi</h2>
+        <div class="section-header-row">
+          <h2>Kho câu hỏi</h2>
+          <button type="button" id="bank-refresh-btn" class="btn-secondary">Làm mới</button>
+        </div>
         <div class="filter-grid">
           <div class="filter-field">
             <label class="field-label" for="bank-subject">Môn học</label>
@@ -216,6 +241,16 @@
             </select>
           </div>
           <div class="filter-field">
+            <label class="field-label" for="bank-sort">Sắp xếp</label>
+            <select id="bank-sort" class="select-input">
+              <option value="">Mặc định (theo chương)</option>
+              <option value="created_desc">Thời gian tạo: Mới nhất</option>
+              <option value="created_asc">Thời gian tạo: Cũ nhất</option>
+              <option value="point_desc">Điểm: Cao → Thấp</option>
+              <option value="point_asc">Điểm: Thấp → Cao</option>
+            </select>
+          </div>
+          <div class="filter-field filter-field-wide">
             <label class="field-label" for="bank-search">Tìm kiếm</label>
             <input
               type="search"

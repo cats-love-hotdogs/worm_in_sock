@@ -61,6 +61,24 @@ def main():
         action="store_true",
         help="Pass --reprocess to OCR.py (re-scan all files)",
     )
+    parser.add_argument(
+        "--model",
+        type=str,
+        default=None,
+        help="Override model chung cho cả 2 giai đoạn OCR & Tagging",
+    )
+    parser.add_argument(
+        "--ocr-model",
+        type=str,
+        default=None,
+        help="Override model cho Stage 1 (OCR)",
+    )
+    parser.add_argument(
+        "--tag-model",
+        type=str,
+        default=None,
+        help="Override model cho Stage 2 (Tagging)",
+    )
     args = parser.parse_args()
 
     # ── Step 1: OCR ──
@@ -70,6 +88,12 @@ def main():
             ocr_args.extend(["--subject", args.subject])
         if args.reprocess:
             ocr_args.append("--reprocess")
+        if args.model:
+            ocr_args.extend(["--model", args.model])
+        if args.ocr_model:
+            ocr_args.extend(["--ocr-model", args.ocr_model])
+        if args.tag_model:
+            ocr_args.extend(["--tag-model", args.tag_model])
 
         rc = run_script(OCR_SCRIPT, ocr_args if ocr_args else None)
         if rc != 0:
