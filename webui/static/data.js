@@ -69,9 +69,11 @@
   }
 
   function renderApiKeyStatus(configured) {
-    els.apiKeyStatus.className = `status-banner ${configured ? "ok" : "error"}`;
+    // Chỉ hiển thị banner khi CHƯA cấu hình key; ẩn hoàn toàn khi đã cấu hình.
+    els.apiKeyStatus.hidden = !!configured;
+    els.apiKeyStatus.className = configured ? "status-banner" : "status-banner error";
     els.apiKeyStatus.textContent = configured
-      ? "Đã cấu hình GEMINI_API_KEY"
+      ? ""
       : "Chưa cấu hình GEMINI_API_KEY — thêm vào Initializing/OCR/.env";
   }
 
