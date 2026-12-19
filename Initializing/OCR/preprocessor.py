@@ -430,13 +430,16 @@ def ocr_single_chunk(
         )
         user_instruction = (
             f"{scope_desc}\n"
-            "Nhiệm vụ Stage 1 (chỉ OCR): Hãy chép nguyên văn các câu hỏi hiển thị trong các trang/ảnh này thành JSON theo đúng template.\n"
+            "Nhiệm vụ Stage 1 (chỉ OCR): Hãy chép nguyên văn các câu hỏi VÀ lời giải in sẵn hiển thị trong các trang/ảnh này thành JSON theo đúng template.\n"
             "- KHÔNG tự giải bài; giữ nguyên solution = null nếu đề không in lời giải.\n"
-            "- Để \"section_tags\": [] và \"question_code\": null cho mọi câu hỏi.\n"
+            "- Nếu câu hỏi và lời giải in trong cùng chunk, đặt lời giải vào trường \"solution\" của câu đó. Với FRQ_MP, tách đúng từng ý \"a\", \"b\", \"c\", ... trong \"solution\" (KHÔNG dồn ý c vào b).\n"
+            "- Nếu trang chứa lời giải/đáp án hoặc phần nối tiếp của lời giải mà câu hỏi nằm ở chunk trước (vd: phần tiếp theo của Giải câu 4b/4c, Giải câu 5, Giải câu 6), KHÔNG ĐƯỢC bỏ qua — hãy chép nguyên văn thành mục riêng trong \"body\" và gắn \"_is_solution_fragment\": true cùng \"_solution_for_label\" (nếu thấy nhãn như \"Câu 5\" hoặc \"Câu 4 b, c\") ở cấp ngoài cùng (top-level) của item đó.\n"
+            "- Với mục lời giải dạng FRQ_MP, chỉ dùng prefix a_, b_, c_, ... cho đúng các ý nhỏ a), b), c) của đề; KHÔNG dùng a_, b_, c_ cho các trường hợp con kiểu \"+) Với \\lambda = ...\".\n"
+            "- Để \"section_tags\": [] và \"question_code\": null cho mọi mục.\n"
             "- Chỉ ghi những gì thực sự nhìn thấy; không tự bịa nội dung bị cắt hoặc bị mờ.\n"
-            "- Chỉ dùng \"_continues_from_prev\": true nếu phần đầu trang 1 là phần nối tiếp bị cắt từ trang trước.\n"
-            "- Chỉ dùng \"_truncated_at_end\": true nếu câu cuối bị cắt dở ở cuối trang cuối.\n"
-            "- Nếu các trang này không có câu hỏi toán nào, trả về \"body\": []."
+            "- Đặt \"_continues_from_prev\": true ở top-level nếu phần đầu trang 1 là phần nối tiếp bị cắt từ trang trước (giữa câu/phép biến đổi/lời giải).\n"
+            "- Đặt \"_truncated_at_end\": true ở top-level nếu câu hỏi hoặc lời giải cuối bị cắt dở ở cuối trang cuối.\n"
+            "- Chỉ trả về \"body\": [] khi các trang này KHÔNG có cả câu hỏi toán lẫn lời giải/đáp án in sẵn nào."
         )
         if subject_override:
             user_instruction += f'\nSubject: "{subject_override}"'
@@ -518,11 +521,61 @@ def repair_latex_control_chars(text: str) -> str:
     return _CONTROL_LATEX_RE.sub(lambda m: _CONTROL_MAP[m.group(1)] + m.group(2), text)
 
 
+def _is_text_block_dict(obj: Any) -> bool:
+    """Kiểm tra dict có chứa key dạng TEXT_BLOCK hay không."""
+    return isinstance(obj, dict) and any(_TB_KEY_RE.match(str(k)) for k in obj)
+
+
+def _extract_ocr_hints(q: dict[str, Any]) -> dict[str, Any]:
+    """
+    Gom các cờ ranh giới từ top-level VÀ từ các dict lồng nhau (phòng trường hợp
+    model đặt nhầm `_continues_from_prev` bên trong `main`/`question`/`part`...).
+    Chỉ giữ lại các khoá có giá trị thật/khác rỗng.
+    """
+    continues = False
+    truncated = False
+    is_sol_frag = False
+    sol_label: str | None = None
+
+    def _scan(obj: Any) -> None:
+        nonlocal continues, truncated, is_sol_frag, sol_label
+        if not isinstance(obj, dict):
+            return
+        if obj.get("_continues_from_prev"):
+            continues = True
+        if obj.get("_truncated_at_end"):
+            truncated = True
+        if obj.get("_is_solution_fragment"):
+            is_sol_frag = True
+        raw_label = obj.get("_solution_for_label")
+        if sol_label is None and isinstance(raw_label, str) and raw_label.strip():
+            sol_label = raw_label.strip()
+
+    _scan(q)
+    for field in (*_TEXT_BLOCK_FIELDS, "solution"):
+        nested = q.get(field)
+        if isinstance(nested, dict):
+            _scan(nested)
+
+    hints: dict[str, Any] = {}
+    if continues:
+        hints["continues_from_prev"] = True
+    if truncated:
+        hints["truncated_at_end"] = True
+    if is_sol_frag:
+        hints["is_solution_fragment"] = True
+    if sol_label is not None:
+        hints["solution_for_label"] = sol_label
+    return hints
+
+
 def _sanitize_text_block(block: Any) -> Any:
     if not isinstance(block, dict):
         return block
     cleaned: dict[str, Any] = {}
     for k, v in block.items():
+        if str(k).startswith("_"):
+            continue
         if isinstance(v, str):
             val = repair_latex_control_chars(v) if "math" in k else v
             cleaned[k] = val.strip()
@@ -546,7 +599,25 @@ def _sanitize_text_block(block: Any) -> Any:
     return cleaned
 
 
-def sanitize_question(q: dict[str, Any]) -> dict[str, Any]:
+def _sanitize_solution(sol: Any) -> Any:
+    """Làm sạch đệ quy trường `solution` (hỗ trợ FRQ_SP, FRQ_MP và MCQ/TFQ full)."""
+    if not isinstance(sol, dict):
+        return sol
+    if "full" in sol and isinstance(sol.get("full"), dict):
+        out = {k: v for k, v in sol.items() if not str(k).startswith("_")}
+        out["full"] = _sanitize_text_block(sol["full"])
+        return out
+    if _is_text_block_dict(sol):
+        return _sanitize_text_block(sol)
+    out = {}
+    for k, v in sol.items():
+        if str(k).startswith("_"):
+            continue
+        out[k] = _sanitize_solution(v) if isinstance(v, dict) else v
+    return out
+
+
+def sanitize_question(q: dict[str, Any], keep_stage_meta: bool = False) -> dict[str, Any]:
     """Làm sạch question object sau OCR: bỏ key nội bộ `_`, chuẩn hoá field Stage 1."""
     clean_q: dict[str, Any] = {}
     for k, v in q.items():
@@ -561,9 +632,14 @@ def sanitize_question(q: dict[str, Any]) -> dict[str, Any]:
         if field in clean_q and isinstance(clean_q[field], dict):
             clean_q[field] = _sanitize_text_block(clean_q[field])
 
-    sol = clean_q.get("solution")
-    if isinstance(sol, dict) and isinstance(sol.get("full"), dict):
-        sol["full"] = _sanitize_text_block(sol["full"])
+    if "solution" in clean_q and isinstance(clean_q.get("solution"), dict):
+        clean_q["solution"] = _sanitize_solution(clean_q["solution"])
+
+    if keep_stage_meta:
+        if isinstance(q.get("_chunk_meta"), dict):
+            clean_q["_chunk_meta"] = copy.deepcopy(q["_chunk_meta"])
+        if isinstance(q.get("_ocr_hints"), dict) and q["_ocr_hints"]:
+            clean_q["_ocr_hints"] = copy.deepcopy(q["_ocr_hints"])
 
     return clean_q
 
@@ -644,10 +720,13 @@ def merge_chunk_results(
     chunk_results: list[tuple[ChunkTask, dict[str, Any]]],
     run_timestamp: str,
     subject_override: str | None = None,
+    keep_stage_meta: bool = True,
 ) -> dict[str, Any]:
     """
-    Gộp kết quả OCR từ các chunk theo đúng thứ tự, tổng hợp metadata
-    và chuẩn hoá mọi câu hỏi để sẵn sàng cho giai đoạn gắn tag.
+    Gộp kết quả OCR từ các chunk theo đúng thứ tự, tổng hợp metadata, giữ lại
+    thông tin ranh giới chunk (`_chunk_meta`, `_ocr_hints`, `metadata._source_chunks`)
+    và chuyển việc ghép ranh giới (câu hỏi nối tiếp & lời giải tách chunk) sang Stage 2
+    để suy luận chính xác bằng thinking=HIGH.
     """
     ordered = sorted(chunk_results, key=lambda pair: pair[0].chunk_index)
 
@@ -656,9 +735,9 @@ def merge_chunk_results(
     subject_first_order: list[str] = []
 
     merged_body: list[dict[str, Any]] = []
-    prev_source_name: str | None = None
+    source_chunks: list[dict[str, Any]] = []
 
-    for chunk, payload in ordered:
+    for pos, (chunk, payload) in enumerate(ordered):
         meta = payload.get("metadata") if isinstance(payload, dict) else {}
         if isinstance(meta, dict):
             if resolved_title is None:
@@ -672,31 +751,54 @@ def merge_chunk_results(
                 if subj not in subject_first_order:
                     subject_first_order.append(subj)
 
-        body = payload.get("body") if isinstance(payload, dict) else []
-        if not isinstance(body, list):
-            continue
+        raw_body = payload.get("body") if isinstance(payload, dict) else []
+        valid_items = [item for item in raw_body if isinstance(item, dict)] if isinstance(raw_body, list) else []
 
-        same_source_as_prev = prev_source_name == chunk.source_name
-        for idx, raw_q in enumerate(body):
-            if not isinstance(raw_q, dict):
-                continue
+        same_source_as_prev_chunk = pos > 0 and ordered[pos - 1][0].source_name == chunk.source_name
+        same_source_as_next_chunk = (
+            pos + 1 < len(ordered) and ordered[pos + 1][0].source_name == chunk.source_name
+        )
 
-            if idx == 0 and same_source_as_prev and merged_body and raw_q.get("_continues_from_prev"):
-                # Thử nối vào câu cuối cùng của chunk trước
-                if _stitch_boundary_questions(merged_body[-1], raw_q):
-                    continue
-                print(
-                    f"⚠️  [Merge] Không thể tự nối câu nối tiếp ở ranh giới {chunk.source_name} "
-                    f"(Chunk {chunk.chunk_index + 1}); giữ nguyên hai mục để tránh mất dữ liệu.",
-                    flush=True,
-                )
+        chunk_item_count = len(valid_items)
+        item_indices: list[int] = []
 
-            merged_body.append(raw_q)
+        for item_in_chunk, raw_q in enumerate(valid_items):
+            global_idx = len(merged_body)
+            item_indices.append(global_idx)
 
-        prev_source_name = chunk.source_name
+            ocr_hints = _extract_ocr_hints(raw_q)
+            chunk_meta = {
+                "source_name": chunk.source_name,
+                "chunk_index": chunk.chunk_index,
+                "page_range": [chunk.page_range[0], chunk.page_range[1]],
+                "total_pages": chunk.total_pages,
+                "item_in_chunk": item_in_chunk,
+                "chunk_item_count": chunk_item_count,
+                "is_chunk_start": item_in_chunk == 0,
+                "is_chunk_end": item_in_chunk == chunk_item_count - 1,
+                "boundary_before": (item_in_chunk == 0 and same_source_as_prev_chunk),
+                "boundary_after": (item_in_chunk == chunk_item_count - 1 and same_source_as_next_chunk),
+            }
 
-    # Làm sạch toàn bộ câu hỏi sau khi đã stitch xong
-    clean_body = [sanitize_question(q) for q in merged_body]
+            item_copy = dict(raw_q)
+            item_copy["_chunk_meta"] = chunk_meta
+            if ocr_hints:
+                item_copy["_ocr_hints"] = ocr_hints
+            merged_body.append(item_copy)
+
+        source_chunks.append(
+            {
+                "chunk_index": chunk.chunk_index,
+                "source_name": chunk.source_name,
+                "kind": chunk.kind,
+                "page_range": [chunk.page_range[0], chunk.page_range[1]],
+                "total_pages": chunk.total_pages,
+                "item_indices": item_indices,
+            }
+        )
+
+    # Làm sạch toàn bộ câu hỏi (giữ _chunk_meta / _ocr_hints nếu keep_stage_meta=True)
+    clean_body = [sanitize_question(q, keep_stage_meta=keep_stage_meta) for q in merged_body]
 
     if subject_override and subject_override.strip():
         resolved_subject: str | None = subject_override.strip()
@@ -707,12 +809,16 @@ def merge_chunk_results(
     else:
         resolved_subject = None
 
+    metadata_out: dict[str, Any] = {
+        "title": resolved_title,
+        "date": run_timestamp,
+        "subject": resolved_subject,
+    }
+    if keep_stage_meta:
+        metadata_out["_source_chunks"] = source_chunks
+
     return {
-        "metadata": {
-            "title": resolved_title,
-            "date": run_timestamp,
-            "subject": resolved_subject,
-        },
+        "metadata": metadata_out,
         "body": clean_body,
     }
 

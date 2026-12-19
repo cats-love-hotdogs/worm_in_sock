@@ -1,0 +1,500 @@
+{
+  "metadata": {
+    "title": "ĐỀ THI THỬ CUỐI KỲ MÔN ĐẠI SỐ",
+    "date": "2026-12-19-18-49",
+    "subject": "Algebra"
+  },
+  "body": [
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_mappings"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Cho ánh xạ",
+        "inline_math_01_01": "f : \\mathbb{R} \\rightarrow \\mathbb{R}^2",
+        "line_01_02": ",",
+        "inline_math_01_02": "f(x) = (x^2 + 3x, 2x + 3)",
+        "line_01_03": ", tập",
+        "inline_math_01_03": "A = [-2, +\\infty) \\times (0; 2)",
+        "line_01_04": ".",
+        "line_02_01": "Xác định",
+        "inline_math_02_01": "f^{-1}(A)",
+        "line_02_02": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_set_theory"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Cho các tập hợp",
+        "inline_math_01_01": "A, B, C",
+        "line_01_02": ". Chứng minh rằng:",
+        "inline_math_01_02": "A \\times (B \\cap C) = (A \\times B) \\cap (A \\times C)",
+        "line_01_03": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c3_linear_independence",
+        "c3_subspaces"
+      ],
+      "point": "2",
+      "main": {
+        "line_01_01": "Trong không gian",
+        "inline_math_01_01": "\\mathbb{R}^4",
+        "line_01_02": "cho các vector:",
+        "display_math_01_01": "u_1 = (1, 0, 1, 0), u_2 = (0, 1, -1, 1), u_3 = (1, 1, 1, 2), u_4 = (0, 0, 1, 1)",
+        "line_02_01": "Đặt",
+        "inline_math_02_01": "U = \\text{span}\\{u_1, u_2\\}, V = \\text{span}\\{u_3, u_4\\}"
+      },
+      "part": {
+        "a_line_01_01": "Hệ vector",
+        "a_inline_math_01_01": "u_1, u_2, u_3, u_4",
+        "a_line_01_02": "độc lập tuyến tính hay phụ thuộc tuyến tính.",
+        "b_line_01_01": "Tìm số chiều và một cơ sở của không gian",
+        "b_inline_math_01_01": "U \\cap V",
+        "b_line_01_02": "."
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c4_matrix_representation",
+        "c4_kernel_and_image",
+        "c4_eigenvalues_eigenvectors_matrix"
+      ],
+      "point": "3",
+      "main": {
+        "line_01_01": "Cho toán tử tuyến tính trên",
+        "inline_math_01_01": "P_2[x]",
+        "line_01_02": "xác định bởi:",
+        "display_math_01_01": "f(1+x) = 11 - x + 3x^2, f(1+2x+x^2) = 14 + 4x^2, f(1+2x+3x^2) = 8 + 2x + 2x^2"
+      },
+      "part": {
+        "a_line_01_01": "Tìm ma trận của",
+        "a_inline_math_01_01": "f",
+        "a_line_01_02": "đối với cơ sở chính tắc của",
+        "a_inline_math_01_02": "P_2[x]",
+        "b_line_01_01": "Tìm",
+        "b_inline_math_01_01": "\\text{Ker}(f)",
+        "c_line_01_01": "Xác định các giá trị riêng và vector riêng của ma trận của",
+        "c_inline_math_01_01": "f",
+        "c_line_01_02": "đối với cơ sở chính tắc"
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": null,
+        "c": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c5_inner_product_spaces",
+        "c5_gram_schmidt_process",
+        "c5_orthogonal_projection"
+      ],
+      "point": "2",
+      "main": {
+        "line_01_01": "Không gian",
+        "inline_math_01_01": "\\mathbb{R}^3",
+        "line_01_02": "với tích vô hướng",
+        "inline_math_01_02": "\\langle x, y \\rangle = x^T A y (x, y \\in \\mathbb{R}^3)",
+        "line_01_03": ",",
+        "display_matrix_01_01": {
+          "style": "bmatrix",
+          "rows": [
+            [
+              "3",
+              "-2",
+              "2"
+            ],
+            [
+              "-2",
+              "6",
+              "1"
+            ],
+            [
+              "2",
+              "1",
+              "3"
+            ]
+          ]
+        },
+        "line_01_04": "A ="
+      },
+      "part": {
+        "a_line_01_01": "Tính khoảng cách giữa hai vector",
+        "a_inline_math_01_01": "v_1 = (0, 3, 2)",
+        "a_line_01_02": "và",
+        "a_inline_math_01_02": "v_2 = (1, -1, 1)",
+        "a_line_01_03": ".",
+        "b_line_01_01": "Tìm một cơ sở trực chuẩn của không gian con",
+        "b_inline_math_01_01": "V = \\text{span}\\{v_1, v_2\\}",
+        "b_line_01_02": "bằng phương pháp trực chuẩn hóa Gram-Schmidt.",
+        "c_line_01_01": "Tìm vector thuộc",
+        "c_inline_math_01_01": "V",
+        "c_line_01_02": "sao cho khoảng cách từ vector này tới",
+        "c_inline_math_01_02": "w = (1, 1, 1)",
+        "c_line_01_03": "là nhỏ nhất.",
+        "d_line_01_01": "Với ma trận",
+        "d_inline_math_01_01": "A",
+        "d_line_01_02": "nào thì tích vô hướng đã cho trở thành tích vô hướng chính tắc?"
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": null,
+        "c": null,
+        "d": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c4_eigenvalue_properties",
+        "c5_orthogonal_diagonalization"
+      ],
+      "point": "1",
+      "question": {
+        "line_01_01": "Cho",
+        "inline_math_01_01": "A",
+        "line_01_02": "là ma trận thực, vuông cấp",
+        "inline_math_01_02": "n",
+        "line_01_03": "có các trị riêng đều là số thực và thỏa mãn:",
+        "display_math_01_01": "A + A^k = A^T \\forall k \\geq n",
+        "line_02_01": "Chứng minh rằng",
+        "inline_math_02_01": "A",
+        "line_02_02": "là ma trận chéo hóa trực giao được."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_mappings"
+      ],
+      "point": "1đ",
+      "question": {
+        "line_01_01": "Cho ánh xạ",
+        "inline_math_01_01": "f: \\mathbb{R} \\rightarrow \\mathbb{R}^2",
+        "inline_math_01_02": "f(x) = (3x+1; 3x^2+x)",
+        "line_01_02": "và tập",
+        "inline_math_01_03": "A = [0; 4) \\times \\left(-\\infty; \\frac{2}{3}\\right]",
+        "line_01_03": ". Xác định",
+        "inline_math_01_04": "f^{-1}(A)",
+        "line_01_04": "."
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c1_set_theory"
+      ],
+      "point": "1đ",
+      "question": {
+        "line_01_01": "Cho các tập hợp",
+        "inline_math_01_01": "A, B, C",
+        "line_01_02": ". Chứng minh rằng:",
+        "inline_math_01_02": "(A \\cup B) \\times C = (A \\times C) \\cup (B \\times C)"
+      },
+      "solution": null
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c3_rank_of_vector_set",
+        "c3_subspaces"
+      ],
+      "point": "2đ",
+      "main": {
+        "line_01_01": "Trong không gian",
+        "inline_math_01_01": "\\mathbb{R}^4",
+        "line_01_02": "cho các vector",
+        "display_math_01_01": "u_1 = (1, 2, 0, -1), u_2 = (2, -1, 1, 2), u_3 = (-1, 1, -1, 1), u_4 = (4, 0, 2, 0)",
+        "line_02_01": "Đặt",
+        "inline_math_02_01": "U = \\text{span}\\{u_1, u_2\\}, V = \\text{span}\\{u_3, u_4\\}"
+      },
+      "part": {
+        "a_line_01_01": "Tìm hạng của hệ vector",
+        "a_inline_math_01_01": "S = \\{u_1, u_2, u_3, u_4\\}",
+        "b_line_01_01": "Tìm số chiều và một cơ sở của không gian",
+        "b_inline_math_01_01": "U \\cap V"
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c4_matrix_representation",
+        "c4_kernel_and_image",
+        "c4_eigenvalues_eigenvectors_matrix"
+      ],
+      "point": "3đ",
+      "main": {
+        "line_01_01": "Cho toán tử tuyến tính trên",
+        "inline_math_01_01": "P_2[x]",
+        "line_01_02": "xác định bởi:",
+        "display_math_01_01": "f(3+x) = 21-3x+5x^2; \\quad f(3+2x+x^2) = 24-2x+6x^2; \\quad f(2+x+x^2) = 13-x+3x^2"
+      },
+      "part": {
+        "a_line_01_01": "Tìm ma trận của",
+        "a_inline_math_01_01": "f",
+        "a_line_01_02": "đối với cơ sở chính tắc của",
+        "a_inline_math_01_02": "P_2[x]",
+        "b_line_01_01": "Tìm",
+        "b_inline_math_01_01": "\\text{Ker}(f)",
+        "c_line_01_01": "Xác định các giá trị riêng và vector riêng của ma trận của f đối với cơ sở chính tắc"
+      },
+      "end": null,
+      "solution": {
+        "a": null,
+        "b": {
+          "line_01_01": "(5a+6b-3c) + (-a+0b+c)x+ (a+2b-c)x^2 = 0",
+          "display_system_01_02": {
+            "style": "cases",
+            "eqs": [
+              "5a+6b-3c = 0",
+              "-a+0b+c = 0",
+              "a+2b-c = 0"
+            ]
+          },
+          "line_02_01": "a = b = c = 0",
+          "line_02_02": "Ker f = \\{0\\}.",
+          "line_03_01": "Ma trận của f đối với cơ sở chính tắc là:",
+          "inline_math_03_02": "A = \\begin{pmatrix} 5 & 6 & -3 \\\\ -1 & 0 & 1 \\\\ 1 & 2 & -1 \\end{pmatrix}",
+          "line_04_01": "Xét phương trình:",
+          "inline_math_04_02": "\\det(A-\\lambda I) = 0 \\Leftrightarrow",
+          "display_matrix_04_03": {
+            "style": "vmatrix",
+            "rows": [
+              [
+                "5-\\lambda",
+                "6",
+                "-3"
+              ],
+              [
+                "-1",
+                "0-\\lambda",
+                "1"
+              ],
+              [
+                "1",
+                "2",
+                "-1-\\lambda"
+              ]
+            ]
+          },
+          "line_05_01": "\\Leftrightarrow -\\lambda^3 + 4\\lambda^2 - 2\\lambda - 4 = 0 \\Leftrightarrow",
+          "display_system_05_02": {
+            "style": "cases",
+            "eqs": [
+              "\\lambda = 2",
+              "\\lambda = 1-\\sqrt{3}",
+              "\\lambda = 1+\\sqrt{3}"
+            ]
+          },
+          "line_06_01": "+) Với \\lambda = 2, xét hệ phương trình:",
+          "display_system_06_02": {
+            "style": "cases",
+            "eqs": [
+              "3x_1 + 6x_2 - 3x_3 = 0",
+              "-x_1 - 2x_2 + x_3 = 0",
+              "x_1 + 2x_2 - 3x_3 = 0"
+            ]
+          },
+          "line_07_01": "\\Leftrightarrow",
+          "display_system_07_02": {
+            "style": "cases",
+            "eqs": [
+              "x_1 = -2x_2",
+              "x_3 = 0"
+            ]
+          },
+          "line_08_01": "Vậy: u_1 = (-2t, t, 0) với t \\in \\mathbb{R} \\setminus \\{0\\} là các vector riêng ứng với trị riêng \\lambda = 2",
+          "line_09_01": "+) Với \\lambda = 1-\\sqrt{3}, xét hệ phương trình:",
+          "display_system_09_02": {
+            "style": "cases",
+            "eqs": [
+              "(4+\\sqrt{3})x_1 + 6x_2 - 3x_3 = 0",
+              "-x_1 + (\\sqrt{3}-1)x_2 + x_3 = 0",
+              "x_1 + 2x_2 + (\\sqrt{3}-2)x_3 = 0"
+            ]
+          },
+          "line_10_01": "\\Leftrightarrow",
+          "display_system_10_02": {
+            "style": "cases",
+            "eqs": [
+              "x_1 = -3x_2",
+              "x_3 = (-2-\\sqrt{3})x_2"
+            ]
+          },
+          "line_11_01": "Vậy: u_2 = (-3t, t, (-2-\\sqrt{3})t) với t \\in \\mathbb{R} \\setminus \\{0\\} là các vector riêng ứng với trị riêng \\lambda = 1-\\sqrt{3}",
+          "line_12_01": "+) Với \\lambda = 1+\\sqrt{3}, xét hệ phương trình:",
+          "display_system_12_02": {
+            "style": "cases",
+            "eqs": [
+              "(4-\\sqrt{3})x_1 + 6x_2 - 3x_3 = 0",
+              "-x_1 + (-1-\\sqrt{3})x_2 + x_3 = 0",
+              "x_1 + 2x_2 - (2+\\sqrt{3})x_3 = 0"
+            ]
+          },
+          "line_13_01": "\\Leftrightarrow",
+          "display_system_13_02": {
+            "style": "cases",
+            "eqs": [
+              "x_1 = -3x_2",
+              "x_3 = (\\sqrt{3}-2)x_2"
+            ]
+          },
+          "line_14_01": "Vậy: u_1 = (-3t, t, (\\sqrt{3}-2)t) với t \\in \\mathbb{R} \\setminus \\{0\\} là các vector riêng ứng với trị riêng \\lambda = 1+\\sqrt{3}"
+        },
+        "c": null
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_MP",
+      "section_tags": [
+        "c5_inner_product_spaces",
+        "c5_gram_schmidt_process",
+        "c5_orthogonal_projection"
+      ],
+      "point": "2đ",
+      "main": {
+        "line_01_01": "Không gian",
+        "inline_math_01_01": "\\mathbb{R}^3",
+        "line_01_02": "với tích vô hướng",
+        "inline_math_01_02": "\\langle x, y \\rangle = x^T Ay \\ (x, y \\in \\mathbb{R}^3)",
+        "line_01_03": ",",
+        "display_matrix_01_01": {
+          "style": "bmatrix",
+          "rows": [
+            [
+              "3",
+              "-2",
+              "2"
+            ],
+            [
+              "-2",
+              "6",
+              "1"
+            ],
+            [
+              "2",
+              "1",
+              "3"
+            ]
+          ]
+        }
+      },
+      "part": {
+        "a_line_01_01": "Tính khoảng cách giữa hai vector",
+        "a_inline_math_01_01": "v_1 = (1, 0, 2)",
+        "a_line_01_02": "và",
+        "a_inline_math_01_02": "v_2 = (1, -1, 1)",
+        "a_line_01_03": ".",
+        "b_line_01_01": "v_1, v_2",
+        "b_line_01_02": ", tìm một cơ sở trực chuẩn của không gian con",
+        "b_inline_math_01_01": "V",
+        "b_line_01_03": "bằng phương pháp trực chuẩn hóa Gram-Schmidt.",
+        "c_line_01_01": "Tìm vector thuộc",
+        "c_inline_math_01_01": "V",
+        "c_line_01_02": "sao cho khoảng cách từ vector này tới",
+        "c_inline_math_01_02": "w = (1, 1, 1)",
+        "c_line_01_03": "là nhỏ nhất.",
+        "d_line_01_01": "Với ma trận",
+        "d_inline_math_01_01": "A",
+        "d_line_01_02": "nào thì tích vô hướng đã cho trở thành tích vô hướng chính tắc?"
+      },
+      "end": null,
+      "solution": {
+        "a": {
+          "line_01_01": "Ta có:",
+          "line_01_02": "v_1 - v_2 = (0, 1, 1)",
+          "line_01_03": "d(v_1, v_2) = \\|v_1 - v_2\\| = \\sqrt{\\langle v_1 - v_2, v_1 - v_2 \\rangle} = \\sqrt{(v_1 - v_2)^T \\cdot A \\cdot (v_1 - v_2)} = \\sqrt{11}"
+        },
+        "b": {
+          "line_01_01": "Dễ thấy B = \\{v_1, v_2\\} là một hệ vector độc lập tuyến tính và là cơ sở của V.",
+          "line_01_02": "Ta thực hiện trực chuẩn hóa Gramm-Schmidt như sau:",
+          "line_02_01": "• u_1 = \\frac{v_1}{\\|v_1\\|} = \\frac{1}{\\sqrt{\\langle v_1, v_1 \\rangle}}v_1 = \\frac{1}{\\sqrt{v_1^T \\cdot A \\cdot v_1}} = \\frac{1}{\\sqrt{23}}v_1 = \\left(\\frac{1}{\\sqrt{23}}, 0, \\frac{2}{\\sqrt{23}}\\right).",
+          "line_03_01": "• v_2 = v_2 - \\langle v_2, u_1 \\rangle u_1 = v_2 - \\frac{15}{\\sqrt{23}}u_1 = \\left(\\frac{8}{23}, -1, -\\frac{7}{23}\\right)",
+          "line_03_02": "u_2 = \\frac{v_2}{\\|v_2\\|} = \\frac{23}{3\\sqrt{483}}\\overline{v_2} = \\left(\\frac{8}{3\\sqrt{483}}, -\\frac{23}{3\\sqrt{483}}, -\\frac{7}{3\\sqrt{483}}\\right).",
+          "line_04_01": "Vậy một cơ sở trực chuẩn của V là:",
+          "line_04_02": "B' = \\{u_1, u_2\\} = \\left\\{\\left(\\frac{1}{\\sqrt{23}}, 0, \\frac{2}{\\sqrt{23}}\\right), \\left(\\frac{8}{3\\sqrt{483}}, -\\frac{23}{3\\sqrt{483}}, -\\frac{7}{3\\sqrt{483}}\\right)\\right\\}."
+        },
+        "c": {
+          "line_01_01": "Vector cần tìm là hình chiếu trực giao của w xuống V.",
+          "line_02_01": "Pr_V(w) = \\langle w, u_1 \\rangle u_1 + \\langle w, u_2 \\rangle u_2",
+          "line_02_02": "= \\frac{15}{\\sqrt{23}}u_1 - \\frac{133}{3\\sqrt{483}}u_2",
+          "line_02_03": "= \\left(\\frac{11}{27}, \\frac{19}{27}, \\frac{41}{27}\\right)",
+          "line_03_01": "Vậy vector cần tìm là \\left(\\frac{11}{27}, \\frac{19}{27}, \\frac{41}{27}\\right)"
+        },
+        "d": {
+          "line_01_01": "Tích vô hướng đã cho trở thành tích vô hướng chính tắc khi A = I_3."
+        }
+      }
+    },
+    {
+      "question_code": null,
+      "question_type": "FRQ_SP",
+      "section_tags": [
+        "c4_eigenvalue_properties",
+        "c5_orthogonal_diagonalization"
+      ],
+      "point": "1đ",
+      "question": {
+        "line_01_01": "Cho",
+        "inline_math_01_01": "A",
+        "line_01_02": "là ma trận thực, vuông cấp",
+        "inline_math_01_02": "n",
+        "line_01_03": "có các trị riêng đều là số thực và thỏa mãn:",
+        "display_math_01_01": "A + A^k = A^T \\quad \\forall k \\geq n",
+        "line_02_01": "Chứng minh rằng",
+        "inline_math_02_01": "A",
+        "line_02_02": "là ma trận chéo hóa trực giao được."
+      },
+      "solution": {
+        "line_01_01": "Nếu \\lambda là một trị riêng của A \\Rightarrow \\lambda + \\lambda^k là một trị riêng của A^T = A + A^k \\Rightarrow \\lambda + \\lambda^k là một trị riêng của A.",
+        "line_01_02": "Ta sẽ chứng minh A nếu có các trị riêng \\lambda_1, \\lambda_2, ..., \\lambda_n thì \\lambda_1 = \\lambda_2 = ... = \\lambda_n = 0",
+        "line_01_03": "Thật vậy, xét A + A^k = A^T, ta có:",
+        "line_02_01": "• Với k lẻ, giả sử \\exists i : \\lambda_i \\neq 0. Xét trị riêng \\lambda thỏa mãn |\\lambda| = \\max\\{|\\lambda_i|, i = \\overline{1, n}\\}",
+        "line_02_02": "Khi đó, do \\lambda + \\lambda^k cũng là trị riêng của A mà do k lẻ, |\\lambda + \\lambda^k| = |\\lambda| + |\\lambda|^k > |\\lambda|",
+        "line_02_03": "\\Rightarrow \\exists \\lambda' = \\lambda + \\lambda^k : |\\lambda'| > |\\lambda| và \\lambda' là trị riêng của A. (mâu thuẫn với giả thiết)",
+        "line_02_04": "\\Rightarrow Với k lẻ, \\forall i = \\overline{1, n}, \\lambda_i = 0",
+        "line_03_01": "• Với k chẵn, ta có: tr(A) = tr(A^T) = tr(A + A^k) \\Rightarrow \\sum_{i=1}^n \\lambda_i = \\sum_{i=1}^n (\\lambda_i + \\lambda_i^k)",
+        "line_03_02": "\\Rightarrow \\sum_{i=1}^n \\lambda_i^k = 0 \\Rightarrow \\forall i = \\overline{1, n}, \\lambda_i = 0",
+        "line_04_01": "Từ 2 trường hợp trên, ta chứng minh được A có trị riêng \\lambda_1 = \\lambda_2 = ... = \\lambda_n = 0 do đó A là ma trận lũy linh. Mà k \\ge n \\Rightarrow A^k = 0 \\Rightarrow A = A^T \\Rightarrow A là ma trận chéo hóa trực giao được.(đpcm!)"
+      }
+    }
+  ]
+}

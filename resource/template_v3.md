@@ -26,10 +26,16 @@ Stage 1 (OCR Transcription Only): Convert math problems visibly shown in the pro
    - `"question_code"` MUST always be `null`.
    - `"section_tags"` MUST always be `[]` (tagging is performed separately in Stage 2 — do NOT infer or guess tags here).
    - `"metadata.date"` will be injected programmatically; set to `null` unless explicitly requested.
-5. **Chunk Boundary Honesty**:
-   - If the final question on the last page is visibly cut off before finishing, transcribe ONLY the visible portion and add `"_truncated_at_end": true` to that question object. NEVER invent the unseen continuation.
-   - If the first content on page 1 is clearly an orphan continuation from a previous page (starts mid-sentence, or starts with sub-parts like `c)`, `d)` without a main stem), transcribe ONLY what is visible and add `"_continues_from_prev": true` to that question object. NEVER invent a fake question stem.
-   - If the provided pages contain NO math problems (e.g., cover page, blank page, table of contents, instructions only), return `"body": []`.
+5. **Chunk Boundary Honesty & Complete Solution Capture**:
+   - **Questions with solutions in the same chunk**: Place the printed solution inside that question's `"solution"` field. For `FRQ_MP`, map each sub-part (`a)`, `b)`, `c)`, ...) to its own key (`"a"`, `"b"`, `"c"`, ...) in `"solution"` — NEVER cram part `c)` into `"b"`. If a question or its solution is visibly cut off at the bottom of the last page, transcribe ONLY the visible portion and add `"_truncated_at_end": true` at the **top level** of that question object.
+   - **Orphan continuations & solution-only pages**: If the first content on page 1 is clearly an orphan continuation from a previous page (starts mid-sentence, mid-derivation, or starts with sub-parts like `c)`, `d)` without a main stem), OR if later pages contain printed solutions / answer keys whose questions are NOT in this chunk (e.g., `Giải câu 5`, `Giải câu 6`, or continuation of `Giải câu 4b, 4c`), **DO NOT skip or omit them**. Transcribe EVERY visible line verbatim as item(s) in `body`:
+     - Add `"_is_solution_fragment": true` at the **top level** if the item is a printed solution/answer-key fragment rather than a new question.
+     - Add `"_solution_for_label": "<visible label, e.g. 'Câu 5' or 'Câu 4 b, c'>"` at the **top level** if a label is visibly printed.
+     - Add `"_continues_from_prev": true` at the **top level** if page 1 begins mid-sentence, mid-equation, or mid-derivation from the previous page.
+     - For `FRQ_MP` solution fragments, use letter prefixes (`a_`, `b_`, `c_`, ...) **ONLY** for actual sub-parts `a)`, `b)`, `c)` of the question — do NOT repurpose `a_`, `b_`, `c_` for bullet cases like `+) Với \lambda = ...`.
+     - NEVER invent a fake question stem.
+   - **Top-level placement ONLY**: ALWAYS place `_continues_from_prev`, `_truncated_at_end`, `_is_solution_fragment`, and `_solution_for_label` at the **top level** of the item object in `body`, NEVER inside `main`, `question`, `part`, `end`, or `solution`.
+   - Return `"body": []` **ONLY** when the provided pages contain neither math problems nor printed solutions/answer keys (e.g., cover page, blank page, table of contents, instructions only).
 6. **No Duplication**: Output each visible question exactly once, in exact reading order.
 
 # Rules
@@ -85,11 +91,13 @@ Each question object has:
 }
 ```
 
-**FRQ_SP**: `"question": {TEXT_BLOCK}`, `"solution": null`
-**FRQ_MP**: `"main": {TEXT_BLOCK}`, `"part": {prefixed TEXT_BLOCK}`, `"end": null|{TEXT_BLOCK}`, `"solution": {"a": null, "b": null}`
+**FRQ_SP**: `"question": {TEXT_BLOCK}`, `"solution": null|{TEXT_BLOCK}`
+**FRQ_MP**: `"main": {TEXT_BLOCK}`, `"part": {prefixed TEXT_BLOCK}`, `"end": null|{TEXT_BLOCK}`, `"solution": {"a": null|{TEXT_BLOCK}, "b": null|{TEXT_BLOCK}}`
 **MCQ_SA**: `"question": {TEXT_BLOCK}`, `"choices": {prefixed TEXT_BLOCK}`, `"solution": null|"letter"|{"answer":"letter","full":{TEXT_BLOCK}}`
 **MCQ_MA**: same as MCQ_SA but answer has multiple letters
 **TFQ**: `"question": {TEXT_BLOCK}`, `"statements": {prefixed TEXT_BLOCK}`, `"solution": null|["T","F",...]|{"answer":["T","F",...],"full":{TEXT_BLOCK}}`
+
+> Note: When transcribing printed solutions in `FRQ_MP`, always separate sub-parts into distinct keys `"a"`, `"b"`, `"c"`, ... matching the question's sub-parts. Any `_continues_from_prev`, `_truncated_at_end`, `_is_solution_fragment`, or `_solution_for_label` flags belong at the top level of the item object in `body`, never inside nested blocks.
 
 # MATRIX type
 For matrices, determinants, vectors — use `matrix` object instead of raw LaTeX string in `display_math`.

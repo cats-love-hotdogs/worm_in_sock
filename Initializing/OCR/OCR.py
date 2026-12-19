@@ -107,6 +107,21 @@ def collect_explicit_inputs(target: Path) -> list[Path]:
     raise FileNotFoundError(f"Không tìm thấy đường dẫn: {target}")
 
 
+def _format_stage2_notes(tag_stats: dict) -> str:
+    """Định dạng tóm tắt các thao tác ghép/lọc ở Stage 2 cho log terminal."""
+    parts: list[str] = []
+    merged_sols = tag_stats.get("merged_solutions", 0)
+    merged_qs = tag_stats.get("merged_questions", 0)
+    dropped = tag_stats.get("dropped_solutions", tag_stats.get("filtered_solutions", 0))
+    if merged_sols:
+        parts.append(f"ghép {merged_sols} lời giải")
+    if merged_qs:
+        parts.append(f"nối {merged_qs} câu hỏi")
+    if dropped:
+        parts.append(f"lọc {dropped} mục thừa")
+    return (", " + ", ".join(parts)) if parts else ""
+
+
 def resolve_unique_output_path(base_name: str) -> Path:
     """Tạo đường dẫn output JSON không trùng tên trong OUTPUT_DIR."""
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -256,8 +271,7 @@ def main() -> None:
         meta_date = (tagged_data.get("metadata") or {}).get("date") or staging_path.stem.replace("_merged", "")
         output_file = resolve_unique_output_path(str(meta_date))
         output_file.write_text(json.dumps(tagged_data, ensure_ascii=False, indent=2), encoding="utf-8")
-        filtered_sols = tag_stats.get("filtered_solutions", 0)
-        sol_note = f", lọc {filtered_sols} lời giải lẫn" if filtered_sols else ""
+        sol_note = _format_stage2_notes(tag_stats)
         print(
             f"\n✅ Đã gắn tag {tag_stats['question_count']} câu ({tag_stats['elapsed_seconds']:.1f}s{sol_note}) "
             f"→ {output_file}",
@@ -363,8 +377,7 @@ def main() -> None:
         print(f"📝 Đã cập nhật log ({len(input_files)} file đã xử lý)", flush=True)
 
     total_elapsed = time.perf_counter() - total_t0
-    filtered_sols = tag_stats.get("filtered_solutions", 0)
-    sol_note = f", lọc {filtered_sols} lời giải lẫn" if filtered_sols else ""
+    sol_note = _format_stage2_notes(tag_stats)
     print(
         f"\n✅ Hoàn tất pipeline 2 giai đoạn!\n"
         f"   • Môn học: {(tagged_data.get('metadata') or {}).get('subject')}\n"
